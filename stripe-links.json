@@ -1,0 +1,6 @@
+{
+  "_note": "Stripe Payment Link URLs (https://buy.stripe.com/...). 1/2/3 = number of boxes. Rebuild after editing: python3 tools/build.py",
+  "1": "",
+  "2": "",
+  "3": ""
+}

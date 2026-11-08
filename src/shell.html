@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{title}}</title>
+<meta name="description" content="{{desc}}">
+<meta property="og:title" content="{{title}}">
+<meta property="og:description" content="{{desc}}">
+<meta property="og:image" content="https://bambis.store{{logo}}">
+<link rel="icon" href="{{logo}}">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body class="gradient">
+<a class="skip-to-content-link button visually-hidden" href="#MainContent">Skip to content</a>
+<div class="bs-announce color-scheme-3" aria-label="Announcements">
+  <div class="bs-announce__track">
+    <span>10% of profits protect pandas 🐼</span><span>93,000+ plastic utensils replaced 🌱</span><span>Free shipping on 2+ boxes</span>
+  </div>
+</div>
+<header class="bs-header color-scheme-1">
+  <div class="bs-header__inner page-width">
+    <a class="bs-header__logo" href="/"><img src="{{logo}}" alt="Bambi's" width="56" height="56"></a>
+    <nav class="bs-header__nav" aria-label="Main">{{nav}}</nav>
+    <a class="button bs-header__cta" href="/shop.html">Shop the Set</a>
+    <details class="bs-header__menu">
+      <summary aria-label="Menu"><span></span><span></span><span></span></summary>
+      <nav aria-label="Mobile">{{nav}}<a href="/wholesale.html">Wholesale</a></nav>
+    </details>
+  </div>
+</header>
+<main id="MainContent" class="content-for-layout focus-none" role="main" tabindex="-1">
+{{body}}
+</main>
+<footer class="bs-footer color-scheme-3">
+  <div class="page-width bs-footer__grid">
+    <div>
+      <p class="bs-footer__big">Get in before plastic is out.</p>
+      <p>Follow along for every drop.</p>
+      <p class="bs-footer__social">
+        <a href="https://www.instagram.com/bambis_store/" rel="noopener">Instagram</a>
+        <a href="https://www.tiktok.com/@bambisstore" rel="noopener">TikTok</a>
+        <a href="https://www.facebook.com/profile.php?id=61578766767354" rel="noopener">Facebook</a>
+      </p>
+    </div>
+    <nav aria-label="Footer">
+      <a href="/shop.html">Shop</a><a href="/story.html">Our Story</a><a href="/why-bamboo.html">Why Bamboo?</a>
+      <a href="/faqs.html">FAQ</a><a href="/wholesale.html">Wholesale</a><a href="/contact.html">Contact</a>
+    </nav>
+    <nav aria-label="Policies">
+      <a href="/refund-policy.html">Refund policy</a><a href="/privacy-policy.html">Privacy policy</a>
+      <a href="/terms-of-service.html">Terms of service</a><a href="mailto:{{email}}">{{email}}</a>
+    </nav>
+  </div>
+  <p class="page-width bs-footer__copy">© 2026 Bambi's · Secure checkout by Stripe</p>
+</footer>
+<script src="/assets/site.js" defer></script>
+</body>
+</html>
