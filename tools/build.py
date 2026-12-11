@@ -14,7 +14,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 SNAP = ROOT / "snapshot"
 SRC = ROOT / "src"
-OUT = ROOT / "site"
+OUT = Path(os.environ["BAMBIS_OUT"]) if os.environ.get("BAMBIS_OUT") else ROOT / "site"
 CACHE = ROOT / ".cache"
 EMAIL = "Therealbambisstore@gmail.com"
 UA = {"User-Agent": "Mozilla/5.0 (bambis-static build)"}
@@ -234,7 +234,7 @@ def build():
     gallery = "".join(
         f'<img src="{localize_url(im["src"])}" alt="{html.escape(prod["title"])}" loading="{"eager" if i == 0 else "lazy"}" width="{im["width"]}" height="{im["height"]}">'
         for i, im in enumerate(prod["images"]))
-    links = json.loads((ROOT / "stripe-links.json").read_text())
+    links = json.loads((ROOT / os.environ.get("BAMBIS_LINKS", "stripe-links.json")).read_text())
     shop = (SRC / "shop.html").read_text().replace("{{gallery}}", gallery)
     for k in ("1", "2", "3"):
         url = links.get(k) or ""
