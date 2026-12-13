@@ -1,6 +1,6 @@
 {
-  "_note": "Stripe Payment Link URLs (https://buy.stripe.com/...). 1/2/3 = number of boxes. Rebuild after editing: python3 tools/build.py",
-  "1": "",
-  "2": "",
-  "3": ""
+  "_note": "LIVE Stripe Payment Links (Bambis acct_1Uh0CCRNHwIocLo8). 1/2/3 = number of boxes. Rebuild after editing: python3 tools/build.py",
+  "1": "https://buy.stripe.com/5kQ8wRcwAal7bT1cjqbZe00",
+  "2": "https://buy.stripe.com/28E7sN4040Kx4qz0AIbZe01",
+  "3": "https://buy.stripe.com/6oU5kFeEIgJv7CL83abZe02"
 }
