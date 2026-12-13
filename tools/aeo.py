@@ -124,7 +124,7 @@ REDIRECTS = {
     "pages/contact": "/contact.html", "pages/brand-facts": "/faqs.html", "pages/ai-facts": "/faqs.html",
     "policies/refund-policy": "/refund-policy.html", "policies/privacy-policy": "/privacy-policy.html",
     "policies/terms-of-service": "/terms-of-service.html", "policies/shipping-policy": "/refund-policy.html",
-    "policies/contact-information": "/contact.html", "blogs/news": "/", "cutlery": "/shop.html",
+    "policies/contact-information": "/contact.html", "blogs/news": "/blog/", "cutlery": "/shop.html",
 }
 
 ROBOTS = """# AI answer engines and search: allowed
@@ -183,7 +183,7 @@ def ld(graph):
             json.dumps({"@context": "https://schema.org", "@graph": graph}, ensure_ascii=False) + "</script>")
 
 
-def run(out: Path):
+def run(out: Path, extra=()):
     shop = (out / "shop.html").read_text()
     m = re.search(r'<img src="(/assets/[^"]+)"', shop)
     image = BASE + (m.group(1) if m else "/")
@@ -209,9 +209,14 @@ def run(out: Path):
         dest = out / (old + ".html")
         dest.parent.mkdir(parents=True, exist_ok=True)
         dest.write_text(redirect_page(target))
-    urls = "".join(f"<url><loc>{BASE + p}</loc><lastmod>{TODAY}</lastmod></url>" for p, _ in PAGES.values())
+    urls = "".join(f"<url><loc>{BASE + p}</loc><lastmod>{TODAY}</lastmod></url>" for p in [v[0] for v in PAGES.values()] + list(extra))
     (out / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n'
                                      f'<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{urls}</urlset>\n')
     (out / "robots.txt").write_text(ROBOTS)
-    (out / "llms.txt").write_text(LLMS)
+    posts = []
+    for p in extra:
+        if p.endswith(".html"):
+            t = re.search(r"<h1>(.*?)</h1>", (out / p.lstrip("/")).read_text())
+            posts.append(f"- [{html.unescape(t.group(1)) if t else p}]({BASE + p})")
+    (out / "llms.txt").write_text(LLMS.replace("## Press", "## Blog\n" + "\n".join(posts) + "\n\n## Press") if posts else LLMS)
     print("aeo: schema + canonicals on", len(PAGES), "pages,", len(REDIRECTS), "redirects, sitemap, robots, llms.txt")

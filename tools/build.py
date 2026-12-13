@@ -174,7 +174,7 @@ def logo():
 
 def page(title, body, desc, active=""):
     nav = [("Shop", "/shop.html"), ("Our Story", "/story.html"), ("Why Bamboo?", "/why-bamboo.html"),
-           ("FAQ", "/faqs.html"), ("Contact", "/contact.html")]
+           ("FAQ", "/faqs.html"), ("Blog", "/blog/"), ("Contact", "/contact.html")]
     links = "".join(
         f'<a href="{u}"{" aria-current=\"page\"" if u == active else ""}>{t}</a>' for t, u in nav)
     shell = (SRC / "shell.html").read_text()
@@ -245,8 +245,9 @@ def build():
     write("thanks.html", page("Thank you — Bambi's", (SRC / "thanks.html").read_text(), "Order confirmed."))
     write("404.html", page("Not found — Bambi's", (SRC / "404.html").read_text(), "Page not found."))
     (OUT / "CNAME").write_text("bambis.store\n")
-    import aeo
-    aeo.run(OUT)
+    import aeo, blog
+    posts = blog.run(OUT, ROOT / "content" / "blog", page, write)
+    aeo.run(OUT, posts)
     leftover = [p for p in OUT.rglob("*.html") if re.search(r'bambis\.store/cdn|cdn\.shopify\.com', p.read_text())]
     print("pages still referencing Shopify CDN:", [p.name for p in leftover])
 
