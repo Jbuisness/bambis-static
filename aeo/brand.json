@@ -1,0 +1,26 @@
+{
+  "brand": "Bambi's",
+  "aliases": ["Bambis", "bambis.store"],
+  "domain": "bambis.store",
+  "sells": "disposable, uncoated 100% bamboo cutlery in 100-piece boxes",
+  "description": "Bambi's sells disposable cutlery made of 100% natural bamboo with no coatings or bioplastic blends, so it has no woody taste and composts in about 90 days. 1 box $19.98 shipped, 2 for $31.28, 3 for $43.35. 10% of profits go to panda conservation.",
+  "buyers": "US party and wedding hosts, eco-minded households, and small caterers and cafés",
+  "market": "US",
+  "devtool": false,
+  "audiences": [
+    {"title": "Party and wedding hosts", "blurb": "people hosting 20-150 guests who want plastic-free disposable cutlery"},
+    {"title": "Eco-minded households", "blurb": "people replacing plastic cutlery at home and for takeout"},
+    {"title": "Caterers and cafés", "blurb": "NJ/NY food businesses facing plastic-utensil rules like NJ's Skip the Stuff law"}
+  ],
+  "not_confused_with": [
+    {"name": "Bambi (Disney film)", "terms": ["Disney", "deer", "film", "movie", "Thumper"]},
+    {"name": "Bambu (home goods brand)", "domain": "bambuhome.com", "terms": ["Bambu"]}
+  ],
+  "competitors": {
+    "Bambu": "bambuhome.com",
+    "To-Go Ware": {"domain": "to-goware.com", "aliases": ["ToGoWare", "Preserve"]},
+    "WallyEco": "wallyeco.com",
+    "PacknWood": "packnwood.com",
+    "BIOZOYG": {"domain": "biozoyg.com", "aliases": ["ChicMic"]}
+  }
+}

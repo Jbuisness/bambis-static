@@ -4,8 +4,24 @@
     "status": 200,
     "final_url": "https://bambis.store/",
     "raw_html_text_chars": 4088,
-    "schema_types": [],
-    "canonical": null
+    "schema_types": [
+      "Brand",
+      "ContactPoint",
+      "Country",
+      "DefinedRegion",
+      "MerchantReturnPolicy",
+      "MonetaryAmount",
+      "NewsArticle",
+      "Offer",
+      "OfferShippingDetails",
+      "OnlineStore",
+      "Organization",
+      "Person",
+      "Product",
+      "PropertyValue",
+      "WebSite"
+    ],
+    "canonical": "https://bambis.store/"
   },
   "robots_txt": {
     "status": 200,
@@ -13,7 +29,7 @@
       "/",
       "/blog/",
       "/docs/",
-      "/pricing"
+      "/shop.html"
     ],
     "blocked_paths": {}
   },
@@ -73,23 +89,34 @@
   },
   "crawler_fetch_caveat": "The CDN test sends each crawler's user agent from your own IP address. Cloudflare and other CDNs verify real bots by their IP addresses, so this can be wrong both ways: a CDN may block the fake bot while letting the real one in (common for Googlebot and Bingbot), or let the fake one in while blocking the real one. Confirm a block in the CDN's bot settings or server logs before fixing it.",
   "llms_txt": {
-    "status": 404,
-    "present": false,
-    "lines": 0
+    "status": 200,
+    "present": true,
+    "lines": 24
   },
   "pricing_page": {
-    "url": "https://bambis.store/pricing",
-    "status": 404,
-    "raw_html_text_chars": 0,
-    "prices_in_raw_html": []
+    "url": "https://bambis.store/shop.html",
+    "status": 200,
+    "raw_html_text_chars": 3001,
+    "prices_in_raw_html": [
+      "$24.88",
+      "$14.45",
+      "$43.35",
+      "$24.88",
+      "$15.64",
+      "$31.28",
+      "$24.88",
+      "$19.98"
+    ]
   },
   "sitemap": {
-    "sitemaps_found": [],
+    "sitemaps_found": [
+      "https://bambis.store/sitemap.xml"
+    ],
     "fetch_errors": [],
-    "urls_counted": 0,
-    "urls_with_lastmod": 0,
-    "newest_lastmod": null,
-    "distinct_lastmod_dates": 0,
+    "urls_counted": 10,
+    "urls_with_lastmod": 10,
+    "newest_lastmod": "2026-12-13",
+    "distinct_lastmod_dates": 1,
     "note": ""
   },
   "subdomain_robots_txt": {},
@@ -98,24 +125,73 @@
       "url": "https://bambis.store/",
       "status": 200,
       "text_chars": 4088,
-      "canonical": null,
+      "canonical": "https://bambis.store/",
       "noindex": false
     },
     {
-      "url": "https://bambis.store/pricing",
-      "status": 404,
-      "text_chars": 0,
-      "canonical": null,
+      "url": "https://bambis.store/shop.html",
+      "status": 200,
+      "text_chars": 3001,
+      "canonical": "https://bambis.store/shop.html",
+      "noindex": false
+    },
+    {
+      "url": "https://bambis.store/faqs.html",
+      "status": 200,
+      "text_chars": 4627,
+      "canonical": "https://bambis.store/faqs.html",
+      "noindex": false
+    },
+    {
+      "url": "https://bambis.store/story.html",
+      "status": 200,
+      "text_chars": 4496,
+      "canonical": "https://bambis.store/story.html",
+      "noindex": false
+    },
+    {
+      "url": "https://bambis.store/wholesale.html",
+      "status": 200,
+      "text_chars": 2868,
+      "canonical": "https://bambis.store/wholesale.html",
+      "noindex": false
+    },
+    {
+      "url": "https://bambis.store/why-bamboo.html",
+      "status": 200,
+      "text_chars": 1565,
+      "canonical": "https://bambis.store/why-bamboo.html",
+      "noindex": false
+    },
+    {
+      "url": "https://bambis.store/refund-policy.html",
+      "status": 200,
+      "text_chars": 1693,
+      "canonical": "https://bambis.store/refund-policy.html",
+      "noindex": false
+    },
+    {
+      "url": "https://bambis.store/contact.html",
+      "status": 200,
+      "text_chars": 649,
+      "canonical": "https://bambis.store/contact.html",
+      "noindex": false
+    },
+    {
+      "url": "https://bambis.store/privacy-policy.html",
+      "status": 200,
+      "text_chars": 16789,
+      "canonical": "https://bambis.store/privacy-policy.html",
+      "noindex": false
+    },
+    {
+      "url": "https://bambis.store/terms-of-service.html",
+      "status": 200,
+      "text_chars": 22045,
+      "canonical": "https://bambis.store/terms-of-service.html",
       "noindex": false
     }
   ],
-  "problems": [
-    "No JSON-LD schema on the homepage (Organization / SoftwareApplication).",
-    "No canonical tag on the homepage.",
-    "/pricing returned 404. If pricing lives elsewhere, rerun with --pricing <path>.",
-    "No sitemap found (checked robots.txt and /sitemap.xml).",
-    "https://bambis.store/ has no canonical tag.",
-    "https://bambis.store/pricing returned 404."
-  ],
+  "problems": [],
   "could_not_fetch": []
 }
