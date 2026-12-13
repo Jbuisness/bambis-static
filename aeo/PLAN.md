@@ -19,15 +19,21 @@ Baseline (2026-08-25): Bambi's appeared in 0 answers. The AI consensus also ran 
 
 ## Needs Jonathan
 1. **Edit the prompt set** in `prompts.md` (24 discovery + 5 branded). It drives the whole audit.
-2. **Collect answers** in ChatGPT, Gemini, Perplexity and Google AI Mode, using a temporary or incognito chat, into `answers/<engine>/<id>.md`. About an hour per engine. Claude answers can be collected from a clean folder with the `claude` CLI, which isn't installed on this Mac yet.
+2. **Collect answers** (ChatGPT + Gemini done by Claude 2026-12-13; still open:) Perplexity and Google AI Mode, using a temporary or incognito chat, into `answers/<engine>/<id>.md`. About an hour per engine. Claude answers can be collected from a clean folder with the `claude` CLI, which isn't installed on this Mac yet.
 3. **Google Search Console + Bing Webmaster Tools**: verify bambis.store and submit the sitemap. Bing feeds ChatGPT search and Copilot. Note that the move to GitHub Pages dropped the Google verification meta tag; the DNS TXT record still verifies the domain.
 4. **Google Merchant Center** free listings, so the product appears in Shopping and AI Mode.
-5. **Post 07 (state plastic-cutlery laws):** re-verify the legislation, then publish.
-6. **Post 09 (Kyoto):** decide founder age and hometown (site says 17/NYC, both press articles say 18/Englewood-Tenafly), then publish.
+5. ~~Post 07~~ published 2026-12-13 (laws confirmed by Jonathan).
+6. ~~Post 09~~ published 2026-12-13 (founders at 17).
 7. **Trustpilot profile** and review requests to past buyers. There's no review schema until real reviews exist.
 8. Approve the backlink submissions in `BACKLINKS.md` (each one creates an account and publishes a listing).
 
-## Next, once answers are in (OpenAEO steps 3-9)
+## Audit 1 done (2026-12-13)
+- [x] 58 answers collected by Claude in Chrome: ChatGPT + Gemini, 24 discovery + 5 branded each (temporary chats). Codex mapped citation sources (`research/citation-sources.md`).
+- [x] Scored with OpenAEO: Bambi's named 0/48, recommended 0/48. World Centric 20%, Bambu 15% of recommendations. See `report.md` (ranked fixes), `accuracy.md`, `results.json`.
+- [ ] Fix #1 from report: homepage still shows $16.99/$21.89 (AI quotes it)
+- [ ] Not run yet: x3 repeats, Perplexity, Google AI Mode, Copilot
+
+## Next (OpenAEO steps 3-9, ongoing)
 - Score mentions, citations and recommendations separately; share of voice vs Bambu, To-Go Ware, WallyEco, PacknWood, BIOZOYG; find untracked competitors
 - Branded accuracy: check what AI says about price, coatings and founders against the site
 - Save every cited URL; find the listicles, Reddit threads and YouTube videos the answers lean on; pitch or reply there

@@ -1,0 +1,182 @@
+WARNING: This thread is configured to ask a human for approval. `codex exec` runs non-interactively and immediately rejects approval requests it receives.
+- To review requests yourself, run this turn from the TUI.
+- To change the thread's saved reviewer, pass `--config 'approvals_reviewer="auto_review"'` to `codex exec resume`.
+- To disable approval prompts for this and future turns, pass `--config 'approval_policy="never"'` to `codex exec resume`.
+OpenAI Codex v0.177.4
+--------
+workdir: /Users/jserur/Documents/CODING/bambis-static
+model: gpt-6.3-astra
+provider: openai
+approval: on-request
+sandbox: workspace-write [workdir, /tmp, $TMPDIR]
+reasoning effort: none
+reasoning summaries: none
+session id: 01a270e6-a9fb-7d51-9b96-4c2e229ae6d3
+--------
+user
+You are helping with an AI-search (AEO) audit for Bambi's (bambis.store), a small US DTC brand selling disposable, uncoated, 100% bamboo cutlery: 100-piece boxes, $19.98 for 1 box shipped, 2 for $31.28, 3 for $43.35. Its edge is that the bamboo has no coatings or bioplastic, so it doesn't taste woody.
+
+In ChatGPT tests, Bambi's appears in no answers. ChatGPT recommends World Centric, Bambu Veneerware, Vegware, Foodstiks, Gusto Ware, LotFancy, Bosnal, Naturezway, Bambuddha/Restaurantware, Karat Earth, and suppliers like Green Paper Products, Key Compostables and Green Pond Packaging (NJ).
+
+Use live web search. Write ONE file: aeo/research/citation-sources.md, containing:
+1. The 10-15 web pages most likely feeding AI answers for these searches: "best compostable cutlery", "best bamboo cutlery disposable", "disposable cutlery that doesn't taste like wood", "plastic free cutlery for wedding/party", "bamboo vs birch wood cutlery". These are listicles, buyer's guides, gift guides and Reddit threads. For each: URL, publisher, which brands it names, whether it accepts product submissions or has a contact/pitch path (URL), and a one-line pitch angle for Bambi's.
+2. Any page claiming "wooden/bamboo cutlery tastes like wood" or "coated is better for taste", with URL. These are the claims Bambi's needs to counter.
+3. A list of 5 NJ/NY wholesale suppliers or distributors of compostable foodservice goods that could stock Bambi's, with their URLs.
+Rules: only real URLs you actually found. Never invent stats, prices or contacts. Don't mention Amazon. Write nothing else, and don't modify any other file. End your reply with a 3-line summary.
+
+codex
+I’ll check live search results, verify pitch paths and supplier locations, and write only `aeo/research/citation-sources.md`.
+web search: 
+web search: 
+web search: 
+web search: 
+web search: 
+web search: plastic free cutlery for wedding party bamboo guide brands
+web search: 
+web search: 
+web search: 
+web search: 
+web search: 
+web search: best bamboo cutlery disposable brands list
+web search: plastic free cutlery for wedding party bamboo guide brands
+web search: bamboo vs birch wood cutlery taste coated
+web search: 
+web search: best compostable cutlery
+web search: 
+web search: 
+web search: 
+web search: 
+web search: 
+web search: plastic free cutlery for wedding party bamboo guide brands
+web search: bamboo vs birch wood cutlery taste coated
+web search: site:reddit.com disposable cutlery taste wood wedding bamboo
+web search: best compostable cutlery brands guide world centric
+web search: best bamboo cutlery disposable brands list
+web search: 
+web search: 
+web search: 
+web search: 
+web search: NJ wholesale compostable foodservice packaging distributor New Jersey Green Pond
+web search: NY wholesale distributor compostable cutlery New York packaging foodservice
+web search: "disposable cutlery" "taste like wood" bamboo
+web search: wooden cutlery wax coated eliminates wood taste cutlery taste
+web search: 
+web search: 
+web search: 
+web search: 
+web search: 
+web search: 
+web search: 
+web search: 
+web search: 
+web search: 
+web search: 
+web search: https://www.ybjpacking.com/bamboo-and-wood-tableware-buyers-guide/
+web search: https://purecompostables.com/7-compostable-brands-building-the-future-of-foodware/
+web search: https://youchengbamboo.com/top-disposable-bamaboo-cutlery-manufacturers-in-the-world/
+web search: https://biopackvn.com/blog/wooden-cutlery-bamboo-birch-specs/
+web search: https://friendlybamboo.com/blog/complete-guide-to-bamboo-cutlery/
+web search: https://ekoroll.com/en/blog/best-disposable-cutlery-for-restaurants
+web search: https://friendlybamboo.com/blog/bulk-disposable-wooden-cutlery-buying-guide/
+web search: https://dpack.com.au/blogs/news/wooden-cutlery-vs-bamboo-cutlery-restaurants
+web search: https://ecolipak.com/blogs/usage-guide/pros-cons-wooden-disposable-cutlery-for-events
+web search: https://www.chinawood.com/blog/Top-10-Compostable-Cutlery-Manufacturers-Worldwide-2026-Buyer%27s-Guide_b30718
+web search: https://www.restaurantweekhawaii.com/best-eco-friendly-disposable-cutlery/
+web search: 
+web search: 
+web search: 
+web search: 
+web search: 
+web search: 
+web search: 
+web search: 
+web search: 
+web search: 
+web search: 
+web search: 
+web search: 
+web search: 
+web search: site:ecolipak.com contact us
+web search: site:reddit.com/r/Weddingsunder10k "message the mods"
+web search: site:reddit.com/r/weddingplanning message the mods
+web search: site:redwaygroup.com compostable Brooklyn
+exec
+/bin/bash -lc 'ls aeo/research; git status --short' in /Users/jserur/Documents/CODING/bambis-static
+ succeeded in 2ms:
+codex-run.log
+?? aeo/answers/chatgpt/p01.md
+?? aeo/answers/chatgpt/p02.md
+?? aeo/answers/chatgpt/p03.md
+?? aeo/answers/chatgpt/p04.md
+?? aeo/answers/chatgpt/p05.md
+?? aeo/answers/chatgpt/p06.md
+?? aeo/answers/chatgpt/p07.md
+?? aeo/answers/chatgpt/p08.md
+?? aeo/answers/chatgpt/p09.md
+?? aeo/research/
+
+codex
+I found guides that name several brands from your tests and threads where diners discuss woody aftertaste. I’ll distinguish general contact forms from confirmed submission channels and flag which sources are useful mainly for understanding buyer concerns.
+exec
+/bin/bash -lc "cat > aeo/research/citation-sources.md <<'EOF'
+# Bambi’s US search citation audit
+
+## 1. Eleven likely sources
+
+Ranked by overlap with the brands in the supplied answers and the five search intents. Live search establishes relevance, but the original answers lack citations that would confirm which pages ChatGPT used. The first three guides are the strongest leads for brand lists. Supplier guides reflect their publishers’ commercial interests.
+
+Brand names below cover featured cutlery or foodware brands and suppliers. No publisher below advertised an open product-review program on the pages checked. Contact links are general inquiries. For Reddit, the linked discussion is the research source. No product pitch channel was identified. Use those angles in Bambi’s own content.
+
+| Page and publisher | Brands or suppliers featured | Submission or contact path | One-line Bambi’s angle |
+|---|---|---|---|
+| 1. [Top 10 compostable cutlery manufacturers](https://www.chinawood.com/blog/Top-10-Compostable-Cutlery-Manufacturers-Worldwide-2026-Buyer%27s-Guide_b30718) · YADA | YADA, Greenwood, Bioleader, Vegware, World Centric, EcoBifrost, Nature Cutlery, Shenglin, Sabert, PacknWood | [Sales inquiries](https://www.chinawood.com/contact-us.htm) | Suggest a US small-order sidebar comparing uncoated bamboo with PLA and CPLA utensils. |
+| 2. [Seven compostable foodware brands](https://purecompostables.com/7-compostable-brands-building-the-future-of-foodware/) · Pure Compostables | World Centric, Eco-Products, Vegware, Stalk Market, BioPak, Repurpose, Genpak Harvest. Also mentions Ecovative, NaturePulp and CarbonLite. | [Contact](https://purecompostables.com/contact/) | Offer Bambi’s as a specialist example for readers who want cutlery without bioplastic or a surface coating. |
+| 3. [Disposable bamboo cutlery manufacturers and suppliers](https://youchengbamboo.com/top-disposable-bamaboo-cutlery-manufacturers-in-the-world/) · You Cheng | You Cheng, Holy City Straw Company, Ancheng, Hunan Herun Bamboo, Vinzor Wood, Tianjin Senyangwood, Greenwood, Direct Eco Green, Huaihua Hengyu, Ecolink | [Contact link from guide](https://youchengbamboo.com/contact-us/) could not be opened independently | Propose a section on where US hosts can buy a single 100-piece box without a factory order. |
+| 4. [Wooden disposable cutlery for events](https://ecolipak.com/blogs/usage-guide/pros-cons-wooden-disposable-cutlery-for-events) · ECO-Lipak | ECO-Lipak | [Contact](https://ecolipak.com/pages/contact) | Invite a side-by-side tasting of wood and Bambi’s uncoated bamboo with the same mild party foods. |
+| 5. [Disposable versus real wedding cutlery](https://www.reddit.com/r/Weddingsunder10k/comments/16n15xx) · Reddit, r/Weddingsunder10k | No cutlery brand evident in indexed comments | No pitch path | Show a photographed place setting and the "'$19.98 shipped price for 100 pieces, with counts by utensil. |
+| 6. [Campground wedding tableware](https://www.reddit.com/r/Weddingsunder10k/comments/twzf5q) · Reddit, r/Weddingsunder10k | No cutlery brand evident in indexed comments | No pitch path | Pair bamboo utensils with a plastic-free outdoor buffet checklist and a reminder to check the venue’s waste arrangements. |
+| 7. [Bamboo versus plastic wedding plates](https://www.reddit.com/r/weddingplanning/comments/1p2pqbz/bamboo_vs_plastic_plates/) · Reddit, r/weddingplanning | No cutlery brand evident in indexed comments | No pitch path | Address fears of snapping forks and ineffective knives by filming a test with salad and kebabs. |
+| 8. [Wooden utensil aftertaste and bamboo alternatives](https://www.reddit.com/r/AmItheAsshole/comments/101h625) · Reddit, r/AmItheAsshole | No cutlery brand evident in indexed comments | No pitch path | Answer the aftertaste question with a blind comparison that scores flavor and surface texture separately. |
+| 9. [Bulk disposable wooden cutlery buying guide](https://friendlybamboo.com/blog/bulk-disposable-wooden-cutlery-buying-guide/) · Friendly Bamboo | Friendly Bamboo | [Contact](https://friendlybamboo.com/contact-us/) | Suggest adding coating disclosure and an aftertaste check to the birch versus bamboo sample checklist. |
+| 10. [Complete guide to bamboo cutlery](https://friendlybamboo.com/blog/complete-guide-to-bamboo-cutlery/) · Friendly Bamboo | Friendly Bamboo | [Contact](https://friendlybamboo.com/contact-us/) | Offer a 100-piece US retail example for event planners trialing bamboo before a bulk purchase. |
+| 11. [Wooden versus bamboo cutlery for restaurants](https://dpack.com.au/blogs/news/wooden-cutlery-vs-bamboo-cutlery-restaurants) · DPack | DPack | [Contact](https://dpack.com.au/pages/contact-us) | Suggest a comparison of uncoated bamboo and wood using the same meal, with diners rating mouthfeel. |
+
+## 2. Taste claims to address
+
+| Source | Claim and evidence type |
+|---|---|
+| [WebstaurantStore product reviews](https://www.webstaurantstore.com/product-reviews/999GWP201.html) | Reviewers describe a wood flavor, particularly on first contact. These are individual reports about the reviewed product. |
+| [Reddit discussion of wooden utensils](https://www.reddit.com/r/AmItheAsshole/comments/101h625) | One diner reports lingering wood flavor. Another dislikes wood but reports no detectable bamboo flavor. |
+| [Reddit discussion of disposable wooden spoons](https://www.reddit.com/r/autisticspoonrating/comments/1xzawcs/in_defence_of_disposable_wooden_spoons/) | Commenters describe unpleasant flavor and texture together, making the two objections easy to conflate. |
+| [Celebration Packaging waxed wooden spork](https://www.celebration.co.uk/our-products/cutlery/wooden-cutlery/fsc-wooden-cutlery/105mm-waxed-wooden-spork-small/) | The seller credits wax with a smoother feel and prevention of wood flavor. |
+| [Bygreen catalogue, page 9](https://www.plasticfreenoosa.org/images/Bygreen_Catalogue_2022.pdf#page=9) | The supplier says a light wax layer removes timber flavor and improves the eating experience. |
+| [Insinc wooden cutlery](https://www.insinc.kiwi.nz/product/1862148) | The retailer says natural wax eliminates a dry wood taste. |
+
+**Recommended response.** Lead with the brand-supplied composition of 100% bamboo with no coating or bioplastic. The sources above do not establish that a coating is necessary or that omitting one prevents woody flavor. Publish a blind comparison of Bambi’s, uncoated birch and waxed birch before making a comparative taste claim. Report flavor and texture separately.
+
+## 3. NJ and NY wholesale prospects
+
+These suppliers carry compostable foodservice goods. Their interest in stocking Bambi’s is unconfirmed.
+
+| Supplier | Local presence and fit |
+|---|---|
+| [Green Pond Packaging](https://www.greenpondpackaging.com/pages/compostable-packaging-new-jersey) | New Jersey wholesale service for restaurants, caterers and cafés buying compostable packaging. |
+| [Eco Essential Products](https://ecoessentialproducts.com/pages/wholesale) | Mount Laurel, NJ shipping operation supplying foodservice and hospitality buyers in bulk. |
+| [EcoQuality](https://ecoqualityinc.com/) | [Brooklyn, NY](https://ecoqualityinc.com/pages/contact-us) restaurant supplier with disposable cutlery and compostable containers. |
+| [Popina](https://therealpopina.com/) | Brooklyn, NY supplier serving all five boroughs with bamboo and compostable goods for delis, cafés and caterers. |
+| [Redway Group](https://redwaygroup.com/go-green-with-redway/) | Red Hook, Brooklyn, NY distributor stocking compostable packaging for foodservice operators. |
+EOF
+git status --short -- aeo/research/citation-sources.md; grep -c '"'"'^| [0-9]'"' aeo/research/citation-sources.md" in /Users/jserur/Documents/CODING/bambis-static
+ succeeded in 0ms:
+?? aeo/research/citation-sources.md
+11
+
+codex
+Created `aeo/research/citation-sources.md` with 11 likely citation sources and pitch angles.
+Documented 6 taste-related claims and 5 NJ/NY wholesale prospects.
+Actual ChatGPT citation usage and product submission acceptance remain unconfirmed.
+tokens used
+22,248
+Created `aeo/research/citation-sources.md` with 11 likely citation sources and pitch angles.
+Documented 6 taste-related claims and 5 NJ/NY wholesale prospects.
+Actual ChatGPT citation usage and product submission acceptance remain unconfirmed.
