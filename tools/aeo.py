@@ -171,7 +171,7 @@ def redirect_page(target):
             f'<link rel="canonical" href="{url}"><meta name="robots" content="noindex">'
             f'<meta http-equiv="refresh" content="0; url={target}">'
             f'<script>location.replace({json.dumps(target)}+location.search+location.hash)</script></head>'
-            f'<body><p>This page moved to <a href="{target}">{url}</a>.</p></body></html>')
+            f'<body><h1>Page moved</h1><p>This page moved to <a href="{target}">{url}</a>.</p></body></html>')
 
 
 def inject(markup, head_bits):
@@ -184,7 +184,7 @@ def ld(graph):
 
 
 def run(out: Path, extra=()):
-    shop = (out / "shop.html").read_text()
+    shop = (out / "shop.html").read_text().split("<main", 1)[-1]
     m = re.search(r'<img src="(/assets/[^"]+)"', shop)
     image = BASE + (m.group(1) if m else "/")
     for name, (path, title) in PAGES.items():

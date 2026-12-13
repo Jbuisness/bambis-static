@@ -1,32 +1,33 @@
-// Shop gallery thumbnails
-document.querySelectorAll('[data-gallery]').forEach(function (g) {
-  var imgs = g.querySelectorAll('.bshop__main img');
-  var thumbs = g.querySelector('.bshop__thumbs');
-  imgs.forEach(function (img, i) {
-    var b = document.createElement('button');
-    b.type = 'button';
-    b.setAttribute('aria-label', 'Show photo ' + (i + 1));
-    b.innerHTML = '<img src="' + img.getAttribute('src') + '" alt="" loading="lazy">';
-    b.addEventListener('click', function () { show(i); });
-    thumbs.appendChild(b);
-  });
-  function show(i) {
-    imgs.forEach(function (im, j) { im.classList.toggle('is-active', i === j); });
-    thumbs.querySelectorAll('button').forEach(function (b, j) { b.setAttribute('aria-current', i === j); });
-  }
-  if (imgs.length) show(0);
+const menu = document.querySelector('.menu');
+document.addEventListener('click', event => {
+  if (!menu.contains(event.target)) menu.open = false;
 });
-
-// Checkout links not configured yet → disable instead of linking to "#"
-document.querySelectorAll('.btier').forEach(function (a) {
-  if (a.getAttribute('href') === '#') {
-    a.classList.add('is-disabled');
-    var go = a.querySelector('.btier__go');
-    if (go) go.textContent = 'Checkout coming soon';
+document.addEventListener('keydown', event => {
+  if (menu.open && event.key === 'Escape') {
+    menu.open = false;
+    menu.querySelector('summary').focus();
   }
 });
 
-// Close mobile menu after picking a link
-document.querySelectorAll('.bs-header__menu a').forEach(function (a) {
-  a.addEventListener('click', function () { a.closest('details').removeAttribute('open'); });
-});
+const gallery = document.querySelector('.gallery');
+if (gallery) {
+  const [main, ...thumbnails] = gallery.children;
+  for (const thumb of thumbnails) {
+    thumb.addEventListener('click', event => {
+      if (event.metaKey || event.ctrlKey || event.shiftKey) return;
+      event.preventDefault();
+      const previous = main.firstElementChild;
+      main.append(thumb.firstElementChild);
+      thumb.append(previous);
+      main.firstElementChild.loading = 'eager';
+      main.href = main.firstElementChild.src;
+      thumb.href = previous.src;
+    });
+  }
+  const bar = document.querySelector('.bar');
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(([entry]) => {
+      bar.hidden = entry.isIntersecting;
+    }).observe(document.querySelector('.tier'));
+  }
+}

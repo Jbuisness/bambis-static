@@ -9,7 +9,9 @@ from pathlib import Path
 
 BASE = "https://bambis.store"
 TODAY = datetime.date.today().isoformat()
-OLD_LINKS = {"/products/eco-friendly-bamboo-cutlery-set-1": "/shop.html", "/pages/faqs": "/faqs.html",
+OLD_LINKS = {"/blogs/news/us-plastic-cutlery-laws": "/blog/us-plastic-cutlery-laws.html",
+             "/blogs/news/how-much-cutlery-do-you-need-for-50-guests": "/blog/how-much-cutlery-for-50-guests.html",
+             "/products/eco-friendly-bamboo-cutlery-set-1": "/shop.html", "/pages/faqs": "/faqs.html",
              "/pages/why-bamboo": "/why-bamboo.html", "/pages/wholesale": "/wholesale.html",
              "/pages/our-story": "/story.html", "/pages/about-us": "/story.html", "/pages/contact": "/contact.html",
              "/pages/brand-facts": "/faqs.html", "/collections/all": "/shop.html"}
@@ -20,7 +22,9 @@ def inline(t):
     def link(m):
         href = OLD_LINKS.get(m.group(2).split("?")[0], m.group(2))
         ext = href.startswith("http") and "bambis.store" not in href
-        return f'<a href="{html.escape(href)}"{" rel=\"noopener\" target=\"_blank\"" if ext else ""}>{m.group(1)}</a>'
+        if ext:
+            return m.group(1)
+        return f'<a href="{html.escape(href)}">{m.group(1)}</a>'
     t = re.sub(r"\[([^\]]+)\]\(([^)\s]+)\)", link, t)
     t = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", t)
     t = re.sub(r"(?<![*\w])\*(?!\s)(.+?)(?<!\s)\*(?!\w)", r"<em>\1</em>", t)
@@ -75,18 +79,6 @@ def parse(path: Path):
             "desc": meta.get("Meta description", ""), "html": md(body.strip())}
 
 
-CSS = """<style>
-.bblog{max-width:72rem;margin:0 auto;padding:4rem 1.6rem 6rem;font-size:1.7rem;line-height:1.65}
-.bblog h1{font-size:clamp(3rem,6vw,4.6rem);line-height:1.1;margin:0 0 1rem}
-.bblog h2{font-size:2.4rem;margin:3.6rem 0 1rem}.bblog h3{font-size:1.9rem;margin:2.6rem 0 .8rem}
-.bblog__meta{opacity:.7;font-size:1.4rem;margin-bottom:2.4rem}
-.bblog__table{overflow-x:auto;margin:2rem 0}.bblog table{border-collapse:collapse;width:100%;font-size:1.5rem}
-.bblog th,.bblog td{border:1px solid rgba(31,42,36,.2);padding:.8rem 1rem;text-align:left;vertical-align:top}
-.bblog th{background:rgba(35,75,53,.08)}.bblog li{margin:.4rem 0}.bblog a{text-decoration:underline}
-.bblog__list{list-style:none;padding:0}.bblog__list li{margin:0 0 2.4rem}.bblog__list a{font-size:2.1rem;font-weight:700}
-</style>"""
-
-
 def run(out: Path, src: Path, page, write):
     posts = [parse(p) for p in sorted(src.glob("*.md"))]
     (out / "blog").mkdir(exist_ok=True)
@@ -101,7 +93,7 @@ def run(out: Path, src: Path, page, write):
                   {"@type": "ListItem", "position": 1, "name": "Home", "item": BASE + "/"},
                   {"@type": "ListItem", "position": 2, "name": "Blog", "item": BASE + "/blog/"},
                   {"@type": "ListItem", "position": 3, "name": p["title"], "item": url}]}]}
-        body = (CSS + f'<article class="bblog"><p class="bblog__meta"><a href="/blog/">Blog</a> · Last updated '
+        body = (f'<article class="bblog"><p class="bblog__meta"><a href="/blog/">Blog</a> · Last updated '
                 f'{datetime.date.today():%B %-d, %Y}</p><h1>{html.escape(p["title"])}</h1>{p["html"]}'
                 f'<p><a class="button" href="/shop.html">Shop the Set →</a></p></article>')
         markup = page(p["seo"], body, p["desc"], "/blog/")
@@ -110,7 +102,7 @@ def run(out: Path, src: Path, page, write):
         write(f"blog/{p['slug']}.html", markup)
     items = "".join(f'<li><a href="/blog/{p["slug"]}.html">{html.escape(p["title"])}</a><p>{html.escape(p["desc"])}</p></li>'
                     for p in posts)
-    index = page("Blog — Bambi's", CSS + f'<section class="bblog"><h1>The Bambi\'s Blog</h1>'
+    index = page("Blog — Bambi's", f'<section class="bblog"><h1>The Bambi\'s Blog</h1>'
                  f'<p>Straight answers about bamboo cutlery, composting and plastic-free hosting.</p>'
                  f'<ul class="bblog__list">{items}</ul></section>',
                  "Straight answers about bamboo cutlery, composting and plastic-free hosting.", "/blog/")
