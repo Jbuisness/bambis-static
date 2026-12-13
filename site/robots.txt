@@ -1,2 +1,9 @@
+# AI answer engines and search: allowed
 User-agent: *
 Allow: /
+
+# Training-only crawler that never cites sources
+User-agent: CCBot
+Disallow: /
+
+Sitemap: https://bambis.store/sitemap.xml

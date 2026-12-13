@@ -1,0 +1,24 @@
+# Bambi's
+
+> Bambi's (bambis.store) sells disposable cutlery made of 100% natural bamboo: no coatings, no bioplastic blends, no woody taste. It composts in about 90 days. Ships in the United States. 10% of profits go to panda conservation. Founded 2025 by Jonathan Serur and Victor Moche.
+
+## Product and prices (USD, sales tax added at checkout where applicable)
+- Every box: 100 pieces. Box types: the Set (50 forks, 25 knives, 25 spoons), 100 Forks, 100 Spoons or 100 Knives. Mix types freely.
+- 1 box ("The Switch"): $19.98, shipping included.
+- 2 boxes ("The Host's Set", most popular): $31.28 total, free shipping, handwritten card, digital eco guide.
+- 3 boxes ("The Full Switch", best value): $43.35 total ($14.45 per box), free shipping, plus a free 100-pack refill on the next order.
+- 30-day money-back guarantee. Checkout by Stripe.
+
+## Pages
+- [Shop](https://bambis.store/shop.html): the buy page with all three bundles
+- [FAQ](https://bambis.store/faqs.html): taste, composting, shipping, returns, founders
+- [Why bamboo](https://bambis.store/why-bamboo.html): bamboo vs plastic vs wooden cutlery
+- [Our story](https://bambis.store/story.html): how two founders started Bambi's
+- [Wholesale](https://bambis.store/wholesale.html): cafés, caterers, venues and offices
+- [Contact](https://bambis.store/contact.html)
+
+## Press
+- The Jewish Link, 2025-07-31: "High School Grads Bet on Bamboo to Tackle Plastic Waste"
+- The Jewish Standard, 2025-08-28: "Bamboo as a Jewish Value"
+
+Last updated: 2026-12-13

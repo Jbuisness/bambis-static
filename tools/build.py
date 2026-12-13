@@ -245,7 +245,8 @@ def build():
     write("thanks.html", page("Thank you — Bambi's", (SRC / "thanks.html").read_text(), "Order confirmed."))
     write("404.html", page("Not found — Bambi's", (SRC / "404.html").read_text(), "Page not found."))
     (OUT / "CNAME").write_text("bambis.store\n")
-    (OUT / "robots.txt").write_text("User-agent: *\nAllow: /\n")
+    import aeo
+    aeo.run(OUT)
     leftover = [p for p in OUT.rglob("*.html") if re.search(r'bambis\.store/cdn|cdn\.shopify\.com', p.read_text())]
     print("pages still referencing Shopify CDN:", [p.name for p in leftover])
 
