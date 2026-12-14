@@ -33,7 +33,7 @@ def page(title, body, desc, active=""):
                      zip(aeo.ORG_NODE["sameAs"], ["Instagram", "TikTok", "Facebook"]))
     bar = ""
     if 'id="buy"' in body:
-        bar = '<aside class="bar">From $14.45/box <a class="button" href="#bundles">Pick a bundle →</a></aside>'
+        bar = '<aside class="bar">Save up to 42% · from $14.45/box <a class="button" href="#bundles">Pick a bundle →</a></aside>'
     return template("shell", title=html.escape(title), desc=html.escape(desc), logo=LOGO,
                     nav=links, email=EMAIL, body=body, social=social, bar=bar)
 
