@@ -10,6 +10,8 @@
 
 ## Wrong or risky claims
 
+**Correction (later on 2026-12-13):** $16.99 is the 1-box price before $2.99 shipping ($16.99 + $2.99 = $19.98), and the redesigned shop page now shows exactly that. So the $16.99 and $2.99 figures in rows 1–2 are right without shipping, not wrong. The real problems are the $21.89 strikethrough, the old 2- and 3-box totals ($30.58, $43.32), and Gemini attaching the refill to the 2-box bundle (it belongs to the 3-box). llms.txt now spells out "$19.98 delivered ($16.99 + $2.99 shipping)".
+
 | # | Claim in the answer | Truth | Where the AI got it | Fix |
 |---|---|---|---|---|
 | 1 | "$16.99, reduced from $21.89" per box (ChatGPT b02, b04; Gemini b01, b02, b04) | Live checkout: 1 box $19.98 shipped, 2 for $31.28, 3 for $43.35 | **`site/index.html` line 179** still shows `$16.99` with `$21.89` struck through (the old spotlight block from the Shopify snapshot) | Replace the homepage spotlight price with the live tiers. One price everywhere. |

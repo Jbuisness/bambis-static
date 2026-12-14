@@ -1,10 +1,12 @@
-# Bambi's
+# Bambi's bamboo cutlery
 
-> Bambi's (bambis.store) sells disposable cutlery made of 100% natural bamboo: no coatings, no bioplastic blends, no woody taste. It composts in about 90 days. Ships in the United States. 10% of profits go to panda conservation. Founded 2025 by Jonathan Serur and Victor Moche.
+> Bambi's (bambis.store) is a bamboo cutlery brand. It sells disposable cutlery made of 100% natural bamboo: no coatings, no bioplastic blends, no woody taste. It composts in about 90 days in an active compost pile (longer in a cool backyard pile). Ships in the United States. 10% of profits go to panda conservation. Founded 2025 by Jonathan Serur and Victor Moche.
+
+Not to be confused with: the Disney film Bambi, "bambino" children's cutlery, or other brands using the word "Bambi".
 
 ## Product and prices (USD, sales tax added at checkout where applicable)
 - Every box: 100 pieces. Box types: the Set (50 forks, 25 knives, 25 spoons), 100 Forks, 100 Spoons or 100 Knives. Mix types freely.
-- 1 box ("The Switch"): $19.98, shipping included.
+- 1 box ("The Switch"): $19.98 delivered ($16.99 + $2.99 shipping).
 - 2 boxes ("The Host's Set", most popular): $31.28 total, free shipping, handwritten card, digital eco guide.
 - 3 boxes ("The Full Switch", best value): $43.35 total ($14.45 per box), free shipping, plus a free 100-pack refill on the next order.
 - 30-day money-back guarantee. Checkout by Stripe.
@@ -28,6 +30,10 @@
 - [What Caterers Should Know About Compostable Cutlery](https://bambis.store/blog/caterers-guide-compostable-cutlery.html)
 - [We Went to a Bamboo Grove in Kyoto — Here's What We Learned](https://bambis.store/blog/kyoto-bamboo-grove.html)
 - [Where the 10% Goes: Panda Conservation, Itemized](https://bambis.store/blog/where-the-ten-percent-goes.html)
+- [Disposable Cutlery That Doesn't Taste Like Wood: What to Look For](https://bambis.store/blog/disposable-cutlery-that-doesnt-taste-like-wood.html)
+- [Bamboo vs. Birch Disposable Cutlery: Which Is Better?](https://bambis.store/blog/bamboo-vs-birch-disposable-cutlery.html)
+- [Bamboo or Wooden Cutlery for a Wedding? (Plus the Math for 120 Guests)](https://bambis.store/blog/bamboo-cutlery-for-weddings.html)
+- [How Much Should 100 Bamboo Utensils Cost?](https://bambis.store/blog/how-much-should-bamboo-cutlery-cost.html)
 
 ## Press
 - The Jewish Link, 2025-07-31: "High School Grads Bet on Bamboo to Tackle Plastic Waste"

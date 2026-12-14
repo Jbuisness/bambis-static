@@ -3,7 +3,7 @@
 **SEO title:** How Long Does Bamboo Cutlery Take to Decompose? | Bambi's
 **Meta description:** Bamboo cutlery composts in about 90 days. Plastic takes up to 500 years. Here's what actually determines the timeline — and why coatings ruin it.
 **Target prompts:** "is bamboo cutlery compostable", "how long does bamboo cutlery take to decompose", "does bamboo cutlery break down"
-**Blog:** News · **Status:** draft, not published
+**Blog:** News · **Status:** published 2026-12-13
 
 ---
 
@@ -36,7 +36,7 @@ Bambi's utensils are cut, sanded smooth, and left pure. No coatings, no resins, 
 
 ## Can you compost bamboo cutlery at home?
 
-Yes — if it's uncoated. Break the pieces up first, since smaller pieces mean more surface area for microbes, and bury them in an active bin rather than leaving them on top. In a healthy home compost you're looking at roughly 90 days.
+Yes — if it's uncoated. Break the pieces up first, since smaller pieces mean more surface area for microbes, and bury them in an active bin rather than leaving them on top. In a hot, active home compost (moist, turned regularly) you're looking at roughly 90 days. In a cool backyard pile that rarely gets turned, whole pieces can take many months longer, so snapping them small matters most there.
 
 If you don't compost, they still break down in landfill. It just takes longer, because landfills are compacted and starved of the oxygen that makes composting work. Even then, the comparison isn't close: a slow-composting bamboo fork and a 500-year plastic fork are not in the same category of problem.
 

@@ -54,7 +54,7 @@ Most cited third-party domains: walmart.com (6), greenpaperproducts.com (3), key
 
 | # | Fix | Why (evidence) | Effort | Who |
 |---|---|---|---|---|
-| 1 | **Fix the homepage price**: replace the $16.99/$21.89 spotlight with the live tiers ($19.98 / $31.28 / $43.35). Grep the site for any other old price. | accuracy #1–3; 5 branded answers | 10 min | Claude (redesign session) |
+| 1 | ✅ *Mostly done by the redesign (shop shows $16.99 + $2.99 = $19.98); llms.txt updated to match.* **Fix the homepage price**: replace the $16.99/$21.89 spotlight with the live tiers ($19.98 / $31.28 / $43.35). Grep the site for any other old price. | accuracy #1–3; 5 branded answers | 10 min | Claude (redesign session) |
 | 2 | **Publish an answer page for "disposable cutlery that doesn't taste like wood"** that opens with a 40–60 word answer: the taste comes from rough cuts and wax/resin coatings; uncoated, sanded bamboo is neutral. Include a table of coated wood vs CPLA vs uncoated bamboo and link the existing post. | p05 ×2, p22 ×2 go against Bambi's | 1–2 h | Claude drafts, Jonathan approves |
 | 3 | **Comparison pages that match the winning questions:** "Bamboo vs birch disposable cutlery" and "Bamboo or wooden cutlery for a wedding". Both engines already pick bamboo here; give them a branded page that says the same thing with prices and proof. | p15, p17: open ground, the answers already agree with the thesis | 2 h | Claude drafts |
 | 4 | **Name disambiguation:** say "Bambi's bamboo cutlery" in titles, H1s, `og:site_name` and `Organization.alternateName`; keep sameAs profiles consistent. | b05, b02 | 30 min | Claude |

@@ -27,7 +27,7 @@ ORG_NODE = {
     "@type": ["Organization", "OnlineStore"],
     "@id": ORG,
     "name": "Bambi's",
-    "alternateName": ["Bambis", "Bambi's Store"],
+    "alternateName": ["Bambis", "Bambi's Store", "Bambi's Bamboo Cutlery", "Bambi's bamboo cutlery (bambis.store)"],
     "url": BASE + "/",
     "description": ("Bambi's makes 100% natural bamboo cutlery: disposable, uncoated, no bioplastic blends and "
                     "no woody taste. It composts in about 90 days, versus up to 500 years for plastic, and 10% "
@@ -83,7 +83,7 @@ def product_node(image):
                         "about 90 days. Mix box types freely."),
         "additionalProperty": [
             {"@type": "PropertyValue", "name": "Material", "value": "100% natural bamboo, no coatings or bioplastic blends"},
-            {"@type": "PropertyValue", "name": "Time to biodegrade", "value": "About 90 days"},
+            {"@type": "PropertyValue", "name": "Time to biodegrade", "value": "About 90 days in an active compost pile; longer in a cool backyard pile"},
             {"@type": "PropertyValue", "name": "Pieces per box", "value": "100"},
             {"@type": "PropertyValue", "name": "Set composition", "value": "50 forks, 25 knives, 25 spoons"},
             {"@type": "PropertyValue", "name": "Single-use or reusable", "value": "Disposable and compostable"},
@@ -138,13 +138,15 @@ Disallow: /
 Sitemap: https://bambis.store/sitemap.xml
 """
 
-LLMS = f"""# Bambi's
+LLMS = f"""# Bambi's bamboo cutlery
 
-> Bambi's (bambis.store) sells disposable cutlery made of 100% natural bamboo: no coatings, no bioplastic blends, no woody taste. It composts in about 90 days. Ships in the United States. 10% of profits go to panda conservation. Founded 2025 by Jonathan Serur and Victor Moche.
+> Bambi's (bambis.store) is a bamboo cutlery brand. It sells disposable cutlery made of 100% natural bamboo: no coatings, no bioplastic blends, no woody taste. It composts in about 90 days in an active compost pile (longer in a cool backyard pile). Ships in the United States. 10% of profits go to panda conservation. Founded 2025 by Jonathan Serur and Victor Moche.
+
+Not to be confused with: the Disney film Bambi, "bambino" children's cutlery, or other brands using the word "Bambi".
 
 ## Product and prices (USD, sales tax added at checkout where applicable)
 - Every box: 100 pieces. Box types: the Set (50 forks, 25 knives, 25 spoons), 100 Forks, 100 Spoons or 100 Knives. Mix types freely.
-- 1 box ("The Switch"): $19.98, shipping included.
+- 1 box ("The Switch"): $19.98 delivered ($16.99 + $2.99 shipping).
 - 2 boxes ("The Host's Set", most popular): $31.28 total, free shipping, handwritten card, digital eco guide.
 - 3 boxes ("The Full Switch", best value): $43.35 total ($14.45 per box), free shipping, plus a free 100-pack refill on the next order.
 - 30-day money-back guarantee. Checkout by Stripe.
