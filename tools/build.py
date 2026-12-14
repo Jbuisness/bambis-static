@@ -38,7 +38,14 @@ def page(title, body, desc, active=""):
                     nav=links, email=EMAIL, body=body, social=social, bar=bar)
 
 
+def _ver(name):
+    import hashlib
+    return hashlib.sha1((SRC / name).read_bytes()).hexdigest()[:8]
+
+
 def write(name, markup):
+    for asset in ("site.css", "site.js"):  # cache-bust so deploys show up immediately
+        markup = markup.replace(f'"/assets/{asset}"', f'"/assets/{asset}?v={_ver(asset)}"')
     (OUT / name).write_text(markup)
     print("wrote", name, len(markup))
 
