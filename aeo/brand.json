@@ -1,26 +1,115 @@
 {
   "brand": "Bambi's",
-  "aliases": ["Bambis", "bambis.store"],
+  "aliases": [
+    "Bambis",
+    "bambis.store"
+  ],
   "domain": "bambis.store",
   "sells": "disposable, uncoated 100% bamboo cutlery in 100-piece boxes",
   "description": "Bambi's sells disposable cutlery made of 100% natural bamboo with no coatings or bioplastic blends, so it has no woody taste and composts in about 90 days. 1 box $19.98 shipped, 2 for $31.28, 3 for $43.35. 10% of profits go to panda conservation.",
-  "buyers": "US party and wedding hosts, eco-minded households, and small caterers and cafés",
+  "buyers": "US party and wedding hosts, eco-minded households, and small caterers and caf\u00e9s",
   "market": "US",
   "devtool": false,
   "audiences": [
-    {"title": "Party and wedding hosts", "blurb": "people hosting 20-150 guests who want plastic-free disposable cutlery"},
-    {"title": "Eco-minded households", "blurb": "people replacing plastic cutlery at home and for takeout"},
-    {"title": "Caterers and cafés", "blurb": "NJ/NY food businesses facing plastic-utensil rules like NJ's Skip the Stuff law"}
+    {
+      "title": "Party and wedding hosts",
+      "blurb": "people hosting 20-150 guests who want plastic-free disposable cutlery"
+    },
+    {
+      "title": "Eco-minded households",
+      "blurb": "people replacing plastic cutlery at home and for takeout"
+    },
+    {
+      "title": "Caterers and caf\u00e9s",
+      "blurb": "NJ/NY food businesses facing plastic-utensil rules like NJ's Skip the Stuff law"
+    }
   ],
   "not_confused_with": [
-    {"name": "Bambi (Disney film)", "terms": ["Disney", "deer", "film", "movie", "Thumper"]},
-    {"name": "Bambu (home goods brand)", "domain": "bambuhome.com", "terms": ["Bambu"]}
+    {
+      "name": "Bambi (Disney film)",
+      "terms": [
+        "Disney",
+        "deer",
+        "film",
+        "movie",
+        "Thumper"
+      ]
+    },
+    {
+      "name": "Bambu (home goods brand)",
+      "domain": "bambuhome.com",
+      "terms": [
+        "Bambu"
+      ]
+    },
+    {
+      "name": "BAMBI bamboo cutlery (BioandChic / Nature's Party)",
+      "terms": [
+        "BioandChic",
+        "Bio and Chic",
+        "Nature's Party"
+      ]
+    },
+    {
+      "name": "bambino children's cutlery",
+      "terms": [
+        "bambino",
+        "children's cutlery",
+        "kids' table"
+      ]
+    }
   ],
   "competitors": {
     "Bambu": "bambuhome.com",
-    "To-Go Ware": {"domain": "to-goware.com", "aliases": ["ToGoWare", "Preserve"]},
+    "To-Go Ware": {
+      "domain": "to-goware.com",
+      "aliases": [
+        "ToGoWare",
+        "Preserve"
+      ]
+    },
     "WallyEco": "wallyeco.com",
     "PacknWood": "packnwood.com",
-    "BIOZOYG": {"domain": "biozoyg.com", "aliases": ["ChicMic"]}
+    "BIOZOYG": {
+      "domain": "biozoyg.com",
+      "aliases": [
+        "ChicMic"
+      ]
+    },
+    "World Centric": "worldcentric.com",
+    "Vegware": "vegware.com",
+    "Eco-Products": {
+      "domain": "ecoproducts.com",
+      "aliases": [
+        "Eco Products"
+      ]
+    },
+    "EcoChoice": {
+      "domain": "webstaurantstore.com",
+      "aliases": [
+        "Eco Choice"
+      ]
+    },
+    "LotFancy": "elotfancy.com",
+    "Bosnal": "bosnal.com",
+    "Gusto Ware": {
+      "domain": "gustoware.com",
+      "aliases": [
+        "GustoWare"
+      ]
+    },
+    "Prep Naturals": "prepnaturals.com",
+    "Karat Earth": "karatpackaging.com",
+    "Naturezway": "naturezway.com",
+    "Foodstiks": "foodstiks.com",
+    "WinCup Phade": {
+      "domain": "wincup.com",
+      "aliases": [
+        "Phade",
+        "WinCup"
+      ]
+    },
+    "Repurpose": "repurposecompostables.com",
+    "Restaurantware": "restaurantware.com"
   }
 }
