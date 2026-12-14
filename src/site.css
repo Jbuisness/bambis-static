@@ -70,9 +70,9 @@ summary {cursor:pointer}
 .stats div {width:clamp(155px,23vw,300px);font-size:clamp(.85rem,1.5vw,1.35rem);font-weight:bold;line-height:1.15;border:2px solid;box-shadow:4px 5px}
 .stats {position:relative;overflow:hidden}
 .stats>div {position:relative;z-index:1}
-.doodle {position:absolute;z-index:0;color:var(--green);pointer-events:none;width:clamp(22px,2.6vw,38px)}
+.doodle {position:absolute;z-index:0;color:var(--green);pointer-events:none;width:clamp(20px,2.3vw,32px)}
 .doodle svg,.doodle img {display:block;width:100%;height:auto}
-.doodle img {width:clamp(38px,4.2vw,64px)}
+.doodle.deer {width:clamp(42px,4.6vw,68px)}
 .d1 {left:6%;top:14%;transform:rotate(-24deg)}
 .d2 {left:3%;bottom:12%;transform:rotate(-8deg)}
 .d3 {left:30%;top:6%;transform:rotate(18deg)}
