@@ -142,6 +142,43 @@ dropship clones, Chinese OEM factories, Pocket FM/drama apps matching on keyword
   "customers", which Bambi's won't use ([AI video DTC guide](https://www.editclub.co/blog/ai-video-ads-guide/),
   [adgpt](https://adgpt.com/blog/ai-video-ads-scale-dtc-creative-beat-fatigue)).
 
+## Reference from the user: the Woodsen breakdown on X (added 2026-12-15)
+
+[Adam Taylor (@adamtaylorl), Dec 15 2026](https://x.com/adamtaylorl/status/2132792802949923275), 16K views, 322 bookmarks:
+*"Pay the f*ck attention to what Woodsen is doing with their creative right now. 2,400+ ads live for a set of wooden spoons."*
+The attached video is one of Woodsen's story ads: an Amish barn-raising scene and a man eating soup with a metal spoon, with burned-in word-by-word
+captions ("barn raising," "my husband took…"). The attached image is their product page: **"The Utensil Set That Won't Melt Into Your
+Food"**, "4.7/5 from 80,384+ customers", 7-piece acacia set. Their site shows $99, "save 50%".
+Replies split between "that format has been crushing for us as well" and "They'll teach how to fraud people?". Marketers rate the system highly and
+also read the narrators as invented.
+
+**Anatomy of a Woodsen 20-second cutdown** (ID 1174063468689017, launched Dec 14):
+0–2 s a face to camera with a big caption hook → ~5 s the branded product held up → ~11 s hand + spoon close-up with a caption →
+~18 s a branded end card (the set in its crock, one claim line, a CTA button). Every long story ad is cut down into this shape too.
+
+**What Bambi's takes from it:** the *system*, not the actors. (1) One fixed body copy and offer, (2) dozens of hooks and lengths
+launched continuously, (3) a story or test the viewer remembers, (4) the same end card every time. The face-to-camera hook gets replaced by a
+**text-only hook over a real product shot**, or by **Jonathan on his real phone**. Brief B13 in `BRIEFS.md` is this structure.
+The user's "Blended Spoons" brand is most likely Woodsen. It is by far the most-advertised wooden-spoon brand (74 of 102 active videos for `acacia utensils` come from its
+"Non-Toxic Kitchen Finds" page), so it stands in until the link arrives.
+
+**Background-agent web findings (Dec 15):**
+- **Woodsen's own page:** a third-party tracker (Sprites.ai, a vendor) counts 225 ads as of Dec 7, with a median run of 17 days, a longest of 156 days, and 67 launched in 7 days ([sprites.ai](https://www.sprites.ai/woodsen-ads)). The ~2,400 must include the sister pages.
+- **Offer:** 4/7/10-piece sets at $69/$99/$149, all "50% off". A free holder for "Today Only" with a 15-minute countdown, plus lifetime replacement.
+- **Gaps in their claims:** "80,000+" and "400,000+ families" appear in different ads. The site claims 4.7 from 80,241+ customers, while product pages show 142–932 reviews. Trustpilot has 4.4 from 556.
+- **Jar test:** the press says it mostly shows wood colour reacting to heat ([AOL](https://www.aol.com/articles/why-never-boil-wooden-spoons-185900281.html)).
+- **Rules:** the FTC's Consumer Review Rule bans testimonials from reviewers who don't exist, AI-generated ones included, at up to ~$53k per violation ([DLA Piper](https://www.dlapiper.com/en/insights/publications/2026/07/ftcs-2026-enforcement-approach-to-fake-reviews-takes-shape-takeaways-for-companies)). That backs Bambi's no-AI-customer rule.
+
+### 9. Everything Envy: faceless 11-second POV demo, live for 9 months ★★★★
+- ID 1357882849437958, since **Mar 17, 2026** (3 ads use it; a sibling since Apr 10). Instagram, 0:11. Glass microwave cover, shot
+  POV with no face: close the microwave, the cover sits over the bowl. Copy: *"If you're tired of wiping down the microwave… same👀 … AND
+  there's no weird plastic smell."* CTA: comment "COVER" to get a DM.
+- **Takeaway:** the longest-running kitchen ad found is **11 seconds with no person, one action, and a sensory flaw of plastic named
+  in the copy**. That's the cheapest format for Bambi's to make with AI and is now brief B14.
+
+Other long-runners in `non toxic kitchen` (not utensils, format only): Gourmetific ceramic cookware (since Dec 2024 / Oct 2026, ✅ checklist
+copy, creator partnership versions), Mason Genie (since Mar 2025, 0:58 "quickest, easiest way…" demo), Plateful (since Jun 20, 2:37).
+
 ## Still to do
 - The brand the user called "Blended Spoons" was not forwarded. No advertiser by that name exists in the US library (keyword
   search returned unrelated pages). Closest wooden-spoon advertisers found: **Woodsen**, **Grove & Spoon** (acacia sets,

@@ -191,6 +191,34 @@ opening and the forks spilling onto a table. Ten seconds of real ASMR beats any 
 
 **Alt texts:** "Me explaining to my aunt that the fork is bamboo and, no, it doesn't taste like wood" · "Me: hosts 25 people. Also me: zero plastic in the trash."
 
+## B13 · The Woodsen system, done honestly · The Set (then every box type)
+**Adapts:** Woodsen's cutdown anatomy (SWIPE "Reference from the user"). This is a **template** rather than a single ad: one body and
+end card, many hooks.
+**Length:** 20 s
+
+| Time | Shot | On-screen text |
+|---|---|---|
+| 0–2 s | **Hook slot.** Swap in any hook from B01–B12, or REAL: Jonathan to camera saying one line | e.g. **"Your party fork takes longer to leave than you do."** |
+| 2–6 s | `box-02` push-in | **100 pieces of pure bamboo.** |
+| 6–11 s | `set-01` → `knife-01` (two 2.5 s cuts) | **No coatings. No woody taste. Serrated knives.** |
+| 11–16 s | `life-01` slow arc | **Splinter-free. Composts in ~90 days.** |
+| 16–20 s | **Fixed end card** (identical in every version): `box-01`, "Bambi's", the price line if verified, button | **Switch sides → bambis.store** |
+
+**Production:** make the body (2–20 s) once and render 10+ hook versions. Name files `B13-h01…h10`. Never put a generated person in the hook slot.
+
+## B14 · Faceless 10-second POV: "takeout night" · 100 Forks
+**Adapts:** Everything Envy's 11-second POV demo (live 9 months): no face, one action, a sensory flaw of plastic named in the copy.
+**Length:** 10 s
+
+| Time | Shot | On-screen text |
+|---|---|---|
+| 0–3 s | `life-02` (bowl) top-down, very slow push-in, as if over your own table | **Takeout night, minus the plastic fork.** |
+| 3–7 s | `fork-02` (forks already in hands in the photo), slight tilt only | **100% bamboo. No coatings. No woody taste.** |
+| 7–10 s | `box-06` | **100 forks · bambis.store** |
+
+**Caption copy (Meta primary text):** "Tired of the plastic fork that comes with takeout… same 👀 100% bamboo, no coatings, and no woody taste."
+**REAL option:** a 10 s phone clip of Jonathan's own takeout with a Bambi's fork, filmed POV. That's the exact Everything Envy format.
+
 ---
 
 ## Test plan (only after the store gate in the marketing skill: store conversion rate ≥1%)
