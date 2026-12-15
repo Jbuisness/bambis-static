@@ -183,3 +183,5 @@ copy, creator partnership versions), Mason Genie (since Mar 2025, 0:58 "quickest
 - The brand the user called "Blended Spoons" was not forwarded. No advertiser by that name exists in the US library (keyword
   search returned unrelated pages). Closest wooden-spoon advertisers found: **Woodsen**, **Grove & Spoon** (acacia sets,
   ID 1501397145332908, Nov 22, 3:56), **Acawood**, **Zulay**. Add a section here once the link arrives.
+- Woodsen (covered above) is the working assumption for that brand until the link arrives.
+- Not swept, by choice (scope closed 2026-12-15): long-running video ads from small eco brands (Blueland, Stasher, etc.).
