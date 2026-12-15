@@ -179,7 +179,7 @@ Where "Send to" is a URL, paste the email body into their contact form, with no 
 | 5 | Dobbin St | Brooklyn (Williamsburg), NY | venue | hello@dobbinst.com | I saw your sustainable bar package, the one that cuts out plastic and composts the waste. Cutlery is the obvious next piece. |
 | 6 | WG Caters | Englewood, NJ | caterer | info@wgcaters.com | We're practically neighbors. Bambi's is in Englewood too, a few minutes from your kitchen on West Palisade. |
 | 7 | Parathas & Platters | Englewood, NJ | caterer | parathasandplattersenglewood@gmail.com | We're both on Palisade Ave in Englewood, and with a 10-box minimum on your halal boxed lunches, you go through a lot of forks. |
-| 8 | The Good Neighbor Juice Bar | Englewood, NJ | cafe | tgnstore@goodneighborjuicebar.com | We're an Englewood business too, and I like that you give 10% of gross to kids in low-income Englewood homes. We give 10% of profits to panda conservation, so we think the same way. |
+| 8 | The Good Neighbor Juice Bar | Englewood, NJ | cafe | tgnstore@goodneighborjuicebar.com | We're an Englewood business too, and I like that you give 10% of gross to kids in low-income Englewood homes. |
 | 9 | Power Plant Kitchen (Boycemode) | Jersey City, NJ | caterer | info@boycemode.com | An all-plant-based catering kitchen in Jersey City is about the best home I can think of for a fork with no plastic in it. |
 | 10 | Magic Mike's Smoked Meat | Teaneck, NJ | food_truck | Info@MagicMikesSmoked.com | Teaneck-style BBQ needs a knife that can get through brisket, and I'm ten minutes away in Englewood. |
 | 11 | Common Ground Compost | NYC, NY | planner | events@commongroundcompost.com | Your team advises event clients on which serviceware to buy, so I'd like you to have tried ours before you recommend anything. |
@@ -212,7 +212,7 @@ Where "Send to" is a URL, paste the email body into their contact form, with no 
 | 38 | Jillicious Foods & Events | Brooklyn, NY | caterer | hello@jilliciousfoods.com | Your weekly office menus say sustainability is part of the brief, and cutlery is usually the piece that gets missed. |
 | 39 | FoodtoEat | NYC, NY | caterer | letseat@foodtoeat.com | You connect offices with immigrant-, women- and minority-run caterers. We're a small founder-run company too, and our cutlery could go out with those orders. |
 | 40 | Eat Offbeat | Manhattan (Chelsea Market), NY | caterer | catering@eatoffbeat.com | Your Chelsea Market drop-off orders for smaller groups are the kind where every guest needs their own set of cutlery. |
-| 41 | Emma's Torch | Brooklyn (Carroll Gardens), NY | caterer | info@emmastorch.org | Your platters and drop-off menu support refugees and survivors of trafficking. We're a small mission-led company too (10% of profits go to panda conservation). |
+| 41 | Emma's Torch | Brooklyn (Carroll Gardens), NY | caterer | info@emmastorch.org | Your platters and drop-off menu support refugees and survivors of trafficking. |
 | 42 | Pies 'n' Thighs | Brooklyn (Williamsburg/Park Slope), NY | caterer | catering@piesnthighs.com | Fried chicken trays for an office need a fork that won't snap in a thigh. |
 | 43 | Edy's Grocer | Brooklyn (Greenpoint), NY | caterer | edysgrocer@gmail.com | Your Brown Paper mezze boards go out to company events, and they need forks that belong next to them. |
 | 44 | Brooklyn Grange | Brooklyn (Navy Yard/Sunset Park), NY | venue | info@brooklyngrangefarm.com | Your Compost Dinners, where everything guests used got repurposed, are the reason I'm writing. |
