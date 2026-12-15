@@ -181,8 +181,9 @@ footer a:hover {text-decoration:underline}
   .shop {display:block}
   .shop>div:last-child {margin-top:2rem}
   .shop .gallery {position:sticky;top:var(--hh,60px);z-index:3;background:var(--cream);padding:.5rem 0}
-  .shop .gallery a:first-child img {width:100%;object-fit:cover;max-height:100vh;border-radius:18px}
+  .shop .gallery a:first-child {display:flex;justify-content:center}
+  .shop .gallery a:first-child img {aspect-ratio:auto;width:auto;max-width:100%;height:auto;max-height:70vh;object-fit:contain;border-radius:18px}
   .shop .gallery.stuck a:not(:first-child) {display:none}
-  .shop .gallery.stuck a:first-child img {max-height:44vw}
+  .shop .gallery.stuck a:first-child img {height:46vw;max-height:none}
   .shop .gallery.stuck {box-shadow:0 8px 12px -10px rgba(20,39,28,.35)}
 }
