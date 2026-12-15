@@ -1,13 +1,15 @@
-# Bambi's product base model (awaiting approval)
+# Bambi's product base model v2 (awaiting approval)
 
-Real pixels only. Background removal (rembg isnet) + hole fill + mild colour balance; nothing redrawn.
+Real pixels only. Edge masks come from colour distance to the plain photo background, so tips, serrations and squared handle ends are intact, with a 1 to 2 px antialiased edge and background colour removed from edge pixels. No AI, no redrawing.
 
-| Cutout | Source |
-|---|---|
-| box-closed-front | marketing/video/refs/unbox/box-03-front-flat-deer.jpg (500 px; hard window light baked in) |
-| box-open-set | marketing/video/out/unbox/real-open-4.0.jpg (frame of Jonathan's real clip; lid glare, set looks pale; +15% saturation) |
-| fork, spoon, knife | marketing/video/refs/set-01-knife-fork-spoon.jpg (1080 px, one photo, split along the gaps between handles) |
+| Cutout | Source | Size |
+|---|---|---|
+| box-closed-3q | ~/Desktop/Bambis/Bambis Media/02 Product Photos/Misc Photos/IMG_1279.jpeg (phone original) | 2400 px max |
+| box-open-set | ~/Desktop/Bambis/Bambis product shots 2/IMG_1263.jpeg (phone original, straight-on) | 2400 px max |
+| spoon | Base Shots/6.png (middle spoon) | 134x619 |
+| fork | Base Shots/11.png (middle fork) | 108x651 |
+| knife | Base Shots/8.png (middle knife) | 101x704 |
 
-Real box facts the earlier AI images got wrong: deer faces LEFT, head and neck only (cropped), white serif "Bambi's" across the chest, "100% NATURAL BAMBOO" plus a fork/knife icon bottom right; inside lid says "Small Change, Big Impact."
+Limits: utensils are about 650 px long (the only clean, separated 1080 px shots), good for web and video up to about 1080 px and soft above that. No side or edge view exists. A straight-overhead flat-lay phone photo of the utensils spaced on white paper, plus one edge-on photo, would upgrade resolution and settle thickness.
 
-Known limits: closed box and open box are low-res (500 px / video frame); a sharper flat-lay photo of the box would upgrade them. Rebuild the sheet with build_sheet.py.
+See SPEC.md for the prompt constraint. Rebuild the sheet with build_sheet.py (needs Pillow and numpy).

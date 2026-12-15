@@ -1,7 +1,7 @@
 """Rebuild base-model-sheet.jpg and cream/*.jpg from cutouts/*.png (real pixels only)."""
 import os, numpy as np
 from PIL import Image, ImageDraw, ImageFont
-items=[('Closed box (front)','cutouts/box-closed-front.png'),('Open box, set in compartments','cutouts/box-open-set.png'),
+items=[('Closed box (3/4, deer lid)','cutouts/box-closed-3q.png'),('Open box, set in compartments','cutouts/box-open-set.png'),
        ('Fork','cutouts/fork.png'),('Spoon','cutouts/spoon.png'),('Knife (serrated)','cutouts/knife.png')]
 CW,CH,LAB=380,520,44; cream=(246,241,230)
 def checker(w,h):
