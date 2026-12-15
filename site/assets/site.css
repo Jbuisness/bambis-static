@@ -176,3 +176,13 @@ footer a:hover {text-decoration:underline}
 .boxes {display:flex;flex-wrap:wrap;gap:.4rem;list-style:none;padding:0;margin:.6rem 0 1rem}
 .boxes li {border:2px solid;border-radius:30px;padding:.3rem .8rem;font-size:.9rem}
 .boxes li b {font-weight:800}
+/* Mobile: product photo stays pinned (and shrinks) while you scroll the buy section */
+@media(max-width:759px){
+  .shop {display:block}
+  .shop>div:last-child {margin-top:2rem}
+  .shop .gallery {position:sticky;top:var(--hh,60px);z-index:3;background:var(--cream);padding:.5rem 0}
+  .shop .gallery a:first-child img {width:100%;object-fit:cover;max-height:100vh;border-radius:18px}
+  .shop .gallery.stuck a:not(:first-child) {display:none}
+  .shop .gallery.stuck a:first-child img {max-height:44vw}
+  .shop .gallery.stuck {box-shadow:0 8px 12px -10px rgba(20,39,28,.35)}
+}

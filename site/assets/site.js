@@ -31,3 +31,33 @@ if (gallery) {
     }).observe(document.querySelector('.tier'));
   }
 }
+
+// Mobile: pin the product photo under the header and shrink it while scrolling the buy section.
+const pin = document.querySelector('.shop .gallery');
+if (pin && 'IntersectionObserver' in window) {
+  const mobile = matchMedia('(max-width:759px)');
+  const header = document.querySelector('header');
+  const sentinel = document.createElement('div');
+  pin.before(sentinel);
+  let observer;
+  const setStuck = stuck => {
+    if (stuck === pin.classList.contains('stuck')) return;
+    const before = pin.offsetHeight;
+    pin.classList.toggle('stuck', stuck);
+    // keep the page from jumping: reserve the space the photo gave up
+    pin.style.marginBottom = stuck ? Math.max(0, before - pin.offsetHeight) + 'px' : '';
+  };
+  const arm = () => {
+    if (observer) observer.disconnect();
+    setStuck(false);
+    if (!mobile.matches) return;
+    const hh = header.offsetHeight;
+    document.documentElement.style.setProperty('--hh', hh + 'px');
+    observer = new IntersectionObserver(([entry]) => {
+      setStuck(!entry.isIntersecting && entry.boundingClientRect.top < hh);
+    }, {rootMargin: `-${hh}px 0px 0px 0px`});
+    observer.observe(sentinel);
+  };
+  arm();
+  mobile.addEventListener('change', arm);
+}
