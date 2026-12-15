@@ -1,0 +1,67 @@
+<style>
+.calc__form {display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));margin:1.5rem 0}
+.calc__form label {display:grid;gap:.4rem;font-weight:600}
+.calc__form input,.calc__form select {font:inherit;padding:.6rem .8rem;border:2px solid var(--ink);border-radius:.5rem;background:#fff}
+.calc__out {border:2px solid var(--ink);border-radius:.75rem;padding:1rem 1.25rem;background:var(--cream);margin-bottom:1.5rem}
+</style>
+<section class="prose calc" id="calc">
+<h2>How many forks, knives and spoons do you need?</h2>
+<p>Pick your guest count and how you're serving. We add a buffer for second trips and dropped forks, then turn it into boxes.</p>
+<form class="calc__form" onsubmit="return false">
+<label>Guests <input id="calc-guests" type="number" min="1" max="5000" value="50" inputmode="numeric"></label>
+<label>Serving style
+<select id="calc-style">
+<option value="plated">Plated dinner (fork, knife, spoon)</option>
+<option value="buffet">Buffet or BBQ (fork, knife)</option>
+<option value="single">Cake, dessert or salad only (1 fork)</option>
+<option value="soup">Soup, chili or ice cream (1 spoon)</option>
+</select></label>
+</form>
+<div class="calc__out" aria-live="polite">
+<p><strong id="calc-pieces"></strong></p>
+<p id="calc-boxes"></p>
+<p id="calc-price"></p>
+</div>
+<p><a class="button" href="/shop.html">Pick your boxes →</a></p>
+<h3>How the math works</h3>
+<ul>
+<li><strong>Plated:</strong> one fork, knife and spoon per guest, plus 10%.</li>
+<li><strong>Buffet or BBQ:</strong> one fork and knife per guest, plus 15% for second trips.</li>
+<li><strong>Dessert, salad, soup:</strong> one utensil per guest, plus 15%.</li>
+<li>Every box is 100 pieces: a Set (50 forks, 25 knives, 25 spoons), 100 Forks, 100 Knives or 100 Spoons. You can mix types in one order.</li>
+<li>Pricing: 1 box $19.98 shipped, 2 boxes $31.28, 3 or more $14.45 a box with free shipping.</li>
+</ul>
+<p>Planning for a café, caterer or venue every month? <a href="/wholesale.html">See wholesale</a>.</p>
+</section>
+<script>
+(function () {
+  var g = document.getElementById("calc-guests"), s = document.getElementById("calc-style");
+  function boxes(f, k, sp) {
+    var single = Math.ceil(f / 100) + Math.ceil(k / 100) + Math.ceil(sp / 100);
+    var sets = Math.max(Math.ceil(f / 50), Math.ceil(k / 25), Math.ceil(sp / 25));
+    if (sets <= single) return {n: sets, text: sets + (sets === 1 ? " Set" : " Sets")};
+    var parts = [];
+    if (f) parts.push(Math.ceil(f / 100) + " × 100 Forks");
+    if (k) parts.push(Math.ceil(k / 100) + " × 100 Knives");
+    if (sp) parts.push(Math.ceil(sp / 100) + " × 100 Spoons");
+    return {n: single, text: parts.join(" + ")};
+  }
+  function price(n) { return n === 1 ? 19.98 : n === 2 ? 31.28 : n * 14.45; }
+  function run() {
+    var n = Math.max(1, Math.min(5000, parseInt(g.value, 10) || 1)), st = s.value;
+    var buf = st === "plated" ? 1.10 : 1.15, need = Math.ceil(n * buf);
+    var f = 0, k = 0, sp = 0;
+    if (st === "plated") { f = k = sp = need; }
+    else if (st === "buffet") { f = k = need; }
+    else if (st === "single") { f = need; }
+    else { sp = need; }
+    var b = boxes(f, k, sp), list = [];
+    if (f) list.push(f + " forks"); if (k) list.push(k + " knives"); if (sp) list.push(sp + " spoons");
+    document.getElementById("calc-pieces").textContent = "For " + n + " guests: " + list.join(", ") + ".";
+    document.getElementById("calc-boxes").textContent = "That's " + b.n + (b.n === 1 ? " box: " : " boxes: ") + b.text + ".";
+    document.getElementById("calc-price").textContent = "About $" + price(b.n).toFixed(2) + " shipped" +
+      (b.n >= 3 ? " ($14.45 a box)." : ".");
+  }
+  g.addEventListener("input", run); s.addEventListener("change", run); run();
+})();
+</script>

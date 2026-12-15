@@ -105,7 +105,7 @@ def build():
     for name in ("site.css", "site.js"):
         shutil.copy(SRC / name, assets / name)
 
-    parts = {name: template("pages/" + name) for name in ("compare", "story", "panda", "inside")}
+    parts = {name: template("pages/" + name) for name in ("compare", "story", "panda", "inside", "calculator", "wholesale")}
     press = ''.join(f'<a href="{item["url"]}">{item["publisher"]["name"]}</a>'
                     for item in aeo.ORG_NODE["subjectOf"])
     close = ('<section class="banner lime"><h2>Put a fork in plastic.</h2>'
@@ -123,8 +123,10 @@ def build():
          parts["compare"] + parts["inside"] + close),
         ("faqs", "Questions?", "From the first bite to the compost bin.", faq()),
         ("wholesale", "Feed a crowd.", "Bamboo cutlery for cafés, caterers, venues and offices.",
-         mail_form("Tell us what you serve", "Wholesale inquiry",
+         parts["wholesale"] + mail_form("Tell us what you serve", "Wholesale inquiry",
                    "Send your business name, monthly piece count and menu. Jonathan will reply with volume pricing.")),
+        ("cutlery-calculator", "Cutlery calculator", "How many forks, knives and spoons for your guest count, in boxes.",
+         parts["calculator"] + close),
         ("contact", "Say hello.", "Order questions, returns or a strong opinion about spoons?",
          mail_form("Get in touch", "Hello from bambis.store",
                    "Jonathan reads your email. For order help, include your order number."))]

@@ -95,6 +95,7 @@ Who does what, in short:
 - **Founder:** creates accounts (TikTok and IG already exist; YouTube Shorts may need one), films, approves and posts.
 
 #### C. Answer pages and AEO (free, compounding)
+- **Status 2026-12-15:** pages 1, 2, 3, 5 and `/wholesale` already shipped on 2026-12-13 (commit 21f6667). The calculator (4), a fuller wholesale page, and new posts on bamboo vs PLA and a BBQ for 40 were added on 2026-12-15. See `DECISIONS.md`.
 - The AEO audit found Bambi's named in 0 of 48 answers, and 30 of those answers name no vendor at all ("open ground"). Ship these pages, in this order:
   1. "Disposable cutlery that doesn't taste like wood": answer-first, with a coated wood vs CPLA vs uncoated bamboo table.
   2. "Bamboo vs birch disposable cutlery".

@@ -109,7 +109,7 @@ def crumbs(path, title):
 # Pages in the sitemap, with a breadcrumb name
 PAGES = {"index.html": ("/", None), "shop.html": ("/shop.html", "Shop"), "story.html": ("/story.html", "Our Story"),
          "why-bamboo.html": ("/why-bamboo.html", "Why Bamboo"), "faqs.html": ("/faqs.html", "FAQ"),
-         "wholesale.html": ("/wholesale.html", "Wholesale"), "contact.html": ("/contact.html", "Contact"),
+         "wholesale.html": ("/wholesale.html", "Wholesale"), "cutlery-calculator.html": ("/cutlery-calculator.html", "Cutlery Calculator"), "contact.html": ("/contact.html", "Contact"),
          "refund-policy.html": ("/refund-policy.html", "Refund Policy"),
          "privacy-policy.html": ("/privacy-policy.html", "Privacy Policy"),
          "terms-of-service.html": ("/terms-of-service.html", "Terms of Service")}
@@ -157,6 +157,7 @@ Not to be confused with: the Disney film Bambi, "bambino" children's cutlery, or
 - [Why bamboo]({BASE}/why-bamboo.html): bamboo vs plastic vs wooden cutlery
 - [Our story]({BASE}/story.html): how two founders started Bambi's
 - [Wholesale]({BASE}/wholesale.html): cafés, caterers, venues and offices
+- [Cutlery calculator]({BASE}/cutlery-calculator.html): forks, knives and spoons per guest count, in boxes
 - [Contact]({BASE}/contact.html)
 
 ## Press

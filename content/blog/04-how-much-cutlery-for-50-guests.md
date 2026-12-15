@@ -31,11 +31,11 @@ The other quiet drain is the drop rate. Outdoor events on grass, events with kid
 
 One Bambi's Set is 100 pieces: 50 forks, 25 knives, 25 spoons.
 
-- **Full place setting** (fork + knife + spoon): about **33 guests**
-- **Fork and knife** service: about **50 guests**
+- **Full place setting** (fork + knife + spoon): **25 guests** (the knives and spoons run out first)
+- **Fork and knife** service: **25 guests**, with 25 forks left over for seconds
 - **Single-utensil** event — cake, salad, takeout-style: up to **100 people**
 
-So for a 50-person plated dinner, two sets covers you with room to spare. For a 50-person dessert reception, one set is more than enough.
+For bigger events, mix in single-type boxes: Bambi's also sells 100 Forks, 100 Spoons and 100 Knives, and you can mix types in one order. A 50-person plated dinner with a buffer needs about 55 of each piece, so 3 boxes cover it: one each of 100 Forks, 100 Knives and 100 Spoons, or 3 Sets. For a 50-person dessert reception, one box is more than enough. The [cutlery calculator](/cutlery-calculator.html) does this math for any guest count.
 
 ## Planning by event
 
