@@ -12,7 +12,7 @@ d.text((20,14),"Bambi's PRODUCT BASE MODEL — real pixels, cutouts only (no AI 
 for r,mode in enumerate('tc'):
     y0=60+r*(CH+LAB)
     for i,(lab,f) in enumerate(items):
-        im=Image.open(f).convert('RGBA'); im.thumbnail((CW-40,CH-40))
+        im=Image.open(f).convert('RGBA'); im.thumbnail((CW-90,CH-90))
         cell=checker(CW,CH).convert('RGBA') if mode=='t' else Image.new('RGBA',(CW,CH),cream+(255,))
         cell.alpha_composite(im,((CW-im.width)//2,(CH-im.height)//2))
         sheet.paste(cell.convert('RGB'),(i*CW,y0+LAB)); d.text((i*CW+14,y0+10),lab,font=F,fill=(20,39,28))
