@@ -1,0 +1,46 @@
+{
+ "out": "B01-a",
+ "segments": [
+  {
+   "src": "out/veo/veo08-craft-stick-a.mp4",
+   "ss": 2.0,
+   "dur": 2.4,
+   "text": "Why does wood taste like a popsicle stick?",
+   "pos": "top",
+   "size": 80
+  },
+  {
+   "src": "out/veo/veo07-spoon-lift-a.mp4",
+   "ss": 3.6,
+   "dur": 2.6,
+   "text": "This one doesn\u2019t.",
+   "pos": "top",
+   "size": 92
+  },
+  {
+   "src": "out/real/IMG_5060.mov",
+   "ss": 2.4,
+   "dur": 2.2,
+   "text": "No woody taste.\nJust your food.",
+   "pos": "top",
+   "grade": true,
+   "size": 84
+  },
+  {
+   "src": "out/veo/veo06-fork-pull-a.mp4",
+   "ss": 2.4,
+   "dur": 3.2,
+   "text": "100% bamboo.\nNo coatings.",
+   "pos": "top",
+   "size": 84
+  }
+ ],
+ "end": {
+  "src": "out/real/IMG_5060.mov",
+  "ss": 4.0,
+  "grade": true,
+  "title": "Bambi's",
+  "line": "100 pieces of pure bamboo",
+  "dur": 2.5
+ }
+}

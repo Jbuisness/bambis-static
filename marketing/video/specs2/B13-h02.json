@@ -1,0 +1,57 @@
+{
+ "out": "B13-h02",
+ "segments": [
+  {
+   "src": "out/real/IMG_5059.mov",
+   "ss": 0.0,
+   "dur": 2.0,
+   "text": "Wooden spoons have a flavor. Ours don\u2019t.",
+   "pos": "top",
+   "grade": true,
+   "size": 80
+  },
+  {
+   "src": "out/real/IMG_5060.mov",
+   "ss": 0.8,
+   "dur": 3.5,
+   "text": "100 pieces of\npure bamboo.",
+   "pos": "top",
+   "grade": true,
+   "size": 84
+  },
+  {
+   "src": "out/veo/veo06-fork-pull-a.mp4",
+   "ss": 2.0,
+   "dur": 3.6,
+   "text": "No coatings.\nNo woody taste.",
+   "pos": "top",
+   "size": 80
+  },
+  {
+   "src": "out/real/IMG_5060.mov",
+   "ss": 3.0,
+   "dur": 2.0,
+   "text": "Serrated knives.",
+   "pos": "top",
+   "grade": true,
+   "size": 80
+  },
+  {
+   "src": "out/veo/veo07-spoon-lift-a.mp4",
+   "ss": 3.0,
+   "dur": 5.0,
+   "text": "Splinter-free.\nComposts in\n~90 days.*",
+   "pos": "top",
+   "size": 84
+  }
+ ],
+ "end": {
+  "src": "out/real/IMG_5060.mov",
+  "ss": 4.0,
+  "grade": true,
+  "title": "Bambi's",
+  "line": "Switch sides. 100 pieces of pure bamboo.",
+  "dur": 3.0,
+  "note": "*Composts in ~90 days in commercial or home compost."
+ }
+}

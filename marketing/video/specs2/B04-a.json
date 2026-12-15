@@ -1,0 +1,65 @@
+{
+ "out": "B04-a",
+ "segments": [
+  {
+   "src": "out/real/IMG_5059.mov",
+   "ss": 0.0,
+   "dur": 1.6,
+   "text": "100 PIECES.",
+   "pos": "top",
+   "grade": true,
+   "size": 100
+  },
+  {
+   "src": "out/real/IMG_5060.mov",
+   "ss": 1.0,
+   "dur": 1.6,
+   "text": "ZERO PLASTIC.",
+   "pos": "top",
+   "grade": true,
+   "size": 100
+  },
+  {
+   "src": "out/veo/veo06-fork-pull-a.mp4",
+   "ss": 3.4,
+   "dur": 2.2,
+   "text": "50 FORKS.",
+   "pos": "top",
+   "size": 100
+  },
+  {
+   "src": "out/real/IMG_5060.mov",
+   "ss": 3.3,
+   "dur": 1.6,
+   "text": "25 KNIVES.",
+   "pos": "top",
+   "grade": true,
+   "size": 100
+  },
+  {
+   "src": "out/veo/veo07-spoon-lift-a.mp4",
+   "ss": 4.5,
+   "dur": 2.2,
+   "text": "25 SPOONS.",
+   "pos": "top",
+   "size": 100
+  },
+  {
+   "src": "out/real/IMG_5060.mov",
+   "ss": 9.8,
+   "dur": 2.2,
+   "text": "NO COATINGS.\nNO WOODY TASTE.",
+   "pos": "top",
+   "grade": true,
+   "size": 84
+  }
+ ],
+ "end": {
+  "src": "out/real/IMG_5060.mov",
+  "ss": 4.0,
+  "grade": true,
+  "title": "Bambi's",
+  "line": "100 pieces of pure bamboo",
+  "dur": 2.5
+ }
+}
