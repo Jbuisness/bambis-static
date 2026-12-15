@@ -8,8 +8,8 @@ The back panel with the "natrual" typo is never used.
 | Ad | Hook | Length |
 |---|---|---|
 | B01-a | Why does wood taste like a popsicle stick? | 12.9 s |
-| B04-a | 100 PIECES. | 13.9 s |
-| B04-c | Unboxing the plastic-free party. | 14.5 s |
+| B04-a | 100 PIECES. | 13.7 s |
+| B04-c | Unboxing the plastic-free party. | 14.3 s |
 | B13-h01 | Your party fork takes longer to leave than you do. | 18.5 s |
 | B13-h02 | Wooden spoons have a flavor. Ours don't. | 18.5 s |
 
