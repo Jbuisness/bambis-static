@@ -66,34 +66,6 @@ def shop(heading):
                     **{"link"+k: html.escape(links[k]) for k in "123"})
 
 
-GEN = {
-    "party-table": "Party table set with linen, plates and lime napkins, the Bambi’s box and a fan of bamboo forks, knives and spoons",
-    "takeout-bag": "Paper takeout bag with bamboo forks and a knife sticking out, beside a food container and the Bambi’s box",
-    "kitchen-drawer": "Kitchen drawer neatly holding bundles of bamboo forks, knives and spoons next to the Bambi’s box",
-    "bamboo-grove": "Bambi’s box and bamboo utensils resting on a mossy stone in a green bamboo grove",
-    "compost-bin": "Bamboo fork, knife and spoon on the soil of a backyard compost bin with the Bambi’s box on the rim",
-    "hands-fork-spoon": "Two hands holding a bamboo fork and spoon in front of the Bambi’s box",
-}
-
-
-def gen_img(name, cls=""):
-    c = f' class="{cls}"' if cls else ""
-    return (f'<img{c} src="/assets/img/gen/{name}.webp" width="1000" height="1000" '
-            f'alt="{GEN[name]}" loading="lazy">')
-
-
-def strip(heading, names, sub=""):
-    figs = "".join(gen_img(n) for n in names)
-    sub = f'<p class="sub">{sub}</p>' if sub else ""
-    return f'<section class="strip"><h2>{heading}</h2>{sub}<div class="cards">{figs}</div></section>'
-
-
-def split_gen(label, heading, body, name, flip=False, color=""):
-    cls = "split" + (" flip" if flip else "") + (f" {color}" if color else "")
-    return (f'<section class="{cls}"><div><p class="label">{label}</p><h2>{heading}</h2>{body}</div>'
-            f'{gen_img(name)}</section>')
-
-
 def faq(limit=11):
     questions = json.loads((SRC / "faq.json").read_text())
     rows = ''.join(f'<details><summary><h3 class="bfaq__q-text">{html.escape(q)}</h3></summary>'
@@ -146,10 +118,10 @@ def build():
          shop("h1") + parts["inside"] + faq(5)),
         ("story", "Our story", "Two founders, one bamboo grove and a very specific problem with forks.",
          parts["story"].replace('/story.html', '/blog/kyoto-bamboo-grove.html').replace(
-             'Meet the founders', 'Read our Kyoto story') + strip("Made for real tables", ["hands-fork-spoon", "party-table", "takeout-bag"]) + parts["panda"] + close),
+             'Meet the founders', 'Read our Kyoto story') + parts["panda"] + close),
         ("why-bamboo", "Why bamboo?", "A fork should last through dinner. Five centuries feels excessive.",
-         parts["compare"] + split_gen("Back to the soil", "Break it up. Bury it. Done.", "<p>Bambi’s is plain bamboo with no coatings, so it composts in about 90 days in an active bin. Snap the pieces, bury them with your scraps and let the worms handle the rest.</p><a href=\"/blog/compost-bamboo-cutlery-at-home.html\">Read the composting guide →</a>", "compost-bin", flip=True, color="pink") + split_gen("Where it starts", "Bamboo, minus the tree.", "<p>Bamboo grows fast, about three feet a day. We sand it smooth and leave it at that: flat handles, visible grain, nothing added.</p>", "bamboo-grove") + parts["inside"] + close),
-        ("faqs", "Questions?", "From the first bite to the compost bin.", strip("Where Bambi’s ends up", ["takeout-bag", "kitchen-drawer", "party-table"], "Takeout nights, junk drawers and long tables.") + faq()),
+         parts["compare"] + parts["inside"] + close),
+        ("faqs", "Questions?", "From the first bite to the compost bin.", faq()),
         ("wholesale", "Feed a crowd.", "Bamboo cutlery for cafés, caterers, venues and offices.",
          parts["wholesale"] + mail_form("Tell us what you serve", "Wholesale inquiry",
                    "Send your business name, monthly piece count and menu. Jonathan will reply with volume pricing.")),
