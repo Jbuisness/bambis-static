@@ -1,0 +1,148 @@
+# Swipe file: utensil and eco-kitchen video ads, ranked
+
+Researched 2026-12-15 in the Meta Ad Library (US, active ads, video, sorted by impressions) with Claude in Chrome. The videos were watched in the library and described here; nothing was downloaded.
+Searches: `wooden spoons`, `wooden spoon`, `bamboo utensils`, `bamboo cutlery`, `compostable cutlery`, `compostable plates`,
+`disposable cutlery`, `eco friendly utensils`, `plastic utensils`, plus advertiser pages for Woodsen, Zulay, Acawood.
+To open any ad: `https://www.facebook.com/ads/library/?id=<Library ID>`.
+
+**How to read "running since":** the library shows a start date, not spend. An ad that is still live after 6–12+ weeks is the best
+public sign that it pays for itself. A brand that launches dozens of variants of one script is scaling that script.
+
+## The headline finding
+
+**Nobody is running video ads for bamboo cutlery on Meta.** `bamboo cutlery` returned 9 active video ads, none for cutlery
+(drawer organizers, a Chinese OEM, noise). `compostable cutlery` returned 4: a restaurant-supply company and Tossware's
+low-reach creator posts. The money in this category goes to **wooden *cooking* utensils** (acacia/teak sets at $50–200).
+Those brands sell against plastic and against "toxic" materials.
+
+What that means for Bambi's:
+- The lane is empty, so any decent ad is the only one of its kind in the feed. It also means nobody has shown that
+  cold Meta traffic buys $20 disposable cutlery. Bambi's own history ($80–142 CPM on lifestyle hooks, store CR 0.24%) agrees.
+- Borrow the cooking-utensil brands' **hooks and formats**. Do not borrow their **claims**: lab tests, "bacteria can't grow",
+  microplastics and PFAS are all outside Bambi's verified list.
+
+---
+
+## Ranked ads
+
+### 1. Woodsen: the "hidden in your old utensil" machine ★★★★★ (pattern), ★★ (direct copy)
+- **Pages:** Woodsen, "Non-Toxic Kitchen Finds" (~1,400 active ads), "Wooden Kitchen", "Non-Toxic Kitchen Discoveries". These
+  look like one advertiser running several pages, all linking to woodsen.co.
+- **Longevity:** survivors from **Jul 27** (ID 27186922137653492, 1:41), **Aug 7** (2138393600050835, 4:11), **Sep 9**
+  (1913407666494909, 2:06), Oct 11–13 (several). The page launched **~30 new variants on Dec 12–14 alone**, at lengths from 0:20 to 11:47.
+- **Primary text (identical across most):** "Most 'non-toxic' kitchen utensils are still hiding something. Woodsen Small Leaf
+  Acacia isn't." followed by a checklist (lab tested, won't scratch pans, "Trusted by 15,000+/80,000+ families", free shipping,
+  lifetime guarantee).
+- **Hook, first 2 s (Jul 27 ad):** an elderly woman in a bonnet at a rustic outdoor table. In front of her are two wooden spoons, each on a
+  yellow sticky note reading **"1800"** and **"2026"**. Burned-in caption starts right away. Talking head, 9:16, handheld feel.
+- **Story variants (Nov 25–Dec 14):** first-person folksy stories ("I teach farm and ranch classes…", "I am ninety-six.",
+  "For twenty-nine years I made my mother-in-law's soup…") that end in a **jar test**: stand your wooden spoon in hot water
+  overnight; "the wood will tell on itself by morning." Headline: *"The Wood Will Tell On Itself By Morning."*
+- **Format:** long advertorial video (4–11 min) plus 20–60 s cutdowns. CTA: Shop now / Learn more. Offer: free shipping,
+  lifetime guarantee, seasonal "up to 55% off".
+- **What's working:** a concrete **test the viewer can do at home tonight**, an **old-vs-new comparison with labels you can read
+  in one glance**, and huge iteration on one idea (same body copy, dozens of hooks and lengths).
+- **Don't copy:** the narrators look like **AI-generated elderly personas** presented as real people with real stories. That is
+  exactly what Bambi's has ruled out. The "lab tested / bacteria can't grow" claims are also theirs, not ours.
+
+### 2. Acawood: hands-only demo with word-by-word captions ★★★★★
+- **IDs:** 1151242520762108 (since **Oct 25**, ~0:36), 4481838228741812 (Nov 23); about 130 active ads on the page.
+- **Hook, first 2 s:** torso and hands only (apron, no face). Hands hold up a crock packed with acacia utensils. One huge white
+  word at a time pops on screen ("THERE'S…", "ANTIMICROBIAL,", "ANY…", "TEASPOONS,") in sync with the voiceover.
+- **Primary text:** "Every meal you cook touches your utensils first. So why are most of them still plastic or silicone? 🤔
+  Melted edges. Food that tastes a little like dish soap. Fine scratches in a pan you paid good money for. Most of us just stopped noticing."
+- **Offer:** $199.95 → $89.95, 7 utensils + free holder, lifetime warranty, free US shipping, 90-day returns. Headline
+  "Cook With Real Wood 🪵 / One solid piece, no glue, no lacquer". Static Black Friday price cards run next to it.
+- **Why it matters for Bambi's:** it is the closest format to what AI can produce cleanly. No face, product fills the frame, text is
+  added in the edit. The **"tastes a little like dish soap"** sensory pain is the same move as Bambi's "tastes like a popsicle stick".
+
+### 3. Zulay Kitchen: creator show-and-tell, run as partnership ads ★★★★
+- **IDs:** brand ad 2270763733825739 (since Nov 4, 0:57, #1 by impressions for "wooden spoons"); creator partnership ads
+  "Reallaurakay with Zulay Kitchen" 1053831077551018 (since **Sep 11**, 0:33) and "Flatsixfix with Zulay Kitchen"
+  1065590319442163 (since **Sep 15**, 0:36). The creator ads are 3 months old and still live.
+- **Hook, first 2 s:** a bearded creator in a cap at a white kitchen counter pushes a full crock of teak utensils toward the camera,
+  then holds up the gift box. Caption: "Why the Zulay Teak Wood Utensils Set for everyday cooking?"
+- **Format:** 30–60 s talking head and unboxing. Copy is a ✅ checklist. Headline "#1 Selling Zulay Teak Wood Utensils Set in America".
+  Offer: **"BLACK FRIDAY SALE: UP TO 70% OFF + FREE GIFTS"**.
+- **Takeaway:** what earns a creative a long run is a real person showing the whole set item by item. Bambi's can only use the
+  **item-by-item reveal of the full set**, shot product-only (AI) or with the founder's own hands (real).
+
+### 4. "No coating" invisible-enemy hook: Plateful Kitchen / Kaizen titanium pans ★★★★
+- **IDs:** Plateful 2079968555994071 (Nov 12, **13 ads** use this creative), 1082812234361275 (Oct 8); Kaizen 29795807726775728.
+  The same 4:03 video runs under at least two brand names.
+- **Hook:** "You can't see it, but the surface touching your food every time you cook could be leaching…" The whole pitch is
+  **"no coating between the product and your food."**
+- **Why it matters:** "no coatings" is one of Bambi's five verified claims, and the cookware category is spending heavily on that
+  exact idea. Bambi's version can stay factual (100% bamboo, no coatings) and skip their fear claims (PFAS, heavy metals).
+
+### 5. "Kitchen swaps" listicles: Ryker founder / Everything Envy / Grove Collaborative ★★★
+- "Garrett – Founder of Ryker Clothing": *"Here are my top 4 non-toxic swaps of 2026 – Part 1"*, running since **Jun 20**
+  (≈6 months, 1:26). Everything Envy: *"Kitchen swaps that make using less plastic a little easier ✨"* (Oct 28, 0:27).
+  Grove Collaborative creators (Nov 13): microplastics-in-cooking hook.
+- **Format:** numbered list, quick cut per item, founder or creator on camera.
+- **Takeaway:** the "swap" frame is a format that runs for months. Bambi's can do a **product-only "3 places plastic sneaks into your
+  week" list** where Bambi's is the swap each time.
+
+### 6. Price-in-the-hook micro-demo: Genius Finds ★★★
+- Same 0:15–0:29 utensil-holder demo, running **Aug 18 → Nov 17** in 6+ cutdowns (IDs 1818699589001434, 1087075370362019,
+  1086863290353586…). Copy opens with the price: *"This $11 Stainless Steel Utensil Holder keeps…"*, then ✔️ bullets and
+  "If it's still discounted when you check, grab one before the price goes back up."
+- **Takeaway:** for a cheap, commodity item, **leading with the number** keeps an ad alive. It matches Bambi's own data: the
+  "40 billion" number hook was the only Meta ad that ever got cheap clicks.
+
+### 7. Hosting/occasion framing for disposables: Chinet via Sam's Club, Tossware ★★★
+- "Gather with Lauren with Sam's Club" (#SamsPartner #ChinetPartner, Dec 7, 0:39); "Jane and Melissa with TOSSWARE"
+  (compostable plates + cutlery at a 3rd birthday, Dec 8, 0:26, low reach); Goodlucktableware party set (Dec 3, 0:42).
+- **Takeaway:** disposable tableware is sold through **the gathering, not the planet**. That matches Bambi's buyer data (the $52
+  NY multi-box basket is party buying). None of these runs long yet, so treat it as fit, not proof.
+
+### 8. Nostalgia meme: Southfaces "WOODEN SPOON SURVIVOR" ★★
+- 7 copies of a 0:09–0:10 meme (Oct 27–Nov 13), apparel brand. Text-only joke over a short clip.
+- **Takeaway:** a 10-second text meme is cheap to make and gets shared. It's a good low-cost test format, not a primary angle.
+
+### Seen and skipped
+Teak-utensil dropshippers (Urban Jiko: "say goodbye to melted spatulas", low reach), stainless travel cutlery (Leteimall), noodle-bowl
+dropship clones, Chinese OEM factories, Pocket FM/drama apps matching on keywords.
+
+---
+
+## Patterns, ranked by how well they fit Bambi's (AI-producible, honest, $0 budget)
+
+1. **Product-only / hands-only demo with word-by-word kinetic captions** (Acawood, Zulay item reveal). Lowest AI risk,
+   captions added in the edit, works muted.
+2. **Name the enemy's sensory flaw, then show the product without it** ("tastes like dish soap" / "melted edges" / "the surface
+   touching your food"). For Bambi's: *tastes like a popsicle stick* → **no woody taste**; *coated* → **no coatings**.
+3. **Side-by-side comparison with labels you can read in one glance** (Woodsen's "1800 / 2026" sticky notes, the jar test). Two objects,
+   two labels, one verdict.
+4. **One script, many hooks and lengths** (Woodsen ships ~30 cutdowns a day; Genius Finds 6+ cutdowns). Test hooks, not new concepts.
+5. **The gathering frame plus the number up front** (Chinet/Tossware hosting; Genius Finds "$11"). "25 place settings in
+   one box" and "about 20¢ a piece" do the work that lifestyle shots did not.
+
+## What reads as fake (web research, Dec 2026)
+
+- Viewers often **can't tell** AI ads from real ones (Ipsos/Syracuse, May 2026: only 13% were confident an AI ad was AI, the same
+  rate as for human-made ads). AI ads still **performed slightly worse** ([phys.org](https://phys.org/news/2026-05-ai-ads-indistinguishable-human-dont.html)).
+- When viewers *do* notice, it hurts the brand: 36% say an AI video would lower their view of the brand. The giveaways they named
+  were robotic gestures, synthetic voices and no emotional tone (Animoto 2026, via
+  [Wrayven](https://www.wrayven.com/blogs/post/why-ai-ads-look-fake)).
+- Tells that apply to a product ad: **the product changes shape between cuts, logos and text melt, hands gripping the product,
+  light with no source, golden-hour "AI look", gliding camera, synthetic VO**. Fixes: start every clip from a real photo, add all
+  text in the edit, keep shots short (≤3–4 s), name a real light source and a real camera move, design real room tone.
+- Workflow that creators on X report: make a strong still first (Nano Banana / real photo), then animate it as the start frame in
+  Veo or Kling. **Kling** for physical realism and control, **Veo** when baked-in sound matters
+  ([X thread](https://x.com/tomcrawshaw01/status/2001316532887167325); [X thread](https://x.com/SamiKowalski/status/2124816765461160343)).
+  Veo 3.1 takes up to 3 reference images and outputs native vertical
+  ([Google](https://developers.googleblog.com/en/introducing-veo-3-1-and-new-creative-controls-in-the-gemini-api/),
+  [Google blog](https://blog.google/innovation-and-ai/technology/ai/veo-3-1-ingredients-to-video/)).
+- **Labeling:** Meta adds "AI info" labels to ads made with its own tools and detects third-party AI through industry signals. A photoreal AI
+  *human* gets a visible label next to "Sponsored" ([Meta](https://about.fb.com/news/2025/02/gen-ai-transparency-metas-ads-products/),
+  [Meta help](https://www.meta.com/en-gb/help/artificial-intelligence/355108217670024/)). One more reason to keep people out of the
+  AI footage. Leave any label on; never strip it.
+- Vendor blogs claim AI UGC converts at 2–5%. These figures are unverified, come from companies selling the tools, and rely on AI
+  "customers", which Bambi's won't use ([AI video DTC guide](https://www.editclub.co/blog/ai-video-ads-guide/),
+  [adgpt](https://adgpt.com/blog/ai-video-ads-scale-dtc-creative-beat-fatigue)).
+
+## Still to do
+- The brand the user called "Blended Spoons" was not forwarded. No advertiser by that name exists in the US library (keyword
+  search returned unrelated pages). Closest wooden-spoon advertisers found: **Woodsen**, **Grove & Spoon** (acacia sets,
+  ID 1501397145332908, Nov 22, 3:56), **Acawood**, **Zulay**. Add a section here once the link arrives.
