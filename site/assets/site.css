@@ -95,7 +95,9 @@ summary {cursor:pointer}
 .banner p {max-width:48ch;margin:1rem auto 2rem}
 .cards {margin-top:3rem;align-items:stretch}
 .cards article {padding:1rem 1rem 2rem;background:var(--cream);border:2px solid;border-radius:26px}
-.cards img {border-radius:14px;margin-bottom:1.5rem}
+.cards img {border-radius:14px;margin-bottom:1.5rem;aspect-ratio:1;object-fit:cover;width:100%}
+.cards.four {grid-template-columns:repeat(2,minmax(0,1fr));gap:.8rem}
+.inside .sub {text-align:center;max-width:36rem;margin:1rem auto 0}
 .gallery {display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
 .gallery a:first-child {grid-column:1/-1}
 .gallery img {aspect-ratio:1}
@@ -150,6 +152,7 @@ footer a:hover {text-decoration:underline}
 @media(min-width:760px){
   .split {grid-template-columns:repeat(2,minmax(0,1fr));gap:5vw}
   .cards {grid-template-columns:repeat(3,1fr);gap:2vw}
+  .cards.four {grid-template-columns:repeat(4,1fr)}
   footer {grid-template-columns:2fr repeat(3,1fr)}
   footer div:first-child {grid-column:auto}
   .bar {display:none}
@@ -170,3 +173,6 @@ footer a:hover {text-decoration:underline}
   .hero h1 {font-size:14vw}
   .tier small {font-size:.8rem}
 }
+.boxes {display:flex;flex-wrap:wrap;gap:.4rem;list-style:none;padding:0;margin:.6rem 0 1rem}
+.boxes li {border:2px solid;border-radius:30px;padding:.3rem .8rem;font-size:.9rem}
+.boxes li b {font-weight:800}
