@@ -232,6 +232,21 @@ Ranked by (expected sales impact × confidence) ÷ founder time, all at $0 media
 
 ---
 
+## Execution status (2026-12-15)
+
+| Item | File | Status |
+|---|---|---|
+| Answer pages, wholesale page, cutlery calculator | `content/blog/`, `/cutlery-calculator.html`, `/wholesale.html` | Live. Posts 11–18 cover the open AEO prompts, plus rent vs disposable and the Super Bowl |
+| Blog topic backlog (20 researched topics, seasonal order) | `topic-backlog.md` | Next up: green bin, office breakroom, graduation (by April), Thanksgiving (by Oct) |
+| 30-day short-video calendar + 20 Pinterest pins | `social-calendar.md` | Drafts; Jonathan films and posts |
+| B2B emails + seed caterer list | `b2b-outreach.md` | Drafts; Jonathan sends |
+| Reddit answers | `reddit-drafts.md` | Drafts; Jonathan posts, disclosed |
+| Press, newsletter and gift-guide pitches | `press-pitches.md` (+ `pitch-targets.md` when the research lands) | Drafts; Jonathan sends |
+| Campus outreach | `campus-outreach.md` | Drafts |
+| Everything needing accounts, money or his voice | `DECISIONS.md` | 12 decisions open |
+
+---
+
 ## Sources
 
 Many DTC sources are vendor blogs or case studies; figures from them are labelled in the text as self-reported or secondary.

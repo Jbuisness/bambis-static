@@ -7,9 +7,9 @@ Already done without accounts (committed locally, **not deployed**):
 - **A fix to an inaccurate claim**: "one Set serves about 33 guests a full place setting" was wrong, because a Set has only 25 knives and 25 spoons. It now says 25, in blog post 04 and the FAQ. ⚠️ The same "33 guests" line is in the copy bank's Google RSA description ("Forks, knives and spoons for 33 guests"). Change it before the next ads build.
 - **Drafts**: `b2b-outreach.md`, `reddit-drafts.md`, `press-pitches.md`, `campus-outreach.md`.
 
-## To deploy
+## Deployed
 
-`site/` was **not** rebuilt in the commit, because Video Studio has unfinished placeholder edits in `src/shop.html` ("CLIP2", "CLIP2CAP"). Once that's finished, run `python3 tools/build.py` and deploy as usual. ⚠️ My test build already rewrote `site/` in the working tree with those placeholders (uncommitted). A clean rebuild after Video Studio finishes overwrites it. Don't commit `site/` before then.
+All of the above, plus posts 17 (rent vs disposable flatware) and 18 (Super Bowl cutlery), went live in the 2026-12-15 push, rebuilt on top of Video Studio's video section.
 
 ## Decisions (each needs Jonathan's account, money or voice)
 
