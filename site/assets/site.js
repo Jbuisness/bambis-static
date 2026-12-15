@@ -61,3 +61,26 @@ if (pin && 'IntersectionObserver' in window) {
   arm();
   mobile.addEventListener('change', arm);
 }
+
+// See it in action: play product videos only while on screen; tap to pause/play.
+const reels = document.querySelectorAll('.reels video');
+if (reels.length) {
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const paused = new WeakSet();
+  for (const video of reels) {
+    if (still) video.controls = true;
+    video.addEventListener('click', () => {
+      if (still) return;
+      if (video.paused) { paused.delete(video); video.play(); } else { paused.add(video); video.pause(); }
+    });
+  }
+  if (!still && 'IntersectionObserver' in window) {
+    const watch = new IntersectionObserver(entries => {
+      for (const {target, isIntersecting} of entries) {
+        if (isIntersecting && !paused.has(target)) target.play().catch(() => {});
+        else target.pause();
+      }
+    }, {threshold: 0.5});
+    reels.forEach(video => watch.observe(video));
+  }
+}

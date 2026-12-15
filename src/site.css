@@ -187,3 +187,12 @@ footer a:hover {text-decoration:underline}
   .shop .gallery.stuck a:first-child img {height:46vw;max-height:none}
   .shop .gallery.stuck {box-shadow:0 8px 12px -10px rgba(20,39,28,.35)}
 }
+/* See it in action: product videos under the buy section */
+.action {padding-top:0}
+.action h2 {font-size:clamp(2rem,3.6vw,3.4rem);margin:0 0 1.5rem}
+.reels {display:grid;gap:1.25rem}
+.reels figure {margin:0}
+.reels video {display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:18px;background:#e7dfcf;cursor:pointer}
+.reels figcaption {font-weight:700;margin-top:.6rem}
+.action small {display:block;margin-top:1.25rem;opacity:.75}
+@media(min-width:760px){.reels {grid-template-columns:repeat(3,minmax(0,1fr))}}
