@@ -1,0 +1,19 @@
+{
+ "out": "out/ads/B12-pov-b.mp4",
+ "theme": "cream",
+ "shots": [
+  {
+   "src": "refs/life-01-dinner-plate-box.jpg",
+   "dur": 4.0,
+   "move": "in",
+   "zoom": 1.12,
+   "text": "Me explaining the fork is\nbamboo and no, it doesn't\ntaste like wood"
+  }
+ ],
+ "end": {
+  "src": "refs/box-01-closed-with-set-white.jpg",
+  "title": "Bambi's",
+  "line": "100% bamboo cutlery",
+  "dur": 3.0
+ }
+}

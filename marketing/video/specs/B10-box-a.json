@@ -1,0 +1,26 @@
+{
+ "out": "out/ads/B10-box-a.mp4",
+ "theme": "green",
+ "shots": [
+  {
+   "src": "out/veo/veo01-box-marble-dollyin.mp4",
+   "ss": 4.8,
+   "dur": 3.5,
+   "cx": 0.42,
+   "text": "100 pieces of\npure bamboo"
+  },
+  {
+   "src": "refs/box-05-open-set-inside.jpg",
+   "dur": 3.5,
+   "move": "in",
+   "zoom": 1.15,
+   "text": "No coatings.\nNo woody taste."
+  }
+ ],
+ "end": {
+  "src": "refs/box-02-closed-with-set-marble.jpg",
+  "title": "Bambi's",
+  "line": "The Set \u00b7 100% bamboo",
+  "dur": 2.5
+ }
+}

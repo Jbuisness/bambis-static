@@ -1,0 +1,33 @@
+{
+ "out": "out/ads/B02-nothing-on-it-b.mp4",
+ "theme": "cream",
+ "shots": [
+  {
+   "src": "refs/fork-01-three-forks.jpg",
+   "dur": 2.2,
+   "move": "in",
+   "zoom": 1.35,
+   "text": "Look closer.\nThat's just bamboo."
+  },
+  {
+   "src": "refs/fork-01-three-forks.jpg",
+   "dur": 1.8,
+   "move": "r",
+   "zoom": 1.35,
+   "text": "Nothing."
+  },
+  {
+   "src": "out/veo/veo03-forks-hands-macro.mp4",
+   "ss": 2.0,
+   "dur": 3.0,
+   "cx": 0.45,
+   "text": "100% bamboo. No coatings.\nSplinter-free."
+  }
+ ],
+ "end": {
+  "src": "refs/box-01-closed-with-set-white.jpg",
+  "title": "Bambi's",
+  "line": "100 Forks \u00b7 100% bamboo",
+  "dur": 2.5
+ }
+}

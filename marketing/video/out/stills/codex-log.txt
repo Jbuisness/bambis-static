@@ -1,0 +1,4 @@
+Created and saved both images in the current directory. Verified both are 1024 × 1536 portrait PNGs.
+
+- [craft-stick.png](./craft-stick.png)
+- [plastic-fork.png](./plastic-fork.png)

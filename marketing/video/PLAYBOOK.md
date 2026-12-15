@@ -48,6 +48,27 @@ Example:
 5. Fallback that's 100% real: animated real photos (slow push-in/pan done in ffmpeg on the actual product shot).
    Zero drift, honest, and still motion. Mix these with Veo clips.
 
+## Reference: the "2,400 ads for wooden spoons" format (X, @adamtaylorl, 2026-12-15)
+Post: https://x.com/adamtaylorl/status/2132792802949923275 — an ad-strategy creator breaking down a wooden-utensil
+brand's Meta creative (5-min 9:16 sample). What the format is:
+- **Long, slow, cinematic AI "short film"** (minutes, not seconds), warm lived-in kitchens, film grain, natural window light,
+  muted earthy grade. Looks like a documentary, not an ad.
+- **Word-by-word centered captions** (white, small, mid-frame) narrating a story beat by beat ("next morning," … "his spoon down.").
+- **Food close-ups do the selling**: a big pot of soup, the utensil resting in it, steam. The product is a prop in a life, not a hero shot.
+- **Volume**: 2,400+ live variants — same body, many hooks/stories/settings, all sent to one product page.
+- The page it lands on stacks claims (guarantee, lab tested, antimicrobial) beside a review count.
+
+What we take vs. leave:
+- TAKE: the cinematic, lived-in look (grain, window light, real kitchens, steam, food), slow pacing, word-by-word
+  captions, food-first close-ups with our utensil in use, and the volume mindset (many hooks × same body).
+- LEAVE: AI people as the storytellers. Their ads run on AI actors narrating a first-person "my husband…" story.
+  For us that's an AI person presented as a real customer, which breaks our hard rules. Our version:
+  no faces. Hands at the edge of frame at most, narration in the brand's own voice or second person
+  ("Sunday soup. Bamboo spoon. Nothing tastes like wood."), clearly a product film.
+- LEAVE: their claims (lifetime guarantee, antimicrobial, lab tested) — not ours.
+- Our "story film" recipe: 4–8 Veo shots from real refs (soup pot + spoon, breakfast bowl, dinner plate, box on counter),
+  each 3–5 s, graded warm + light grain in ffmpeg, captions one or two words at a time, end on the box. 20–45 s.
+
 ## Web export spec
 `ffmpeg -i in.mp4 -an -vf "scale=960:-2,fps=24" -c:v libx264 -profile:v high -crf 26 -preset slow -pix_fmt yuv420p -movflags +faststart out.mp4`
 Poster: `ffmpeg -ss 0.5 -i out.mp4 -frames:v 1 -q:v 4 out.jpg`. Target < 4 MB, 4–8 s, loop seamless if possible.

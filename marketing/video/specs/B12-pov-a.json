@@ -1,0 +1,19 @@
+{
+ "out": "out/ads/B12-pov-a.mp4",
+ "theme": "green",
+ "shots": [
+  {
+   "src": "refs/life-01-dinner-plate-box.jpg",
+   "dur": 4.0,
+   "move": "in",
+   "zoom": 1.12,
+   "text": "POV: you hosted 25 people\nand there's not one\nplastic fork in the trash"
+  }
+ ],
+ "end": {
+  "src": "refs/box-01-closed-with-set-white.jpg",
+  "title": "Bambi's",
+  "line": "100% bamboo cutlery",
+  "dur": 3.0
+ }
+}

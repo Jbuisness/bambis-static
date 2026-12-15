@@ -1,0 +1,54 @@
+{
+ "out": "out/ads/B04-reveal-b.mp4",
+ "theme": "cream",
+ "shots": [
+  {
+   "src": "refs/box-04-angle-topdown.jpg",
+   "dur": 1.6,
+   "move": "in",
+   "zoom": 1.15,
+   "text": "What $19.98\ngets you:"
+  },
+  {
+   "src": "refs/box-05-open-set-inside.jpg",
+   "dur": 2.0,
+   "move": "in",
+   "zoom": 1.12,
+   "text": "ZERO PLASTIC."
+  },
+  {
+   "src": "refs/fork-01-three-forks.jpg",
+   "dur": 2.0,
+   "move": "in",
+   "zoom": 1.1,
+   "text": "50 FORKS."
+  },
+  {
+   "src": "out/veo/veo05-knives-studio-arc.mp4",
+   "ss": 6.0,
+   "dur": 2.0,
+   "cx": 0.5,
+   "text": "25 KNIVES."
+  },
+  {
+   "src": "refs/spoon-01-three-spoons.jpg",
+   "dur": 2.0,
+   "move": "in",
+   "zoom": 1.1,
+   "text": "25 SPOONS."
+  },
+  {
+   "src": "refs/set-01-knife-fork-spoon.jpg",
+   "dur": 2.2,
+   "move": "out",
+   "zoom": 1.1,
+   "text": "NO COATINGS.\nNO WOODY TASTE."
+  }
+ ],
+ "end": {
+  "src": "refs/box-02-closed-with-set-marble.jpg",
+  "title": "Bambi's",
+  "line": "The Set \u00b7 100% bamboo",
+  "dur": 2.5
+ }
+}

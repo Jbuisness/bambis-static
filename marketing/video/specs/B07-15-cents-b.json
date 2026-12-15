@@ -1,0 +1,33 @@
+{
+ "out": "out/ads/B07-15-cents-b.mp4",
+ "theme": "cream",
+ "shots": [
+  {
+   "src": "refs/fork-01-three-forks.jpg",
+   "dur": 2.2,
+   "move": "in",
+   "zoom": 1.2,
+   "text": "300 pieces\nfor $43.35."
+  },
+  {
+   "src": "refs/box-04-angle-topdown.jpg",
+   "dur": 3.0,
+   "move": "in",
+   "zoom": 1.12,
+   "text": "100% bamboo. No coatings.\nNo woody taste."
+  },
+  {
+   "src": "out/veo/veo01-box-marble-dollyin.mp4",
+   "ss": 5.0,
+   "dur": 2.5,
+   "cx": 0.42,
+   "text": "3 boxes,\nfree shipping"
+  }
+ ],
+ "end": {
+  "src": "refs/box-02-closed-with-set-marble.jpg",
+  "title": "Bambi's",
+  "line": "$14.45/box at 3 boxes \u00b7 free shipping on 2+",
+  "dur": 2.5
+ }
+}

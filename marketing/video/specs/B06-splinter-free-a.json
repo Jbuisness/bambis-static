@@ -1,0 +1,26 @@
+{
+ "out": "out/ads/B06-splinter-free-a.mp4",
+ "theme": "green",
+ "shots": [
+  {
+   "src": "refs/spoon-02-three-spoons-alt.jpg",
+   "dur": 2.5,
+   "move": "in",
+   "zoom": 1.35,
+   "text": "Run your thumb\nalong it."
+  },
+  {
+   "src": "refs/spoon-01-three-spoons.jpg",
+   "dur": 3.0,
+   "move": "u",
+   "zoom": 1.2,
+   "text": "Smooth. Splinter-free.\n100% bamboo."
+  }
+ ],
+ "end": {
+  "src": "refs/box-02-closed-with-set-marble.jpg",
+  "title": "Bambi's",
+  "line": "100 Spoons \u00b7 100% bamboo",
+  "dur": 2.5
+ }
+}

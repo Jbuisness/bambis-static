@@ -1,0 +1,26 @@
+{
+ "out": "out/ads/B08-serrated-a.mp4",
+ "theme": "green",
+ "shots": [
+  {
+   "src": "out/veo/veo05-knives-studio-arc.mp4",
+   "ss": 2.0,
+   "dur": 3.0,
+   "cx": 0.5,
+   "text": "Bamboo knives.\nSerrated."
+  },
+  {
+   "src": "refs/life-03-box-avocado-knives.jpg",
+   "dur": 3.0,
+   "move": "in",
+   "zoom": 1.1,
+   "text": "For the avocado toast,\nnot the plastic pile."
+  }
+ ],
+ "end": {
+  "src": "refs/box-03-front-flat-deer.jpg",
+  "title": "Bambi's",
+  "line": "100 Knives \u00b7 100% bamboo",
+  "dur": 2.5
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "out": "out/ads/B12-pov-c.mp4",
+ "theme": "green",
+ "shots": [
+  {
+   "src": "refs/life-01-dinner-plate-box.jpg",
+   "dur": 4.0,
+   "move": "in",
+   "zoom": 1.12,
+   "text": "Me: hosts 25 people.\nAlso me: zero plastic\nin the trash."
+  }
+ ],
+ "end": {
+  "src": "refs/box-01-closed-with-set-white.jpg",
+  "title": "Bambi's",
+  "line": "100% bamboo cutlery",
+  "dur": 3.0
+ }
+}

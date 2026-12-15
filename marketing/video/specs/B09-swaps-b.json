@@ -1,0 +1,40 @@
+{
+ "out": "out/ads/B09-swaps-b.mp4",
+ "theme": "cream",
+ "shots": [
+  {
+   "src": "refs/life-01-dinner-plate-box.jpg",
+   "dur": 2.2,
+   "move": "in",
+   "zoom": 1.1,
+   "text": "Plastic forks show up\nmore than you think:"
+  },
+  {
+   "src": "out/veo/veo02-yogurt-spoon-lift.mp4",
+   "ss": 1.0,
+   "dur": 3.0,
+   "cx": 0.6,
+   "text": "1. Breakfast on the go"
+  },
+  {
+   "src": "refs/life-03-box-avocado-knives.jpg",
+   "dur": 3.0,
+   "move": "l",
+   "zoom": 1.15,
+   "text": "2. The lunchbox"
+  },
+  {
+   "src": "out/veo/veo04-dinner-fork-lift.mp4",
+   "ss": 4.5,
+   "dur": 3.0,
+   "cx": 0.5,
+   "text": "3. The party"
+  }
+ ],
+ "end": {
+  "src": "refs/box-02-closed-with-set-marble.jpg",
+  "title": "Bambi's",
+  "line": "One box covers all three \u00b7 composts in ~90 days",
+  "dur": 3.0
+ }
+}
