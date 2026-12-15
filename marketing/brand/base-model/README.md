@@ -1,4 +1,4 @@
-# Bambi's product base model v2 (awaiting approval)
+# Bambi's product base model v2 (APPROVED by Jonathan 2026-12-15, v3)
 
 Real pixels only. Edge masks come from colour distance to the plain photo background, so tips, serrations and squared handle ends are intact, with a 1 to 2 px antialiased edge and background colour removed from edge pixels. No AI, no redrawing.
 
