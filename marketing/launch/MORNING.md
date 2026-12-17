@@ -41,7 +41,7 @@ Make sure the bio link is `bambis.store` on both accounts. Reply to every commen
 Before sending:
 - Replace `{{CODE}}` (see decision 1) and `{{NAME}}`.
 - Recheck the follower counts for #6 and #10, which are near 100K.
-- In #4, "ours won't snap" is an unverified claim. I've asked Growth to remove it; if it's still there, delete it yourself.
+- Growth has already replaced the unverified "won't snap" claims in #4 and two other drafts.
 
 The other 40 creators are ranked in `creators.csv`.
 
