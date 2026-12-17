@@ -1,0 +1,11 @@
+{"out": "out/ugc/V1-hosting.mp4",
+ "clips": [
+  {"src": "out/ugc/raw/v1a.mp4", "ss": 0.0, "to": 4.8},
+  {"img": "out/ugc/stills/cut-party-box.jpg", "dur": 1.0, "zoom": 1.10, "audio": {"src": "out/ugc/raw/v1a.mp4", "ss": 4.8}},
+  {"src": "out/ugc/raw/v1b.mp4", "ss": 0.3, "to": 7.6}],
+ "captions": [
+  {"t0": 0.0, "t1": 2.2, "text": "20 kids. 1 cake.", "style": "pill"},
+  {"t0": 2.2, "t1": 4.8, "text": "0 plastic forks.", "style": "pill"},
+  {"t0": 4.8, "t1": 5.8, "text": "100 pieces. 1 box.", "style": "outline"},
+  {"t0": 6.4, "t1": 10.0, "text": "50 forks · 25 knives · 25 spoons", "style": "outline"},
+  {"t0": 10.2, "t1": 13.1, "text": "100% bamboo. No coatings.", "style": "pill"}]}

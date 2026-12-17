@@ -1,0 +1,8 @@
+{"out": "out/ugc/V4-taste.mp4",
+ "clips": [
+  {"src": "out/ugc/raw/v4m.mp4", "ss": 0.0, "to": 8.0},
+  {"img": "out/ugc/stills/cut-icecream-spoon.jpg", "dur": 2.2, "zoom": 1.10, "audio": {"src": "out/ugc/raw/v4m.mp4", "ss": 5.8}}],
+ "captions": [
+  {"t0": 0.0, "t1": 3.0, "text": "Wood spoon + ice cream = popsicle stick?", "style": "pill"},
+  {"t0": 5.4, "t1": 8.0, "text": "\"It just tastes like ice cream.\"", "style": "outline"},
+  {"t0": 8.0, "t1": 10.2, "text": "No woody taste. 100% bamboo.", "style": "pill"}]}

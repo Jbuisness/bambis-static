@@ -1,0 +1,11 @@
+{"out": "out/ugc/V3-wood-vs-bambis.mp4",
+ "clips": [
+  {"img": "out/ugc/stills/cut-wood-splinter.jpg", "dur": 1.3, "zoom": 1.15, "audio": {"src": "out/ugc/raw/v3l.mp4", "ss": 6.7}},
+  {"src": "out/ugc/raw/v3l.mp4", "ss": 0.0, "to": 7.8},
+  {"src": "out/ugc/raw/v3bite.mp4", "ss": 0.0, "to": 5.0}],
+ "captions": [
+  {"t0": 0.0, "t1": 1.3, "text": "Cheap wood forks do THIS", "style": "pill"},
+  {"t0": 1.3, "t1": 4.7, "text": "Cheap wood fork = splinters", "style": "outline"},
+  {"t0": 4.7, "t1": 9.1, "text": "Bambi's: sanded smooth", "style": "pill"},
+  {"t0": 9.3, "t1": 11.6, "text": "No woody taste.", "style": "pill"},
+  {"t0": 11.6, "t1": 14.1, "text": "100% bamboo. No coatings.", "style": "outline"}]}
