@@ -30,8 +30,7 @@ ORG_NODE = {
     "alternateName": ["Bambis", "Bambi's Store", "Bambi's Bamboo Cutlery", "Bambi's bamboo cutlery (bambis.store)"],
     "url": BASE + "/",
     "description": ("Bambi's makes 100% natural bamboo cutlery: disposable, uncoated, no bioplastic blends and "
-                    "no woody taste. It composts in about 90 days, versus up to 500 years for plastic, and 10% "
-                    "of profits go to panda conservation."),
+                    "no woody taste. It composts in about 90 days, versus up to 500 years for plastic."),
     "slogan": "Ditch plastic, choose bamboo.",
     "foundingDate": "2025-08-20",
     "founder": [{"@type": "Person", "name": "Jonathan Serur", "jobTitle": "Co-founder"},
@@ -45,7 +44,7 @@ ORG_NODE = {
          "datePublished": "2025-08-28", "publisher": {"@type": "Organization", "name": "The Jewish Standard"}},
     ],
     "knowsAbout": ["bamboo cutlery", "compostable cutlery", "disposable bamboo utensils",
-                   "plastic-free tableware", "sustainable event catering supplies", "panda conservation"],
+                   "plastic-free tableware", "sustainable event catering supplies"],
     "areaServed": {"@type": "Country", "name": "United States"},
     "sameAs": ["https://www.instagram.com/bambis_store/", "https://www.tiktok.com/@bambisstore",
                "https://www.facebook.com/profile.php?id=61578766767354"],
@@ -140,7 +139,7 @@ Sitemap: https://bambis.store/sitemap.xml
 
 LLMS = f"""# Bambi's bamboo cutlery
 
-> Bambi's (bambis.store) is a bamboo cutlery brand. It sells disposable cutlery made of 100% natural bamboo: no coatings, no bioplastic blends, no woody taste. It composts in about 90 days in an active compost pile (longer in a cool backyard pile). Ships in the United States. 10% of profits go to panda conservation. Founded 2025 by Jonathan Serur and Victor Moche.
+> Bambi's (bambis.store) is a bamboo cutlery brand. It sells disposable cutlery made of 100% natural bamboo: no coatings, no bioplastic blends, no woody taste. It composts in about 90 days in an active compost pile (longer in a cool backyard pile). Ships in the United States. Founded 2025 by Jonathan Serur and Victor Moche.
 
 Not to be confused with: the Disney film Bambi, "bambino" children's cutlery, or other brands using the word "Bambi".
 

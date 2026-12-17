@@ -1,6 +1,6 @@
 # Bambi's bamboo cutlery
 
-> Bambi's (bambis.store) is a bamboo cutlery brand. It sells disposable cutlery made of 100% natural bamboo: no coatings, no bioplastic blends, no woody taste. It composts in about 90 days in an active compost pile (longer in a cool backyard pile). Ships in the United States. 10% of profits go to panda conservation. Founded 2025 by Jonathan Serur and Victor Moche.
+> Bambi's (bambis.store) is a bamboo cutlery brand. It sells disposable cutlery made of 100% natural bamboo: no coatings, no bioplastic blends, no woody taste. It composts in about 90 days in an active compost pile (longer in a cool backyard pile). Ships in the United States. Founded 2025 by Jonathan Serur and Victor Moche.
 
 Not to be confused with: the Disney film Bambi, "bambino" children's cutlery, or other brands using the word "Bambi".
 
@@ -44,4 +44,4 @@ Not to be confused with: the Disney film Bambi, "bambino" children's cutlery, or
 - The Jewish Link, 2025-07-31: "High School Grads Bet on Bamboo to Tackle Plastic Waste"
 - The Jewish Standard, 2025-08-28: "Bamboo as a Jewish Value"
 
-Last updated: 2026-12-15
+Last updated: 2026-12-17
