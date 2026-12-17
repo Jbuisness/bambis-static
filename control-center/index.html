@@ -200,7 +200,7 @@ function queue(){
  if(x._t==='decision'){
   body=`<div class="opts">${(x.options||[]).map(o=>`<button class="opt${o===x.rec?' rec':''}${o===pick?' on':''}" data-o="${esc(o)}" ${open?'':'disabled'}>${esc(o)}</button>`).join('')}</div>`;
  } else {
-  body=(x.img?`<img src="${esc(x.img)}" alt="${esc(x.title)}">`:'')+(x.path?`<p class="note">File: ${esc(x.path)}</p>`:'');
+  body=(x.video?`<video src="${esc(x.video)}" controls playsinline preload="metadata" style="width:100%;max-height:70vh;border-radius:10px;background:#000;margin:6px 0 12px"></video>`:'')+(x.caption?`<p class="note" style="white-space:pre-wrap">${esc(x.caption)}</p><div class="row" style="margin:0 0 8px"><button class="chip" data-copy="1">Copy caption</button></div>`:'')+(x.img?`<img src="${esc(x.img)}" alt="${esc(x.title)}">`:'')+(x.path?`<p class="note">File: ${esc(x.path)}</p>`:'');
  }
  const note=open?`<textarea id="note" placeholder="Notes for the team (optional)">${esc(picks['n'+x.id]??'')}</textarea>`:(x.note?`<p class="note">Your note: ${esc(x.note)}</p>`:'');
  const acts=open?(x._t==='decision'?`<button class="btn" id="go">Send decision</button>`:`<button class="btn" id="ok">Approve</button><button class="btn alt" id="ch">Request changes</button>`):`<span class="done-tag">${esc(x._t==='decision'?'Decided: '+(x.answer||''):(x.status==='approved'?'Approved':'Changes requested'))}</span>`;
@@ -228,6 +228,7 @@ document.addEventListener('click',async e=>{
  if(t.id==='next'){idx=Math.min(items().length-1,idx+1);queue();return}
  if(t.matches('#queue img')){$('lb').querySelector('img').src=t.src;$('lb').classList.add('on');return}
  const L=items(),x=L[idx];if(!x)return;
+ if(t.dataset.copy){try{await navigator.clipboard.writeText(x.caption);t.textContent='Copied'}catch(_){t.textContent='Copy failed'}return}
  const note=$('note')?.value.trim()||'';
  if(t.classList.contains('opt')){picks[x.id]=t.dataset.o;picks['n'+x.id]=note;queue();return}
  if(t.id==='go'){const a=picks[x.id];if(!a){flash('Pick an option first.');return}if(await save('decisions/'+x.id,{status:'answered',answer:a,note}))flash('Sent.')}
