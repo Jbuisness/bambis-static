@@ -40,7 +40,7 @@ Plain, warm, a little playful, never preachy. Talk like a friend who found a bet
 - **Open flag:** older site copy says the idea came from a Kyoto bamboo grove trip. The press-verified origin is below. Founders should confirm before the story page is rewritten.
 
 ## Founder story (press-verified)
-Jonathan Serur and Victor Moche started Bambi's right out of high school. The idea came from a bamboo toothbrush Jonathan's uncle brought back from Japan: if a toothbrush could be bamboo, why not a fork? They raised about $10k, launched in August 2025, and were covered by The Jewish Link.
+Jonathan Serur and Victor Moche started Bambi's right out of high school. The idea came on a family trip to Japan: Jonathan's uncle mentioned his bamboo toothbrush, and later that day Jonathan ate with plastic utensils (The Jewish Link): if a toothbrush could be bamboo, why not a fork? They raised about $10k, launched in August 2025, and were covered by The Jewish Link.
 
 ## Audiences
 1. **Hosts and party people** — birthdays, cookouts, picnics, holidays; want a full place setting without the plastic pile.
