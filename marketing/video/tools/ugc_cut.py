@@ -5,7 +5,10 @@ usage: ugc_cut.py spec.json   (needs Pillow)
 
 spec = {
   "out": "out/ugc/V1-hosting.mp4",            # relative to marketing/video
-  "clips": [{"src": "out/ugc/raw/v1a.mp4", "ss": 0.0, "to": 6.2}, ...],   # kept audio (voice + room tone)
+  "clips": [{"src": "out/ugc/raw/v1a.mp4", "ss": 0.0, "to": 6.2},          # kept audio (voice + room tone)
+            {"img": "out/ugc/stills/cut-plastic-snap.jpg", "dur": 1.2,     # still punch-in
+             "zoom": 1.12,                                                 # slow push to this zoom (1 = static)
+             "audio": {"src": "out/ugc/raw/v2a.mp4", "ss": 3.0}}, ...],    # borrow audio; omit for silence
   "captions": [{"t0": 0.0, "t1": 1.8, "text": "20 kids. 1 cake.", "style": "pill"}, ...]
                # times on the final timeline; style: "pill" (black on white box) | "outline" (white, black stroke)
 }
@@ -68,8 +71,21 @@ def main(spec_path):
     os.makedirs(os.path.dirname(out), exist_ok=True)
     tmp = tempfile.mkdtemp()
     cmd = ['ffmpeg', '-y', '-loglevel', 'error']
+    vin, ain, k = [], [], 0          # input index of each segment's video / audio
     for c in spec['clips']:
-        cmd += ['-ss', str(c['ss']), '-to', str(c['to']), '-i', os.path.join(ROOT, c['src'])]
+        if 'img' in c:
+            d = float(c['dur'])
+            cmd += ['-loop', '1', '-framerate', str(FPS), '-t', str(d), '-i', os.path.join(ROOT, c['img'])]
+            vin.append(k); k += 1
+            a = c.get('audio')
+            if a:
+                cmd += ['-ss', str(a.get('ss', 0)), '-t', str(d), '-i', os.path.join(ROOT, a['src'])]
+            else:
+                cmd += ['-f', 'lavfi', '-t', str(d), '-i', 'anullsrc=r=48000:cl=stereo']
+            ain.append(k); k += 1
+        else:
+            cmd += ['-ss', str(c['ss']), '-to', str(c['to']), '-i', os.path.join(ROOT, c['src'])]
+            vin.append(k); ain.append(k); k += 1
     n = len(spec['clips'])
     caps = spec.get('captions', [])
     for i, cp in enumerate(caps):
@@ -77,13 +93,20 @@ def main(spec_path):
         caption_png(cp['text'], cp.get('style', 'pill'), p, cp.get('size', 68))
         cmd += ['-loop', '1', '-i', p]
     fc = []
-    for i in range(n):
-        fc.append(f"[{i}:v]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps={FPS},setsar=1,format=yuv420p[v{i}]")
-        fc.append(f"[{i}:a]aresample=48000,aformat=channel_layouts=stereo[a{i}]")
+    for i, c in enumerate(spec['clips']):
+        if 'img' in c:
+            fr = max(1, round(float(c['dur']) * FPS)); z = float(c.get('zoom', 1.0))
+            fc.append(f"[{vin[i]}:v]scale={2*W}:{2*H}:force_original_aspect_ratio=increase,crop={2*W}:{2*H},"
+                      f"zoompan=z='1+({z}-1)*on/{fr}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s={W}x{H}:fps={FPS},"
+                      f"trim=end_frame={fr},setsar=1,format=yuv420p[v{i}]")
+        else:
+            fc.append(f"[{vin[i]}:v]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps={FPS},setsar=1,format=yuv420p[v{i}]")
+        fc.append(f"[{ain[i]}:a]aresample=48000,aformat=channel_layouts=stereo[a{i}]")
     fc.append(''.join(f'[v{i}][a{i}]' for i in range(n)) + f'concat=n={n}:v=1:a=1[vc][ac]')
     last = 'vc'
     for i, cp in enumerate(caps):
-        fc.append(f"[{last}][{n + i}:v]overlay=0:0:enable='between(t,{cp['t0']},{cp['t1']})':shortest=1[o{i}]")
+        fc.append(f"[{last}][{k + i}:v]overlay=0:0:enable='between(t,{cp['t0']},{cp['t1']})':shortest=1[o{i}]")
+        # caption inputs start after the segment inputs
         last = f'o{i}'
     fc.append("[ac]loudnorm=I=-14:TP=-1.5:LRA=11[aout]")
     cmd += ['-filter_complex', ';'.join(fc), '-map', f'[{last}]', '-map', '[aout]',
