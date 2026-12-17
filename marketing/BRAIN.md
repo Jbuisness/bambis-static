@@ -26,6 +26,8 @@ Detail lives in BRAND.md (claims and rules). This file is the current picture.
 - No end card.
 - He wants a real AI UGC farm: lots of entertaining, human, native-feeling videos every day, like the brands that win on TikTok (Graza, Woodsen, viral UGC farms). People talking to camera, reacting, hosting, tasting, comparing with plastic and cheap wood.
 - AI creators may now taste and react on camera (label stays on).
+- New look (Jonathan, 2026-12-17, relayed by Control Center): lighter, beige base with a hint of black, golden bamboo forward, deer logo. New headline: **"Plastic's out. Bambi's is in."** In visuals, plastic and cheap wood look gross and grotesque, and Bambi's looks premium, strong and sturdy.
+- Photoreal stills: Codex CLI image generation (`marketing/photoreal/v1/` has prompts and refs). Size check: `marketing/video/scale/scale-ref-fork-hand-144.jpg` is the true 144 mm fork-in-fist reference. `photoreal/v1/ref-approved-fork-hand.png` and `strong-steak.png` run about 1.4x long, so don't use them as size refs (UGC Studio, 2026-12-17).
 
 ## Benefits to lead with
 1. Better than plastic: plastic is made from oil and lasts up to 500 years; Bambi's composts in about 90 days.
