@@ -152,24 +152,53 @@ def microplastics(c, box, n=900):
 
 
 def wood_fork(h):
+    """Cheap birch-style wooden fork, deliberately ugly: blotchy grey-brown stain, cracks,
+    fuzzy fibrous edges, chipped tines, big splinters and dirty water marks."""
     f = fit(cut("fork"), h=h); a = np.asarray(f).astype(float); hgt, wid = a.shape[:2]
-    grain = ndi.gaussian_filter(RNG.random((hgt, wid)), (40, 1.2)); grain = (grain - grain.min()) / np.ptp(grain)
-    blot = ndi.gaussian_filter(RNG.random((hgt, wid)), 25); blot = (blot - blot.min()) / np.ptp(blot)
-    base = np.array([138, 100, 64]) * (0.78 + .3 * grain[..., None]) * (0.88 + .2 * blot[..., None])
+    R = np.random.default_rng(11)
+    grain = ndi.gaussian_filter(R.random((hgt, wid)), (60, .8)); grain = (grain - grain.min()) / np.ptp(grain)
+    blot = ndi.gaussian_filter(R.random((hgt, wid)), 18); blot = (blot - blot.min()) / np.ptp(blot)
+    blot2 = ndi.gaussian_filter(R.random((hgt, wid)), 6); blot2 = (blot2 - blot2.min()) / np.ptp(blot2)
+    base = np.array([150, 118, 82]) * (0.7 + .45 * grain[..., None])
+    grey = np.array([112, 102, 88])
+    k = np.clip((blot - .45) * 2.5, 0, 1)[..., None]           # grey, washed-out patches
+    base = base * (1 - k) + grey * k
+    stain = np.clip((blot2 - .62) * 4, 0, 1)[..., None]         # dark water/food stains
+    base = base * (1 - .55 * stain)
+    fuzz = ndi.gaussian_filter(R.normal(0, 1, (hgt, wid)), .6) * 14  # raised, furry fibres
+    base += fuzz[..., None]
     al = a[..., 3].copy()
-    # rough, splintered edges
-    edge = (al > 128) & ~ndi.binary_erosion(al > 128, iterations=3)
-    rough = RNG.random((hgt, wid)) < .35; al[edge & rough] = 0
-    img = Image.fromarray(np.dstack([np.clip(base, 0, 255), al]).astype("uint8"), "RGBA")
-    d = ImageDraw.Draw(img)
-    for _ in range(16):  # slivers peeling off the edges
-        side = RNG.choice([0, 1]); y = RNG.integers(int(hgt * .1), int(hgt * .9))
-        row = np.where(al[y] > 128)[0]
+    inside = al > 128
+    # fuzzy, torn edges: random bites along the outline
+    edge = inside & ~ndi.binary_erosion(inside, iterations=5)
+    al[edge & (R.random((hgt, wid)) < .55)] = 0
+    for _ in range(40):
+        ys, xs = np.where(edge); j = R.integers(len(ys)); r = R.integers(3, 9)
+        yy, xx = np.ogrid[:hgt, :wid]; al[(yy - ys[j]) ** 2 + (xx - xs[j]) ** 2 < r * r] = 0
+    # chipped / snapped tine tips
+    top = np.where(inside.any(1))[0].min()
+    for _ in range(3):
+        cx = R.integers(0, wid); al[top:top + R.integers(25, 70), max(0, cx - 14):cx + 14] = 0
+    img = np.dstack([np.clip(base, 0, 255), al]).astype("uint8")
+    im = Image.fromarray(img, "RGBA"); d = ImageDraw.Draw(im)
+    # cracks running with the grain
+    for _ in range(7):
+        x = R.uniform(wid * .3, wid * .7); y = R.uniform(hgt * .25, hgt * .85); L = R.uniform(60, 220)
+        pts = [(x, y)]
+        for t in range(12):
+            x += R.normal(0, 1.8); y += L / 12; pts.append((x, y))
+        d.line(pts, fill=(52, 38, 26, 255), width=int(R.integers(2, 4)))
+    # splinters peeling off both sides
+    alpha_np = np.asarray(im)[..., 3]
+    for _ in range(22):
+        side = R.choice([0, 1]); y = int(R.integers(int(hgt * .08), int(hgt * .92)))
+        row = np.where(alpha_np[y] > 128)[0]
         if not len(row): continue
         x = row[0] if side == 0 else row[-1]; dx = -1 if side == 0 else 1
-        L = RNG.integers(40, 95)
-        d.polygon([(x, y), (x + dx * L * .45, y - L), (x + dx * 3, y - 6)], fill=(178, 140, 92, 255))
-    return img
+        L = R.integers(50, 130); w = R.uniform(3, 7)
+        d.polygon([(x, y), (x + dx * L * .35, y - L), (x + dx * (L * .35 + w), y - L + 4), (x + dx * w, y - 4)],
+                  fill=(122, 94, 64, 255), outline=(70, 52, 36, 255))
+    return im
 
 
 def label_block(d, x, y, title, lines, good, dark):
@@ -216,7 +245,7 @@ def s4():
     d.text((W // 2 - 8, 80), "Wood  vs", font=font(60), fill=MUTE, anchor="ra")
     d.text((W // 2 + 8, 80), "Bambi’s", font=font(60), fill=INK, anchor="la")
     d.rectangle((W // 2 - 1, 180, W // 2 + 1, H - 40), fill=(200, 188, 168))
-    label_block(d, 300, 1300, "Wooden", ["Woody aftertaste", "Rough, splintery edges"], False, False)
+    label_block(d, 300, 1300, "Cheap wood", ["Woody aftertaste", "Splinters and cracks"], False, False)
     label_block(d, 900, 1300, "Bambi’s", ["No woody taste", "Sanded smooth"], True, False)
     save(c, "04-vs-wood")
 
