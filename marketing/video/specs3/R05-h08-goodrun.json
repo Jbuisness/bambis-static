@@ -1,0 +1,52 @@
+{
+ "out": "R05-h08-goodrun",
+ "outdir": "out/ready",
+ "segments": [
+  {
+   "src": "out/real/photos/forks-fan.png",
+   "dur": 2.2,
+   "zoom": 0.06,
+   "text": "Plastic forks had\na good run.",
+   "pos": "top",
+   "size": 84
+  },
+  {
+   "src": "out/real/IMG_5060.mov",
+   "ss": 1.5,
+   "dur": 3.0,
+   "grade": true,
+   "zoom": 0.03,
+   "text": "Meet the bamboo set.\n100 pieces.",
+   "pos": "top",
+   "size": 84
+  },
+  {
+   "src": "out/real/photos/forks-3.png",
+   "dur": 2.0,
+   "zoom": 0.07,
+   "text": "Splinter-free.",
+   "pos": "top",
+   "size": 84
+  },
+  {
+   "src": "out/real/photos/knives-v.png",
+   "dur": 2.0,
+   "zoom": 0.07,
+   "text": "Serrated knife.",
+   "pos": "top",
+   "size": 84
+  },
+  {
+   "src": "out/real/photos/plant.png",
+   "dur": 2.4,
+   "zoom": 0.07,
+   "text": "Composts in about 90 days\nin active compost.",
+   "pos": "top",
+   "size": 70
+  }
+ ],
+ "end": {
+  "png": "out/ready/endcard.png",
+  "dur": 2.8
+ }
+}

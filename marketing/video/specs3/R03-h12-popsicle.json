@@ -1,0 +1,52 @@
+{
+ "out": "R03-h12-popsicle",
+ "outdir": "out/ready",
+ "segments": [
+  {
+   "src": "out/real/photos/spoons-fan.png",
+   "dur": 2.2,
+   "zoom": 0.06,
+   "text": "Why does wood taste\nlike a popsicle stick?",
+   "pos": "top",
+   "size": 84
+  },
+  {
+   "src": "out/real/IMG_5060.mov",
+   "ss": 1.5,
+   "dur": 3.0,
+   "grade": true,
+   "zoom": 0.03,
+   "text": "100% bamboo.\nNo coatings.",
+   "pos": "top",
+   "size": 84
+  },
+  {
+   "src": "out/real/photos/spoons-3.png",
+   "dur": 2.2,
+   "zoom": 0.07,
+   "text": "No woody taste.",
+   "pos": "top",
+   "size": 84
+  },
+  {
+   "src": "out/real/photos/v-forks.png",
+   "dur": 2.0,
+   "zoom": 0.07,
+   "text": "Splinter-free.",
+   "pos": "top",
+   "size": 84
+  },
+  {
+   "src": "out/real/photos/knives-3.png",
+   "dur": 2.2,
+   "zoom": 0.07,
+   "text": "Serrated knife.",
+   "pos": "top",
+   "size": 84
+  }
+ ],
+ "end": {
+  "png": "out/ready/endcard.png",
+  "dur": 2.8
+ }
+}

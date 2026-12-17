@@ -1,0 +1,62 @@
+{
+ "out": "R04-h27-partymath",
+ "outdir": "out/ready",
+ "segments": [
+  {
+   "src": "out/real/IMG_5059.mov",
+   "ss": 0.0,
+   "dur": 2.0,
+   "grade": true,
+   "zoom": 0.03,
+   "text": "Birthday party math:",
+   "pos": "top",
+   "size": 78
+  },
+  {
+   "src": "out/real/IMG_5059.mov",
+   "ss": 18.6,
+   "dur": 3.0,
+   "grade": true,
+   "zoom": 0.03,
+   "text": "One box. 100 pieces.",
+   "pos": "top",
+   "size": 84
+  },
+  {
+   "src": "out/real/photos/v-forks.png",
+   "dur": 1.8,
+   "zoom": 0.07,
+   "text": "50 forks.",
+   "pos": "top",
+   "size": 84
+  },
+  {
+   "src": "out/real/photos/v-knives.png",
+   "dur": 1.8,
+   "zoom": 0.07,
+   "text": "25 serrated knives.",
+   "pos": "top",
+   "size": 84
+  },
+  {
+   "src": "out/real/photos/v-spoons.png",
+   "dur": 1.8,
+   "zoom": 0.07,
+   "text": "25 spoons.",
+   "pos": "top",
+   "size": 84
+  },
+  {
+   "src": "out/real/photos/trio-big.png",
+   "dur": 2.4,
+   "zoom": 0.07,
+   "text": "100% bamboo. No coatings.\nNo woody taste.",
+   "pos": "top",
+   "size": 70
+  }
+ ],
+ "end": {
+  "png": "out/ready/endcard.png",
+  "dur": 2.8
+ }
+}

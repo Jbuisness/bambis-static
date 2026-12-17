@@ -67,7 +67,12 @@ def caption_png(text, pos, size, path):
     im = Image.new('RGBA', (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(im)
     font = ImageFont.truetype(HEAD, size)
-    lines = wrap(d, text, font, W - 200)
+    if '\n' in text:  # explicit line breaks: keep them, shrink the font until every line fits
+        lines = text.split('\n')
+        while size > 40 and max(d.textlength(l, font=font) for l in lines) > W - 160:
+            size -= 2; font = ImageFont.truetype(HEAD, size)
+    else:
+        lines = wrap(d, text, font, W - 200)
     lh = int(size * 1.22)
     y = POS.get(pos, 760) - (lh * len(lines)) // 2 if pos == 'mid' else POS.get(pos, 300)
     box = Image.new('RGBA', (W, H), (0, 0, 0, 0)); bd = ImageDraw.Draw(box)
@@ -125,7 +130,10 @@ def render_segment(seg, tmp, i):
     src = os.path.join(ROOT, seg['src'])
     out = os.path.join(tmp, f'seg{i:02d}.mp4')
     dur = seg['dur']
-    cmd = ['ffmpeg', '-v', 'error', '-y', '-ss', str(seg.get('ss', 0)), '-t', str(dur), '-i', src]
+    if src.lower().endswith(('.png', '.jpg', '.jpeg', '.webp')):  # real still photo: loop it (use zoom for a push-in)
+        cmd = ['ffmpeg', '-v', 'error', '-y', '-loop', '1', '-t', str(dur), '-i', src]
+    else:
+        cmd = ['ffmpeg', '-v', 'error', '-y', '-ss', str(seg.get('ss', 0)), '-t', str(dur), '-i', src]
     vchain = f"[0:v]{fit(seg)}[v0]"
     if seg.get('text'):
         png = os.path.join(tmp, f'cap{i:02d}.png')
@@ -147,11 +155,14 @@ def render_segment(seg, tmp, i):
 
 
 def render_end(end, tmp):
-    src = os.path.join(ROOT, end['src'])
-    frame = os.path.join(tmp, 'endframe.png')
-    vf = (GRADE + ',' if end.get('grade') else '') + f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H}"
-    run(['ffmpeg', '-v', 'error', '-y', '-ss', str(end.get('ss', 0)), '-i', src, '-frames:v', '1', '-vf', vf, frame])
-    png = os.path.join(tmp, 'end.png'); end_png(end, frame, png)
+    if end.get('png'):  # fixed, pre-rendered end card (e.g. out/ready/endcard.png)
+        png = os.path.join(ROOT, end['png'])
+    else:
+        src = os.path.join(ROOT, end['src'])
+        frame = os.path.join(tmp, 'endframe.png')
+        vf = (GRADE + ',' if end.get('grade') else '') + f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H}"
+        run(['ffmpeg', '-v', 'error', '-y', '-ss', str(end.get('ss', 0)), '-i', src, '-frames:v', '1', '-vf', vf, frame])
+        png = os.path.join(tmp, 'end.png'); end_png(end, frame, png)
     out = os.path.join(tmp, 'end.mp4'); dur = end.get('dur', 2.5)
     run(['ffmpeg', '-v', 'error', '-y', '-loop', '1', '-t', str(dur), '-i', png, '-f', 'lavfi', '-t', str(dur),
          '-i', 'anullsrc=r=48000:cl=stereo', '-vf', f'fps={FPS},format=yuv420p,fade=t=in:d=0.25',
@@ -162,7 +173,7 @@ def render_end(end, tmp):
 
 def build(spec_path):
     spec = json.load(open(spec_path))
-    outdir = os.path.join(ROOT, 'out', 'ads2'); os.makedirs(outdir, exist_ok=True)
+    outdir = os.path.join(ROOT, spec.get('outdir', 'out/ads2')); os.makedirs(outdir, exist_ok=True)
     with tempfile.TemporaryDirectory() as tmp:
         parts = [render_segment(s, tmp, i) for i, s in enumerate(spec['segments'])]
         if spec.get('end'):

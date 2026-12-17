@@ -1,0 +1,54 @@
+{
+ "out": "R01-h02-500years",
+ "outdir": "out/ready",
+ "segments": [
+  {
+   "src": "out/real/IMG_5059.mov",
+   "ss": 0.0,
+   "dur": 2.0,
+   "grade": true,
+   "zoom": 0.03,
+   "text": "Plastic forks: up to\n500 years to break down.\nYour party: 4 hours.",
+   "pos": "top",
+   "size": 80
+  },
+  {
+   "src": "out/real/IMG_5060.mov",
+   "ss": 1.5,
+   "dur": 3.0,
+   "grade": true,
+   "zoom": 0.03,
+   "text": "100 pieces of pure bamboo.",
+   "pos": "top",
+   "size": 84
+  },
+  {
+   "src": "out/real/photos/forks-fan.png",
+   "dur": 2.2,
+   "zoom": 0.07,
+   "text": "No coatings.\nNo woody taste.",
+   "pos": "top",
+   "size": 84
+  },
+  {
+   "src": "out/real/photos/knives-diag.png",
+   "dur": 2.0,
+   "zoom": 0.07,
+   "text": "Serrated knife.",
+   "pos": "top",
+   "size": 84
+  },
+  {
+   "src": "out/real/photos/plant.png",
+   "dur": 2.4,
+   "zoom": 0.07,
+   "text": "Composts in about 90 days\nin active compost.",
+   "pos": "top",
+   "size": 70
+  }
+ ],
+ "end": {
+  "png": "out/ready/endcard.png",
+  "dur": 2.8
+ }
+}

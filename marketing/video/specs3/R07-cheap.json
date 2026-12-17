@@ -1,0 +1,52 @@
+{
+ "out": "R07-cheap",
+ "outdir": "out/ready",
+ "segments": [
+  {
+   "src": "out/real/photos/box-trio.png",
+   "dur": 2.2,
+   "zoom": 0.06,
+   "text": "Disposable cutlery\nthat doesn't feel cheap.",
+   "pos": "top",
+   "size": 84
+  },
+  {
+   "src": "out/real/IMG_5059.mov",
+   "ss": 18.6,
+   "dur": 3.0,
+   "grade": true,
+   "zoom": 0.03,
+   "text": "100% bamboo.\nNo coatings.",
+   "pos": "top",
+   "size": 84
+  },
+  {
+   "src": "out/real/photos/forks-3b.png",
+   "dur": 2.0,
+   "zoom": 0.07,
+   "text": "Splinter-free.",
+   "pos": "top",
+   "size": 84
+  },
+  {
+   "src": "out/real/photos/knives-diag.png",
+   "dur": 2.0,
+   "zoom": 0.07,
+   "text": "Serrated knife.",
+   "pos": "top",
+   "size": 84
+  },
+  {
+   "src": "out/real/photos/reallife-plate.png",
+   "dur": 2.4,
+   "zoom": 0.05,
+   "text": "No woody taste.",
+   "pos": "top",
+   "size": 84
+  }
+ ],
+ "end": {
+  "png": "out/ready/endcard.png",
+  "dur": 2.8
+ }
+}
