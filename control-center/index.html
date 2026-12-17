@@ -96,6 +96,19 @@ textarea{width:100%;font:16px/1.4 inherit;font-family:inherit;border:1px solid v
 .tl b{display:block;font-size:15px;line-height:1.3;margin:4px 0 2px}
 .tl p{margin:0;font-size:14px;color:var(--mute)}
 .tl li.more{display:none}.tl.open li.more{display:block}
+.talk{grid-column:1/-1;display:grid;gap:12px}
+.talk .row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.talk textarea{min-height:64px}
+.mic{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:999px;padding:10px 16px;min-height:44px;font-weight:600;cursor:pointer}
+.mic svg{width:18px;height:18px;fill:currentColor}
+.mic.on{background:var(--acc);border-color:var(--acc);color:#fff;animation:pulse 1.2s infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 8px rgb(217 119 87/.18)}}
+.mic.sm{padding:6px 12px;min-height:36px;font-size:13px}
+.inbox{list-style:none;margin:0;padding:0;font-size:14px}
+.inbox li{padding:8px 0;border-top:1px solid var(--line);display:flex;gap:10px;justify-content:space-between}
+.inbox small{color:var(--mute);white-space:nowrap}
+.speak{border:0;background:rgb(255 255 255/.18);color:#fff;border-radius:999px;padding:10px 16px;min-height:44px;font-weight:600;cursor:pointer;display:inline-flex;gap:8px;align-items:center}
+.speak svg{width:18px;height:18px;fill:#fff}
 .stack{display:flex;flex-direction:column;gap:22px}
 .empty{color:var(--mute);padding:8px 0}
 .note{font-size:13px;color:var(--mute);margin-top:10px}
@@ -111,6 +124,7 @@ textarea{width:100%;font:16px/1.4 inherit;font-family:inherit;border:1px solid v
    <path d="M9 9l12 9v3h-3z"/><path d="M39 39l-12-9v-3h3z"/><path d="M39 9l-9 12h-3v-3z"/><path d="M9 39l9-12h3v3z"/></g></svg>
   <div><h1>Bambi's Control Center</h1><p>Your AI team, what it's doing, and what it needs from you.</p></div>
  </div>
+ <button class="speak" id="brief"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9v6h4l5 5V4L7 9zm13.5 3A4.5 4.5 0 0 0 14 8v8a4.5 4.5 0 0 0 2.5-4zM14 3.2v2.1a7 7 0 0 1 0 13.4v2.1a9 9 0 0 0 0-17.6z"/></svg><span>Brief me</span></button>
  <div class="stats">
   <div class="stat"><b id="s-need">–</b><span>need you</span></div>
   <div class="stat"><b id="s-work">–</b><span>agents working</span></div>
@@ -119,6 +133,13 @@ textarea{width:100%;font:16px/1.4 inherit;font-family:inherit;border:1px solid v
 </div></header>
 
 <div class="wrap"><main>
+ <section class="panel talk" aria-labelledby="t-talk">
+  <div class="ph"><h2 id="t-talk">Talk to the team</h2><small>Dictate a note, a decision or a new task. The Control Center picks it up.</small></div>
+  <textarea id="say" placeholder="Tap the mic and talk, or type here"></textarea>
+  <div class="row"><button class="mic" type="button" data-mic="say"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 14a3 3 0 0 0 3-3V5a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.9V21h2v-3.1A7 7 0 0 0 19 11z"/></svg><span>Dictate</span></button><button class="btn" id="send-say">Send to the team</button><span class="note" id="say-msg"></span></div>
+  <ul class="inbox" id="inbox"></ul>
+ </section>
+
  <section class="panel night" aria-labelledby="t-n">
   <div class="ph"><h2 id="t-n">Overnight</h2><small id="n-when"></small></div>
   <p class="sum" id="n-sum"></p>
@@ -146,7 +167,7 @@ textarea{width:100%;font:16px/1.4 inherit;font-family:inherit;border:1px solid v
   <section class="panel" aria-labelledby="t-t">
    <div class="ph"><h2 id="t-t">Today</h2><small id="t-date"></small></div>
    <ul class="tasks" id="tasks"><li class="empty">Loading…</li></ul>
-   <form class="add" id="add"><input id="newtask" placeholder="Add a task for the team" aria-label="New task"><button class="btn" type="submit">Add</button></form>
+   <form class="add" id="add"><input id="newtask" placeholder="Add a task for the team" aria-label="New task"><button class="mic sm" type="button" data-mic="newtask" aria-label="Dictate task"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 14a3 3 0 0 0 3-3V5a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.9V21h2v-3.1A7 7 0 0 0 19 11z"/></svg></button><button class="btn" type="submit">Add</button></form>
   </section>
  </div>
 </main>
@@ -158,7 +179,7 @@ textarea{width:100%;font:16px/1.4 inherit;font-family:inherit;border:1px solid v
 {
 const $=i=>document.getElementById(i);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const D={agents:[],decisions:[],reviews:[],tasks:[],log:[]};
+const D={agents:[],decisions:[],reviews:[],tasks:[],log:[],inbox:[]};
 let filter='all',idx=0,db=null,picks={};
 const d=new Date();$('t-date').textContent=d.toLocaleDateString(undefined,{weekday:'long',month:'short',day:'numeric'});
 const DEPTS=['Leadership','Creative','Marketing','Sales','Search & site','Automations'];
@@ -219,7 +240,7 @@ function queue(){
  } else {
   body=(x.video?`<video src="${esc(x.video)}" controls playsinline preload="metadata" style="width:100%;max-height:70vh;border-radius:10px;background:#000;margin:6px 0 12px"></video>`:'')+(x.caption?`<p class="note" style="white-space:pre-wrap">${esc(x.caption)}</p><div class="row" style="margin:0 0 8px"><button class="chip" data-copy="1">Copy caption</button></div>`:'')+(x.img?`<img src="${esc(x.img)}" alt="${esc(x.title)}">`:'')+(x.path?`<p class="note">File: ${esc(x.path)}</p>`:'');
  }
- const note=open?`<textarea id="note" placeholder="Notes for the team (optional)">${esc(picks['n'+x.id]??'')}</textarea>`:(x.note?`<p class="note">Your note: ${esc(x.note)}</p>`:'');
+ const note=open?`<textarea id="note" placeholder="Notes for the team (optional)">${esc(picks['n'+x.id]??'')}</textarea><button class="mic sm" type="button" data-mic="note"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 14a3 3 0 0 0 3-3V5a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.9V21h2v-3.1A7 7 0 0 0 19 11z"/></svg><span>Dictate note</span></button>`:(x.note?`<p class="note">Your note: ${esc(x.note)}</p>`:'');
  const acts=open?(x._t==='decision'?`<button class="btn" id="go">Send decision</button>`:`<button class="btn" id="ok">Approve</button><button class="btn alt" id="ch">Request changes</button>`):`<span class="done-tag">${esc(x._t==='decision'?'Decided: '+(x.answer||''):(x.status==='approved'?'Approved':'Changes requested'))}</span>`;
  $('queue').innerHTML=`<div class="item"><div class="kind">${x._t==='decision'?'Decision':'Review'}${x.from?' · from '+esc(x.from):''}</div>
   <h3>${esc(x.title)}</h3><p>${esc(x.desc)}</p>${body}${note}
@@ -236,7 +257,7 @@ function night(){
  $('night').innerHTML=L.length?L.map((x,i)=>`<li class="${x.kind==='flag'?'flag':''} ${i>=6?'more':''}"><div class="t"><i></i>${esc(x.time||'')} · ${esc(x.agent||'')}</div><b>${esc(x.title)}</b><p>${esc(x.detail||'')}</p></li>`).join(''):'<li class="empty">Nothing ran overnight.</li>';
  const m=$('n-more');m.hidden=L.length<=6;m.textContent=$('night').classList.contains('open')?'Show less':`Show all ${L.length}`;
 }
-const all=()=>{team();queue();tasks();night()};
+const all=()=>{team();queue();tasks();night();inbox()};
 
 async function save(path,data){
  if(!db){flash('Saving needs the page open on claude.ai');return false}
@@ -259,13 +280,58 @@ document.addEventListener('click',async e=>{
  if(t.id==='ok'&&await save('reviews/'+x.id,{status:'approved',note}))flash('Approved.');
  if(t.id==='ch'){if(!note){flash('Add a note on what to change.');$('note').focus();return}if(await save('reviews/'+x.id,{status:'changes',note}))flash('Sent back with your note.')}
 });
+
+// ---- voice: dictation in, briefing out ----
+const SR=window.SpeechRecognition||window.webkitSpeechRecognition;let rec=null,recBtn=null;
+function stopMic(){if(rec){try{rec.stop()}catch(_){}}rec=null;if(recBtn){recBtn.classList.remove('on');recBtn=null}}
+function dictate(btn){
+ if(rec){const same=recBtn===btn;stopMic();if(same)return}
+ const el=$(btn.dataset.mic);if(!el)return;
+ if(!SR){sayMsg('Dictation isn’t supported in this browser. On a phone, tap the mic on your keyboard instead.');el.focus();return}
+ rec=new SR();rec.lang='en-US';rec.continuous=true;rec.interimResults=true;
+ const base=el.value?el.value.replace(/\s*$/,' '):'';let fin='';
+ rec.onresult=e=>{let inter='';for(let i=e.resultIndex;i<e.results.length;i++){const r=e.results[i];if(r.isFinal)fin+=r[0].transcript;else inter+=r[0].transcript}el.value=base+fin+inter};
+ rec.onerror=e=>{sayMsg(e.error==='not-allowed'||e.error==='service-not-allowed'?'Mic access is blocked here. Allow the microphone, or tap the mic on your keyboard.':'Dictation stopped: '+e.error);stopMic()};
+ rec.onend=()=>{if(recBtn===btn)stopMic();if(btn.dataset.mic==='note'){const L=items(),x=L[idx];if(x)picks['n'+x.id]=el.value}};
+ try{rec.start();recBtn=btn;btn.classList.add('on')}catch(_){sayMsg('Could not start the mic.');rec=null}
+}
+function sayMsg(m){const n=$('say-msg');if(n){n.textContent=m;setTimeout(()=>{if(n.textContent===m)n.textContent=''},6000)}}
+function inbox(){
+ const L=[...D.inbox].sort((a,b)=>String(b.at).localeCompare(String(a.at))).slice(0,5);
+ $('inbox').innerHTML=L.map(x=>`<li><span>${esc(x.text)}</span><small>${x.status==='done'?'Handled':x.status==='seen'?'Seen':'Sent'}${x.reply?' · '+esc(x.reply):''}</small></li>`).join('');
+}
+function briefText(){
+ const h=D.log.find(x=>x.id==='summary');const parts=[];
+ if(h&&h.text)parts.push('Overnight: '+h.text);
+ const need=items().filter(x=>x.status==='open'||x.status==='pending');
+ const all=[...D.decisions,...D.reviews].filter(x=>x.status==='open'||x.status==='pending');
+ parts.push(all.length?`${all.length} thing${all.length>1?'s':''} need you. `+all.map(x=>x.title+(x.rec?'. Recommended: '+x.rec:'')).join('. '):'Nothing needs you right now.');
+ const w=D.agents.filter(a=>a.status==='working');
+ if(w.length)parts.push('Working now: '+w.map(a=>a.name+(a.now?', '+a.now:'')).join('. '));
+ const t=D.tasks.filter(x=>!x.done);
+ parts.push(t.length?'Your tasks: '+t.map(x=>x.text).join('. '):'No tasks left today.');
+ return parts.join(' ... ');
+}
+function brief(){
+ if(!('speechSynthesis' in window)){flash('Read-aloud isn’t supported here.');return}
+ const b=$('brief');if(speechSynthesis.speaking){speechSynthesis.cancel();b.querySelector('span').textContent='Brief me';return}
+ const u=new SpeechSynthesisUtterance(briefText().replace(/[*_#`]/g,''));u.rate=1.05;
+ u.onend=u.onerror=()=>{b.querySelector('span').textContent='Brief me'};
+ b.querySelector('span').textContent='Stop';speechSynthesis.speak(u);
+}
+document.addEventListener('click',e=>{const m=e.target.closest('[data-mic]');if(m){e.preventDefault();e.stopPropagation();dictate(m)}},true);
+$('brief').addEventListener('click',brief);
+$('send-say').addEventListener('click',async()=>{const v=$('say').value.trim();if(!v){sayMsg('Say or type something first.');return}stopMic();
+ if(!db){sayMsg('Sending needs the page open on claude.ai');return}
+ try{await db.doc('inbox/m'+Date.now()).set({text:v,status:'new',at:new Date().toISOString()});$('say').value='';sayMsg('Sent. The Control Center will pick it up.')}catch(_){sayMsg('Could not send. Try again.')}});
+
 $('lb').addEventListener('click',()=>$('lb').classList.remove('on'));
 addEventListener('keydown',e=>{if(e.key==='Escape')$('lb').classList.remove('on')});
 $('tasks').addEventListener('change',e=>{const id=e.target.dataset.t;if(id)save('tasks/'+id,{done:e.target.checked})});
 $('add').addEventListener('submit',async e=>{e.preventDefault();const v=$('newtask').value.trim();if(!v||!db)return;
  try{await db.doc('tasks/u'+Date.now()).set({text:v,owner:'Jonathan',done:false,order:999,at:new Date().toISOString()});$('newtask').value=''}catch(_){flash('Could not add the task.')}});
 
-const timer=setTimeout(()=>{if(!db){$('team').innerHTML='<p class="empty">Live data loads when this page is open on claude.ai while signed in.</p>';$('queue').innerHTML='';$('tasks').innerHTML='';$('night').innerHTML=''}},10000);
+const timer=setTimeout(()=>{if(!db){$('team').innerHTML='<p class="empty">Live data loads when this page is open on claude.ai while signed in.</p>';$('queue').innerHTML='';$('tasks').innerHTML='';$('night').innerHTML='';$('inbox').innerHTML=''}},10000);
 (async()=>{
  try{db=await window.claude?.use?.('db')}catch(_){db=null}
  if(!db)return;clearTimeout(timer);
