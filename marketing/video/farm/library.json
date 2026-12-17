@@ -1,0 +1,400 @@
+{
+ "hook_clips": [
+  {
+   "src": "out/real/IMG_5059.mov",
+   "ss": 0.0,
+   "dur": 2.0,
+   "grade": true,
+   "zoom": 0.03,
+   "id": "hook-R01-h02-500years",
+   "ai": false
+  },
+  {
+   "src": "out/real/photos/box-closed-hi.jpg",
+   "dur": 2.2,
+   "zoom": 0.05,
+   "id": "hook-R02-h47-110k",
+   "ai": false
+  },
+  {
+   "src": "out/real/photos/spoons-fan.png",
+   "dur": 2.2,
+   "zoom": 0.06,
+   "id": "hook-R03-h12-popsicle",
+   "ai": false
+  },
+  {
+   "src": "out/real/IMG_5059.mov",
+   "ss": 0.0,
+   "dur": 2.0,
+   "grade": true,
+   "zoom": 0.03,
+   "id": "hook-R04-h27-partymath",
+   "ai": false
+  },
+  {
+   "src": "out/real/photos/forks-fan.png",
+   "dur": 2.2,
+   "zoom": 0.06,
+   "id": "hook-R05-h08-goodrun",
+   "ai": false
+  },
+  {
+   "src": "out/real/IMG_5060.mov",
+   "ss": 3.0,
+   "dur": 2.2,
+   "grade": true,
+   "zoom": 0.05,
+   "id": "hook-R06-h45-lid",
+   "ai": false
+  },
+  {
+   "src": "out/real/photos/box-trio.png",
+   "dur": 2.2,
+   "zoom": 0.06,
+   "id": "hook-R07-cheap",
+   "ai": false
+  },
+  {
+   "src": "out/real/IMG_5059.mov",
+   "ss": 0.0,
+   "dur": 2.0,
+   "grade": true,
+   "zoom": 0.03,
+   "id": "hook-R08-h04-takeout",
+   "ai": false
+  }
+ ],
+ "bodies": [
+  {
+   "id": "body-R01-h02-500years",
+   "ai": false,
+   "segments": [
+    {
+     "src": "out/real/IMG_5060.mov",
+     "ss": 1.5,
+     "dur": 3.0,
+     "grade": true,
+     "zoom": 0.03,
+     "text": "100 pieces of pure bamboo.",
+     "pos": "top",
+     "size": 84
+    },
+    {
+     "src": "out/real/photos/forks-fan.png",
+     "dur": 2.2,
+     "zoom": 0.07,
+     "text": "No coatings.\nNo woody taste.",
+     "pos": "top",
+     "size": 84
+    },
+    {
+     "src": "out/real/photos/knives-diag.png",
+     "dur": 2.0,
+     "zoom": 0.07,
+     "text": "Serrated knife.",
+     "pos": "top",
+     "size": 84
+    },
+    {
+     "src": "out/real/photos/plant.png",
+     "dur": 2.4,
+     "zoom": 0.07,
+     "text": "Composts in about 90 days\nin active compost.",
+     "pos": "top",
+     "size": 70
+    }
+   ]
+  },
+  {
+   "id": "body-R02-h47-110k",
+   "ai": false,
+   "segments": [
+    {
+     "src": "out/real/IMG_5059.mov",
+     "ss": 18.6,
+     "dur": 3.0,
+     "grade": true,
+     "zoom": 0.03,
+     "text": "100% bamboo.\nNo coatings.",
+     "pos": "top",
+     "size": 84
+    },
+    {
+     "src": "out/real/photos/v-spoons.png",
+     "dur": 2.0,
+     "zoom": 0.07,
+     "text": "No woody taste.",
+     "pos": "top",
+     "size": 84
+    },
+    {
+     "src": "out/real/photos/v-knives.png",
+     "dur": 2.0,
+     "zoom": 0.07,
+     "text": "Splinter-free.",
+     "pos": "top",
+     "size": 84
+    },
+    {
+     "src": "out/real/photos/trio-big.png",
+     "dur": 2.4,
+     "zoom": 0.07,
+     "text": "Composts in about 90 days\nin active compost.",
+     "pos": "top",
+     "size": 70
+    }
+   ]
+  },
+  {
+   "id": "body-R03-h12-popsicle",
+   "ai": false,
+   "segments": [
+    {
+     "src": "out/real/IMG_5060.mov",
+     "ss": 1.5,
+     "dur": 3.0,
+     "grade": true,
+     "zoom": 0.03,
+     "text": "100% bamboo.\nNo coatings.",
+     "pos": "top",
+     "size": 84
+    },
+    {
+     "src": "out/real/photos/spoons-3.png",
+     "dur": 2.2,
+     "zoom": 0.07,
+     "text": "No woody taste.",
+     "pos": "top",
+     "size": 84
+    },
+    {
+     "src": "out/real/photos/v-forks.png",
+     "dur": 2.0,
+     "zoom": 0.07,
+     "text": "Splinter-free.",
+     "pos": "top",
+     "size": 84
+    },
+    {
+     "src": "out/real/photos/knives-3.png",
+     "dur": 2.2,
+     "zoom": 0.07,
+     "text": "Serrated knife.",
+     "pos": "top",
+     "size": 84
+    }
+   ]
+  },
+  {
+   "id": "body-R04-h27-partymath",
+   "ai": false,
+   "segments": [
+    {
+     "src": "out/real/IMG_5059.mov",
+     "ss": 18.6,
+     "dur": 3.0,
+     "grade": true,
+     "zoom": 0.03,
+     "text": "One box. 100 pieces.",
+     "pos": "top",
+     "size": 84
+    },
+    {
+     "src": "out/real/photos/v-forks.png",
+     "dur": 1.8,
+     "zoom": 0.07,
+     "text": "50 forks.",
+     "pos": "top",
+     "size": 84
+    },
+    {
+     "src": "out/real/photos/v-knives.png",
+     "dur": 1.8,
+     "zoom": 0.07,
+     "text": "25 serrated knives.",
+     "pos": "top",
+     "size": 84
+    },
+    {
+     "src": "out/real/photos/v-spoons.png",
+     "dur": 1.8,
+     "zoom": 0.07,
+     "text": "25 spoons.",
+     "pos": "top",
+     "size": 84
+    },
+    {
+     "src": "out/real/photos/trio-big.png",
+     "dur": 2.4,
+     "zoom": 0.07,
+     "text": "100% bamboo. No coatings.\nNo woody taste.",
+     "pos": "top",
+     "size": 70
+    }
+   ]
+  },
+  {
+   "id": "body-R05-h08-goodrun",
+   "ai": false,
+   "segments": [
+    {
+     "src": "out/real/IMG_5060.mov",
+     "ss": 1.5,
+     "dur": 3.0,
+     "grade": true,
+     "zoom": 0.03,
+     "text": "Meet the bamboo set.\n100 pieces.",
+     "pos": "top",
+     "size": 84
+    },
+    {
+     "src": "out/real/photos/forks-3.png",
+     "dur": 2.0,
+     "zoom": 0.07,
+     "text": "Splinter-free.",
+     "pos": "top",
+     "size": 84
+    },
+    {
+     "src": "out/real/photos/knives-v.png",
+     "dur": 2.0,
+     "zoom": 0.07,
+     "text": "Serrated knife.",
+     "pos": "top",
+     "size": 84
+    },
+    {
+     "src": "out/real/photos/plant.png",
+     "dur": 2.4,
+     "zoom": 0.07,
+     "text": "Composts in about 90 days\nin active compost.",
+     "pos": "top",
+     "size": 70
+    }
+   ]
+  },
+  {
+   "id": "body-R06-h45-lid",
+   "ai": false,
+   "segments": [
+    {
+     "src": "out/real/photos/box-open-hi.jpg",
+     "dur": 2.6,
+     "zoom": 0.05,
+     "text": "100 pieces of pure bamboo.",
+     "pos": "top",
+     "size": 84
+    },
+    {
+     "src": "out/real/photos/trio-big.png",
+     "dur": 2.2,
+     "zoom": 0.07,
+     "text": "No coatings.\nNo woody taste.",
+     "pos": "top",
+     "size": 84
+    },
+    {
+     "src": "out/real/photos/knives-diag.png",
+     "dur": 2.0,
+     "zoom": 0.07,
+     "text": "Splinter-free.\nSerrated knife.",
+     "pos": "top",
+     "size": 84
+    },
+    {
+     "src": "out/real/photos/reallife-plate.png",
+     "dur": 2.4,
+     "zoom": 0.05,
+     "text": "Composts in about 90 days\nin active compost.",
+     "pos": "top",
+     "size": 70
+    }
+   ]
+  },
+  {
+   "id": "body-R07-cheap",
+   "ai": false,
+   "segments": [
+    {
+     "src": "out/real/IMG_5059.mov",
+     "ss": 18.6,
+     "dur": 3.0,
+     "grade": true,
+     "zoom": 0.03,
+     "text": "100% bamboo.\nNo coatings.",
+     "pos": "top",
+     "size": 84
+    },
+    {
+     "src": "out/real/photos/forks-3b.png",
+     "dur": 2.0,
+     "zoom": 0.07,
+     "text": "Splinter-free.",
+     "pos": "top",
+     "size": 84
+    },
+    {
+     "src": "out/real/photos/knives-diag.png",
+     "dur": 2.0,
+     "zoom": 0.07,
+     "text": "Serrated knife.",
+     "pos": "top",
+     "size": 84
+    },
+    {
+     "src": "out/real/photos/reallife-plate.png",
+     "dur": 2.4,
+     "zoom": 0.05,
+     "text": "No woody taste.",
+     "pos": "top",
+     "size": 84
+    }
+   ]
+  },
+  {
+   "id": "body-R08-h04-takeout",
+   "ai": false,
+   "segments": [
+    {
+     "src": "out/real/IMG_5060.mov",
+     "ss": 1.5,
+     "dur": 3.0,
+     "grade": true,
+     "zoom": 0.03,
+     "text": "100 pieces of pure bamboo.",
+     "pos": "top",
+     "size": 84
+    },
+    {
+     "src": "out/real/photos/v-forks.png",
+     "dur": 2.0,
+     "zoom": 0.07,
+     "text": "No coatings.\nNo woody taste.",
+     "pos": "top",
+     "size": 84
+    },
+    {
+     "src": "out/real/photos/v-knives.png",
+     "dur": 2.0,
+     "zoom": 0.07,
+     "text": "Serrated knife.",
+     "pos": "top",
+     "size": 84
+    },
+    {
+     "src": "out/real/photos/plant.png",
+     "dur": 2.4,
+     "zoom": 0.07,
+     "text": "Composts in about 90 days\nin active compost.",
+     "pos": "top",
+     "size": 70
+    }
+   ]
+  }
+ ],
+ "end": {
+  "png": "out/ready/endcard.png",
+  "dur": 2.8
+ }
+}

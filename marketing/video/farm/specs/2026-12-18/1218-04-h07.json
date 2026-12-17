@@ -1,0 +1,59 @@
+{
+ "out": "1218-04-h07",
+ "outdir": "out/farm/2026-12-18",
+ "segments": [
+  {
+   "src": "out/real/IMG_5059.mov",
+   "ss": 0.0,
+   "dur": 2.0,
+   "grade": true,
+   "zoom": 0.03,
+   "text": "The plastic cutlery\ndrawer, but make it\nbamboo.",
+   "pos": "top",
+   "size": 80
+  },
+  {
+   "src": "out/real/photos/box-open-hi.jpg",
+   "dur": 2.6,
+   "zoom": 0.05,
+   "text": "100 pieces of pure bamboo.",
+   "pos": "top",
+   "size": 84
+  },
+  {
+   "src": "out/real/photos/trio-big.png",
+   "dur": 2.2,
+   "zoom": 0.07,
+   "text": "No coatings.\nNo woody taste.",
+   "pos": "top",
+   "size": 84
+  },
+  {
+   "src": "out/real/photos/knives-diag.png",
+   "dur": 2.0,
+   "zoom": 0.07,
+   "text": "Splinter-free.\nSerrated knife.",
+   "pos": "top",
+   "size": 84
+  },
+  {
+   "src": "out/real/photos/reallife-plate.png",
+   "dur": 2.4,
+   "zoom": 0.05,
+   "text": "Composts in about 90 days\nin active compost.",
+   "pos": "top",
+   "size": 70
+  }
+ ],
+ "end": {
+  "png": "out/ready/endcard.png",
+  "dur": 2.8
+ },
+ "_meta": {
+  "hook_id": "h07",
+  "hook": "The plastic cutlery drawer, but make it bamboo.",
+  "hook_clip": "hook-R08-h04-takeout",
+  "body": "body-R06-h45-lid",
+  "ai": false
+ }
+}

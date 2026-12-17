@@ -1,0 +1,61 @@
+{
+ "out": "1218-11-h16",
+ "outdir": "out/farm/2026-12-18",
+ "segments": [
+  {
+   "src": "out/real/IMG_5059.mov",
+   "ss": 0.0,
+   "dur": 2.0,
+   "grade": true,
+   "zoom": 0.03,
+   "text": "No woody taste. That's\nthe whole point.",
+   "pos": "top",
+   "size": 80
+  },
+  {
+   "src": "out/real/IMG_5059.mov",
+   "ss": 18.6,
+   "dur": 3.0,
+   "grade": true,
+   "zoom": 0.03,
+   "text": "100% bamboo.\nNo coatings.",
+   "pos": "top",
+   "size": 84
+  },
+  {
+   "src": "out/real/photos/v-spoons.png",
+   "dur": 2.0,
+   "zoom": 0.07,
+   "text": "No woody taste.",
+   "pos": "top",
+   "size": 84
+  },
+  {
+   "src": "out/real/photos/v-knives.png",
+   "dur": 2.0,
+   "zoom": 0.07,
+   "text": "Splinter-free.",
+   "pos": "top",
+   "size": 84
+  },
+  {
+   "src": "out/real/photos/trio-big.png",
+   "dur": 2.4,
+   "zoom": 0.07,
+   "text": "Composts in about 90 days\nin active compost.",
+   "pos": "top",
+   "size": 70
+  }
+ ],
+ "end": {
+  "png": "out/ready/endcard.png",
+  "dur": 2.8
+ },
+ "_meta": {
+  "hook_id": "h16",
+  "hook": "No woody taste. That's the whole point.",
+  "hook_clip": "hook-R01-h02-500years",
+  "body": "body-R02-h47-110k",
+  "ai": false
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "out": "1218-17-h04",
+ "outdir": "out/farm/2026-12-18",
+ "segments": [
+  {
+   "src": "out/real/photos/spoons-fan.png",
+   "dur": 2.2,
+   "zoom": 0.06,
+   "text": "Takeout came with a\nplastic fork again.\nHere's the swap.",
+   "pos": "top",
+   "size": 80
+  },
+  {
+   "src": "out/real/IMG_5060.mov",
+   "ss": 1.5,
+   "dur": 3.0,
+   "grade": true,
+   "zoom": 0.03,
+   "text": "100 pieces of pure bamboo.",
+   "pos": "top",
+   "size": 84
+  },
+  {
+   "src": "out/real/photos/forks-fan.png",
+   "dur": 2.2,
+   "zoom": 0.07,
+   "text": "No coatings.\nNo woody taste.",
+   "pos": "top",
+   "size": 84
+  },
+  {
+   "src": "out/real/photos/knives-diag.png",
+   "dur": 2.0,
+   "zoom": 0.07,
+   "text": "Serrated knife.",
+   "pos": "top",
+   "size": 84
+  },
+  {
+   "src": "out/real/photos/plant.png",
+   "dur": 2.4,
+   "zoom": 0.07,
+   "text": "Composts in about 90 days\nin active compost.",
+   "pos": "top",
+   "size": 70
+  }
+ ],
+ "end": {
+  "png": "out/ready/endcard.png",
+  "dur": 2.8
+ },
+ "_meta": {
+  "hook_id": "h04",
+  "hook": "Takeout came with a plastic fork again. Here's the swap.",
+  "hook_clip": "hook-R03-h12-popsicle",
+  "body": "body-R01-h02-500years",
+  "ai": false
+ }
+}
