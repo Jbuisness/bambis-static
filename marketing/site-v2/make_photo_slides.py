@@ -31,7 +31,7 @@ def versus(src, out, left, lgood, right_lines):
 def hero_slide():
     c = photo("hero-light"); d = ImageDraw.Draw(c)
     text(d, (W // 2, 90), "One box. 100 pieces.", 66, INK, anchor="ma")
-    text(d, (W // 2, 178), "100% golden bamboo, sanded smooth.", 34, (150, 108, 48), bold=False, anchor="ma")
+    text(d, (W // 2, 178), "Strong, smooth, no woody taste.", 34, (150, 108, 48), bold=False, anchor="ma")
     save(c, "01-lineup")
 
 
