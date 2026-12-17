@@ -17,3 +17,9 @@ Keep text short and plain. Verified claims only (BRAND.md).
 
 ## Reading his answers
 Answered decisions have `status:"answered"`, `answer` and `note`. Reviews have `status:"approved"` or `"changes"` plus a `note`. The Control Center reads these and routes them to you. Don't act on another agent's items.
+
+## Overnight panel
+After any overnight or scheduled run, write what you did to the `log` collection:
+- `log/summary`: `{when, text}`. One line: the time window, what shipped, and what was NOT done (posted, sent, bought).
+- `log/<id>`: `{order, time, agent, title, detail, kind?}`. Set `kind:"flag"` for anything Jonathan should check. The panel shows the first 6 by `order`.
+Delete the previous night's `log/a*` docs first, using ifVersion from db_list.
