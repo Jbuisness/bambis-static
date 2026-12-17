@@ -106,7 +106,7 @@ picnic presenter outdoors · a deadpan "fact" presenter (Graza "FACT:" style) at
 | Time | Shot | Words | On-screen text |
 |---|---|---|---|
 | 0–2 s | Presenter holding a bamboo toothbrush | "This toothbrush started a cutlery company." | **This started a company 🪥** |
-| 2–10 s | Presenter | "Two friends, Jonathan and Victor. Jonathan's uncle brought a bamboo toothbrush back from Japan, and they asked: if a toothbrush can be bamboo, why are forks still plastic?" | **A bamboo toothbrush from Japan** |
+| 2–10 s | Presenter | "Two friends, Jonathan and Victor. On a trip to Japan, Jonathan's uncle told him about his bamboo toothbrush, and they asked: if a toothbrush can be bamboo, why are forks still plastic?" | **A bamboo toothbrush from Japan** |
 | 10–17 s | Real `fork-01`, `set-01` | "So they made Bambi's: bamboo forks, spoons and knives. No coatings, no woody taste." | **So they made forks.** |
 | 17–22 s | Real `box-05` | "They launched in August 2025." | **Launched Aug 2025** |
 | end | End card | | |
@@ -141,6 +141,45 @@ The master edit is a 30 s voice-only narrator over real product footage, with **
 - **Primary text (Meta):** "Meet Bambi's: 100 bamboo utensils in one box 🥄 No coatings, no woody taste 🍴 50 forks, 25 knives, 25 spoons ✅ Splinter-free". Headline: "No woody taste."
 
 ---
+
+## STORY: third-person founding story from the press (added 2026-12-17)
+
+**Sources:**
+- The Jewish Link, "High School Grads Bet on Bamboo to Tackle Plastic Waste" (Eliana Birman, July 31 2025), read in full:
+  https://jewishlink.news/high-school-grads-bet-on-bamboo-to-tackle-plastic-waste/
+- The Jewish Standard, "Bamboo as a Jewish Value" (Aug 28 2025): blocked by a Cloudflare check, so not read.
+  The ~$10k figure comes from `BRAND.md` (founder-confirmed), not from the article text I could read.
+
+**Facts we use (secular only):**
+- Jonathan Serur and Victor Moche: childhood friends, recent high school grads from Bergen County, NJ (Jonathan is from Englewood).
+- The idea came on a trip to Japan. Jonathan's uncle mentioned his bamboo toothbrush, and Jonathan wondered what other plastic things could be bamboo.
+- Later that day he ate at a restaurant with plastic utensils, and that's when Bambi's started (Jewish Link).
+- They raised about $10,000 (`BRAND.md`) and launched in August 2025.
+- The motivation was plastic waste.
+
+**Don't use:**
+- any religious framing (Torah values, tikkun olam, derech eretz, chesed, bal tashchit)
+- any age ("17", "18"); say "right out of high school"
+- the article's "breaks down in 180 days" (our verified claim is about 90 days in active compost)
+- "grows in six months vs 40 years for wood" (not in `BRAND.md`)
+- the article's eco buzzwords ("sustainable", "biodegradable")
+- the influencer and YouTube details
+
+**Every story video closes on the brand claim, in third person:** "And Bambi's has already replaced 110,000 plastic utensils with bamboo."
+Then the standard end card. Presenters stay narrators ("here's how it started…"), never "I" or "we".
+
+| # | Hook (presenter line = caption, first 2 s) | Body beats (8–20 s, real product shots between lines) | Uses |
+|---|---|---|---|
+| ST1 | **"A toothbrush on a trip to Japan started a fork company."** | Jonathan's uncle mentions his bamboo toothbrush → "what else could be bamboo?" → `fork-01`, `set-01` → "No coatings. No woody taste." → 110,000 line | CS08 body |
+| ST2 | **"Same day, a restaurant handed him a plastic fork. That's when Bambi's started."** | The toothbrush conversation in Japan → a plastic fork at lunch (a generic plastic fork still, no brand) → "So two friends made a bamboo one." → `box-05` → 110,000 line | new |
+| ST3 | **"Two friends from Bergen County, New Jersey, right out of high school, decided plastic forks had to go."** | Childhood friends Jonathan and Victor → raised about $10,000 → launched August 2025 → `box-03` → "100 pieces, 100% bamboo." → 110,000 line | CS09 body |
+| ST4 | **"About $10,000 and a question: why are forks still plastic?"** | The question came from a bamboo toothbrush on a trip to Japan → two friends fresh out of high school → launched Aug 2025 → `set-01` → 110,000 line | CS09 body |
+| ST5 | **"Most people take a gap year after high school. These two launched a cutlery company."** | Jonathan and Victor, Bergen County NJ → plastic waste bugged them → raised about $10k → launched August 2025 → "Splinter-free. No woody taste." → 110,000 line | CS09 body |
+
+**Closing line, word for word (all five):** "And Bambi's has already replaced 110,000 plastic utensils with bamboo." Caption: **110,000 plastic utensils → bamboo**.
+
+**Visuals:** no AI versions of Jonathan or Victor. Use real founder photos only if Jonathan supplies them. Otherwise use the presenter, real product shots,
+and generic, brand-free stills (a toothbrush, a plastic fork on a restaurant table).
 
 ## Production order for the video farm
 CS11 (no face, fastest) → CS05 (pile + one line) → CS01 → CS06 → CS08 → CS03 → CS02 → CS09 → CS07 → CS04 → CS10.
