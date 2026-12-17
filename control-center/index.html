@@ -86,6 +86,16 @@ textarea{width:100%;font:16px/1.4 inherit;font-family:inherit;border:1px solid v
 .tasks .who{font-size:13px;color:var(--mute)}
 .tasks .x{text-decoration:line-through;color:var(--mute)}
 .add{display:flex;gap:8px;margin-top:10px}.add input{flex:1;font:16px inherit;font-family:inherit;padding:10px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink)}
+.night{grid-column:1/-1}
+.night .sum{margin:0 0 14px;color:var(--mute);font-size:14px}
+.tl{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:10px}
+.tl li{border:1px solid var(--line);border-radius:12px;padding:12px 14px;background:var(--bg)}
+.tl .t{font-size:12px;color:var(--mute);display:flex;gap:8px;align-items:center}
+.tl .t i{width:8px;height:8px;border-radius:50%;background:var(--ok);flex:none}
+.tl li.flag .t i{background:var(--warn)}
+.tl b{display:block;font-size:15px;line-height:1.3;margin:4px 0 2px}
+.tl p{margin:0;font-size:14px;color:var(--mute)}
+.tl li.more{display:none}.tl.open li.more{display:block}
 .stack{display:flex;flex-direction:column;gap:22px}
 .empty{color:var(--mute);padding:8px 0}
 .note{font-size:13px;color:var(--mute);margin-top:10px}
@@ -109,6 +119,13 @@ textarea{width:100%;font:16px/1.4 inherit;font-family:inherit;border:1px solid v
 </div></header>
 
 <div class="wrap"><main>
+ <section class="panel night" aria-labelledby="t-n">
+  <div class="ph"><h2 id="t-n">Overnight</h2><small id="n-when"></small></div>
+  <p class="sum" id="n-sum"></p>
+  <ul class="tl" id="night"><li class="empty">Loading…</li></ul>
+  <button class="chip" id="n-more" hidden style="margin-top:12px">Show everything</button>
+ </section>
+
  <section class="panel" aria-labelledby="t-team">
   <div class="ph"><h2 id="t-team">The team</h2><small>Hover or tap an agent to see its work</small></div>
   <div id="team"><p class="empty" id="team-empty">Loading the team…</p></div>
@@ -141,7 +158,7 @@ textarea{width:100%;font:16px/1.4 inherit;font-family:inherit;border:1px solid v
 {
 const $=i=>document.getElementById(i);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const D={agents:[],decisions:[],reviews:[],tasks:[]};
+const D={agents:[],decisions:[],reviews:[],tasks:[],log:[]};
 let filter='all',idx=0,db=null,picks={};
 const d=new Date();$('t-date').textContent=d.toLocaleDateString(undefined,{weekday:'long',month:'short',day:'numeric'});
 const DEPTS=['Leadership','Creative','Marketing','Sales','Search & site','Automations'];
@@ -213,7 +230,13 @@ function tasks(){
  $('s-task').textContent=t.filter(x=>!x.done).length;
  $('tasks').innerHTML=t.length?t.map(x=>`<li><input type="checkbox" data-t="${esc(x.id)}" ${x.done?'checked':''} aria-label="${esc(x.text)}"><div><div class="${x.done?'x':''}">${esc(x.text)}</div><div class="who">${esc(x.owner||'')}${x.when?' · '+esc(x.when):''}</div></div></li>`).join(''):'<li class="empty">No tasks yet.</li>';
 }
-const all=()=>{team();queue();tasks()};
+function night(){
+ const L=[...D.log].filter(x=>x.id!=='summary').sort((p,q)=>(p.order||0)-(q.order||0)),h=D.log.find(x=>x.id==='summary')||{};
+ $('n-when').textContent=h.when||'';$('n-sum').textContent=h.text||'';
+ $('night').innerHTML=L.length?L.map((x,i)=>`<li class="${x.kind==='flag'?'flag':''} ${i>=6?'more':''}"><div class="t"><i></i>${esc(x.time||'')} · ${esc(x.agent||'')}</div><b>${esc(x.title)}</b><p>${esc(x.detail||'')}</p></li>`).join(''):'<li class="empty">Nothing ran overnight.</li>';
+ const m=$('n-more');m.hidden=L.length<=6;m.textContent=$('night').classList.contains('open')?'Show less':`Show all ${L.length}`;
+}
+const all=()=>{team();queue();tasks();night()};
 
 async function save(path,data){
  if(!db){flash('Saving needs the page open on claude.ai');return false}
@@ -223,6 +246,7 @@ function flash(m){const n=document.createElement('p');n.className='note';n.textC
 
 document.addEventListener('click',async e=>{
  const t=e.target.closest('button,img');if(!t)return;
+ if(t.id==='n-more'){$('night').classList.toggle('open');night();return}
  if(t.matches('.chip[id^=f-]')){filter=t.id.slice(2);idx=0;document.querySelectorAll('.chip[id^=f-]').forEach(b=>b.setAttribute('aria-pressed',b===t));queue();return}
  if(t.id==='prev'){idx=Math.max(0,idx-1);queue();return}
  if(t.id==='next'){idx=Math.min(items().length-1,idx+1);queue();return}
@@ -241,7 +265,7 @@ $('tasks').addEventListener('change',e=>{const id=e.target.dataset.t;if(id)save(
 $('add').addEventListener('submit',async e=>{e.preventDefault();const v=$('newtask').value.trim();if(!v||!db)return;
  try{await db.doc('tasks/u'+Date.now()).set({text:v,owner:'Jonathan',done:false,order:999,at:new Date().toISOString()});$('newtask').value=''}catch(_){flash('Could not add the task.')}});
 
-const timer=setTimeout(()=>{if(!db){$('team').innerHTML='<p class="empty">Live data loads when this page is open on claude.ai while signed in.</p>';$('queue').innerHTML='';$('tasks').innerHTML=''}},10000);
+const timer=setTimeout(()=>{if(!db){$('team').innerHTML='<p class="empty">Live data loads when this page is open on claude.ai while signed in.</p>';$('queue').innerHTML='';$('tasks').innerHTML='';$('night').innerHTML=''}},10000);
 (async()=>{
  try{db=await window.claude?.use?.('db')}catch(_){db=null}
  if(!db)return;clearTimeout(timer);
