@@ -155,7 +155,7 @@ def wood_fork(h):
     f = fit(cut("fork"), h=h); a = np.asarray(f).astype(float); hgt, wid = a.shape[:2]
     grain = ndi.gaussian_filter(RNG.random((hgt, wid)), (40, 1.2)); grain = (grain - grain.min()) / np.ptp(grain)
     blot = ndi.gaussian_filter(RNG.random((hgt, wid)), 25); blot = (blot - blot.min()) / np.ptp(blot)
-    base = np.array([176, 132, 84]) * (0.78 + .3 * grain[..., None]) * (0.88 + .2 * blot[..., None])
+    base = np.array([138, 100, 64]) * (0.78 + .3 * grain[..., None]) * (0.88 + .2 * blot[..., None])
     al = a[..., 3].copy()
     # rough, splintered edges
     edge = (al > 128) & ~ndi.binary_erosion(al > 128, iterations=3)
@@ -224,8 +224,8 @@ def s4():
 # 5 · what's not in it (icon list beside the macro) ---------------------------
 def s5():
     c = Image.new("RGBA", (W, H), SAND + (255,)); d = ImageDraw.Draw(c)
-    sp = fit(cut("spoon"), w=520)
-    shadow(c, sp, (W - sp.width - 90, 90), alpha=110)
+    sp = fit(cut("fork"), h=1340)
+    shadow(c, sp, (W - sp.width - 150, 80), alpha=110)
     text(d, (80, 110), "Just\nbamboo.", 92, INK, spacing=4)
     items = ["No coatings", "No bioplastic", "No woody taste", "Splinter-free"]
     y = 520
