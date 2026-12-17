@@ -65,3 +65,5 @@ Jonathan Serur and Victor Moche started Bambi's right out of high school. The id
 - Creators can tell the founder story in the third person ("two friends started this right out of high school..."). They never pose as the founders, and never claim to be real customers (no "I've used these for months", no reviews or testimonials).
 - Every post that shows an AI person gets the platform's AI label.
 - AI creators ARE allowed in the shop-page videos (Jonathan, 2026-12-17).
+- AI creators MAY taste and react on camera (Jonathan, 2026-12-17). Keep it to the verified claim ("no woody taste"); no "I've used these for months" or review-style lines, and the AI label stays on.
+- No end card on videos (Jonathan, 2026-12-17).

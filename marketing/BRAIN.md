@@ -1,0 +1,39 @@
+# Bambi's shared brain: read this first, every session, every task
+
+One page every Bambi's agent works from. If you learn something Jonathan decided, add it here (dated) in the same commit.
+Detail lives in BRAND.md (claims and rules). This file is the current picture.
+
+## The business right now (2026-12-17)
+- Retail DTC at bambis.store (static site, Stripe Payment Links). B2B is secondary.
+- Site v2 is LIVE: black + beige, the bamboo is the only accent color. Hero = utensils on black, product + bundle picker right below, founders photo under the price.
+- Buyer: women 30–50 who host, entertain and feed a family (birthday parties, holidays, picnics, school lunches). Speak to her: calm, polished, a little funny. No race targeting.
+- Prices: 1 box $19.98 · 2 boxes $31.28 · 3 boxes $43.35. 100 pieces a box. Set = 50 forks / 25 knives / 25 spoons.
+- Creator promo codes: 15% off, one per creator (marketing/growth/launch/promo-codes.md).
+
+## What the product actually looks like (match this exactly)
+- MASTER MODEL: `marketing/brand/base-model/fork-v2/fork.png` (from Jonathan's photos, hand removed). Knife and spoon are color-matched in `marketing/site-v2/cut/`.
+- Color: warm golden honey bamboo with fine straight parallel grain. Jonathan wants it deeper and more golden, never pale or whitish.
+- Shape: flat, thin plank (about 2 mm thick), 4 long pointed tines, a short flared head, a long straight handle that widens slightly to a rounded-square end. There is a bamboo node (knot) partway down the handle.
+- SIZE (the #1 failure so far): a fork is about as long as an adult hand from wrist crease to fingertips (roughly 17 cm). The head is about two fingers wide. In a hand, the handle sticks out past the fist on both sides only a little. AI keeps making them 1.3–1.5x too long, with heads too narrow. Jonathan is sending exact measurements; update this line when they arrive.
+- Box: kraft mailer with the black deer silhouette and "Bambi's". Back panel never legible on screen.
+
+## What Jonathan said about the videos (2026-12-17) — don't repeat these mistakes
+- The 8 "ready" videos were rejected: "far from ready… make it entertaining, less like a Google slideshow." Product-only box shots with captions do NOT count as UGC.
+- Creator frames v3: "all the utensils are incorrect sizing." Only creator 3 looked close.
+- No end card.
+- He wants a real AI UGC farm: lots of entertaining, human, native-feeling videos every day, like the brands that win on TikTok (Graza, Woodsen, viral UGC farms). People talking to camera, reacting, hosting, tasting, comparing with plastic and cheap wood.
+- AI creators may now taste and react on camera (label stays on).
+
+## Benefits to lead with
+1. Better than plastic: plastic is made from oil and lasts up to 500 years; Bambi's composts in about 90 days.
+2. Better than wood: no woody aftertaste, no splinters. Sanded smooth.
+3. Looks good on the table: doesn't feel cheap.
+4. 110,000 plastic utensils already replaced with bamboo.
+
+## Hard rules (from BRAND.md)
+No invented stats, reviews or testimonials. No panda. No "dishwasher safe/reusable". No 180-day figure. Jonathan never on camera. No posting, DMs, emails or spending without Jonathan.
+
+## Team and owners
+- Control Center: runs the team, the dashboard (claude.ai artifact "Bambi's Control Center"), the site.
+- UGC Studio: all video. Brand & Image Studio: product model and stills. Growth: creators, DMs, blog. Ad Research: hooks, scripts, competitor teardowns. B2B: wholesale.
+- Status updates go on the dashboard (control-center/AGENTS.md says how).
