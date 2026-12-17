@@ -50,7 +50,7 @@ Jonathan Serur and Victor Moche started Bambi's right out of high school. The id
 
 ## Do / Don't
 **Do:** show the real box and utensils; lead with how it feels and tastes; be specific; keep copy short; write alt text that describes what's pictured.
-**Don't:** guilt-trip; claim anything unverified; show the box with the wrong colors, wrong logo or garbled text; invent utensil shapes (round handles, glossy finish, pointed handles); put AI-generated faces on the site.
+**Don't:** guilt-trip; claim anything unverified; show the box with the wrong colors, wrong logo or garbled text; invent utensil shapes (round handles, glossy finish, pointed handles).
 
 ## Where assets live
 - Core real photos (never replace): `site/assets/img/Bambis_set_Product_shot.jpg`, `bambis-hands.jpg`, `bambis-unboxing.jpg`.
@@ -64,3 +64,4 @@ Jonathan Serur and Victor Moche started Bambi's right out of high school. The id
 - Jonathan does not appear on camera. All people in Bambi's videos are original AI UGC creators (no real-person or celebrity likeness).
 - Creators can tell the founder story in the third person ("two friends started this right out of high school..."). They never pose as the founders, and never claim to be real customers (no "I've used these for months", no reviews or testimonials).
 - Every post that shows an AI person gets the platform's AI label.
+- AI creators ARE allowed in the shop-page videos (Jonathan, 2026-12-17).
