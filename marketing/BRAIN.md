@@ -14,7 +14,10 @@ Detail lives in BRAND.md (claims and rules). This file is the current picture.
 - MASTER MODEL: `marketing/brand/base-model/fork-v2/fork.png` (from Jonathan's photos, hand removed). Knife and spoon are color-matched in `marketing/site-v2/cut/`.
 - Color: warm golden honey bamboo with fine straight parallel grain. Jonathan wants it deeper and more golden, never pale or whitish.
 - Shape: flat, thin plank (about 2 mm thick), 4 long pointed tines, a short flared head, a long straight handle that widens slightly to a rounded-square end. There is a bamboo node (knot) partway down the handle.
-- SIZE (the #1 failure so far): a fork is about as long as an adult hand from wrist crease to fingertips (roughly 17 cm). The head is about two fingers wide. In a hand, the handle sticks out past the fist on both sides only a little. AI keeps making them 1.3–1.5x too long, with heads too narrow. Jonathan is sending exact measurements; update this line when they arrive.
+- SIZE (the #1 failure so far). Exact measurements from Jonathan, 2026-12-17:
+  - Each utensil (fork, knife, spoon) is **144 mm (14.4 cm, about 5.7 in)** long. That is SHORTER than a woman's hand from wrist crease to fingertip (~17–18 cm): laid on an open palm, it runs from the heel of the hand to about the fingertip joints. In a fist grip, the handle end shows below the pinky by ~1–2 cm and the head sits above the thumb. About the length of a smartphone. AI keeps making them 1.3–1.5x too long; check every frame against this.
+  - The box (kraft mailer, dielines in `marketing/brand/box-dielines/`) is **180 mm long x 130 mm wide**; the latest dieline shows a **50.8 mm (2 in)** depth. A utensil is ~80% of the box length. The box is about the size of a hardcover book, not a shoebox. Box art: black deer silhouette with "Bambi's" on the lid, "100% NATURAL BAMBOO" with a fork/knife/spoon icon, side panel "All Goodness, No Guilt", inside "Our Story" + QR "See our full story", recycling icons.
+  - Note: the inside-lid story text says "two 17-year-olds"; check it against the founder ages in the press (see the press-conflicts note) before any video shows the inside of the lid up close.
 - Box: kraft mailer with the black deer silhouette and "Bambi's". Back panel never legible on screen.
 
 ## What Jonathan said about the videos (2026-12-17) — don't repeat these mistakes
