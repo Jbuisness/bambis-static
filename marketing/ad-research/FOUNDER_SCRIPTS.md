@@ -1,6 +1,6 @@
 # Founder scripts: 10 phone videos Jonathan can film himself (v1, 2026-12-17)
 
-Built for the retail launch. Each video is 15–30 s and takes under 2 minutes to film. They follow the **Woodsen system** from `SWIPE.md`,
+Built for the launch of direct sales on bambis.store. Each video is 15–30 s and takes under 2 minutes to film. They follow the **Woodsen system** from `SWIPE.md`,
 done honestly: **one-line hook to camera → a real demo → benefit captions → the same end card every time.**
 Real people, real reactions, real product. No AI faces, no scripted "wow".
 
@@ -35,8 +35,7 @@ Leave out pandas, sales or swap numbers, "eco-friendly/green/sustainable", reusa
 
 **End card (identical on all 10, 3 s).** Film it once, reuse it everywhere.
 - Shot: the closed kraft box on a wooden or marble table, deer logo facing the camera, Set utensils fanned in front, slow push-in by hand.
-- Text: **Bambi's · No woody taste. · bambis.store**
-- Add a second line with the store name once the retail placement is confirmed (`Now at ______`).
+- Text: **Bambi's · No woody taste.** then **Ditch the plastic → bambis.store**
 
 **Props to have on the counter before you start:**
 - 1 Set box + 1 Forks box
@@ -60,7 +59,7 @@ Leave out pandas, sales or swap numbers, "eco-friendly/green/sustainable", reusa
 | 2–8 s | Rear camera: you feed spoon A (wooden). Hold on their face | (Friend reacts, unscripted.) You: "Thoughts?" | **Spoon A** |
 | 8–14 s | Spoon B (Bambi's). Hold on their face | "And this one?" | **Spoon B** |
 | 14–19 s | Friend takes off the blindfold; you hold up both spoons and show which was which | Friend says which one tasted like wood, in their own words | **B = Bambi's. No woody taste.** |
-| 19–22 s | End card | – | **Bambi's · No woody taste. · bambis.store** |
+| 19–22 s | End card | – | **Ditch the plastic → bambis.store** |
 
 **Alt hooks:** "Can you taste the difference between two wooden spoons?" · "This spoon has a flavor. This one doesn't."
 
@@ -165,7 +164,7 @@ The fastest one. No food, so the only thing you can taste is the utensil.
 | 3–10 s | Same shot (or cut to the real founders' photo) | "Me and my co-founder Victor raised about ten thousand dollars and launched in August 2025." | **~$10k raised · launched Aug 2025** |
 | 10–18 s | Rear camera: the box, then a fork, grain close-up | "A hundred bamboo utensils in a box. No coatings. Splinter-free." | **100 pieces · no coatings · splinter-free** |
 | 18–25 s | Front camera again | "And they don't taste like wood. That was the whole point." | **No woody taste.** |
-| 25–30 s | End card (+ "Now at ___" line if retail is confirmed) | "Tomorrow you can find us at ___." (only if true) | end card |
+| 25–30 s | End card | "Get yours at bambis.store." | end card: **Ditch the plastic → bambis.store** |
 
 **Note:** "raised about $10k" is a funding fact, so it's allowed. Don't mention sales, orders or customers.
 
