@@ -55,11 +55,12 @@ The other 40 creators are ranked in `creators.csv`.
   - AI hook clips: only C1 and C3 have a closed-box opener, and both still need review.
   - AI utensil and eating shots stay on hold until the utensil model is approved.
 - **`tools/farm.py`:** builds hook caption × hook clip × body × the fixed end card with ffmpeg, runs hard checks, and logs to `farm/scores.csv`. It has a 2-day hook cooldown.
-  - Tomorrow's plan is 21 variants (`farm/plan-2026-12-18.md`), real footage only, so they need no AI label.
+  - Fit rules (commit 7900cef) turn off the 21 hooks that promise footage we don't have (story, taste tests, soup, picnic, etc.; listed in NEEDS_FOOTAGE). They come back once a matching body exists.
+  - Dec 18: 18 variants are rendered in `out/farm/2026-12-18/` (not committed). All pass the hard checks, with means of 8.6–8.8. They're real footage only, so they need no AI label. The plan is in `farm/plan-2026-12-18.md`.
 - **Variants per day:**
-  - About 20–25 a day from real footage, with no Veo.
+  - About 15–18 a day from real footage, with no Veo. Getting past 20 needs new bodies (story, taste test, occasion scenes) or AI creator hook clips.
   - Veo yields 3–5 new AI hook clips a day, which adds about 25–40 hook/body pairs a day. Those need the AI label and a human check.
-- **One issue to fix before posting farm cuts:** the farm pairs hooks with bodies at random, so some promise a shot the body never shows. Examples: "This toothbrush started a cutlery company" over product stills, and "blindfold a friend" with no test on screen. Video Studio should limit story, test and soup hooks to the bodies they fit.
+- **Before posting:** watch a few of the Dec 18 cuts. Their scores are estimated automatically, not checked by a person.
 
 **Brand Studio:** the utensil model is done (`marketing/brand/base-model/utensil-pack/`, SPEC v2, `test-comparison.jpg`).
 - Gemini now gets the shapes right: flat planks, a 4-tine fork, one-sided serration, pale matte colour.
