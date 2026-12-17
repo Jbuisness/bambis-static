@@ -29,10 +29,11 @@ def versus(src, out, left, lgood, right_lines):
     save(c, out)
 
 def hero_slide():
-    c = topbar("hero-black", 230); d = ImageDraw.Draw(c)
-    text(d, (W // 2, 60), "One box. 100 pieces.", 64, WHITE, anchor="ma")
-    text(d, (W // 2, 145), "100% bamboo, sanded smooth.", 34, BAMBOO, bold=False, anchor="ma")
+    c = photo("hero-light"); d = ImageDraw.Draw(c)
+    text(d, (W // 2, 90), "One box. 100 pieces.", 66, INK, anchor="ma")
+    text(d, (W // 2, 178), "100% golden bamboo, sanded smooth.", 34, (150, 108, 48), bold=False, anchor="ma")
     save(c, "01-lineup")
+
 
 def caption_slide(src, out, line1, line2):
     c = photo(src); band(c, H - 480, H, INK, 0, 215); d = ImageDraw.Draw(c)

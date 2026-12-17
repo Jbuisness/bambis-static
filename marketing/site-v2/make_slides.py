@@ -268,16 +268,16 @@ def s5():
 
 # 6 · 110,000 ------------------------------------------------------------------
 def s6():
-    c = Image.new("RGBA", (W, H), INK + (255,))
+    c = Image.new("RGBA", (W, H), SAND + (255,))
     parts = [cut(n) for n in ("fork", "knife", "spoon")]
     for i in range(150):
         u = fit(parts[i % 3], h=int(RNG.uniform(380, 520)))
         u = u.rotate(RNG.uniform(0, 360), expand=True, resample=Image.BICUBIC)
         x = int(RNG.uniform(-150, W - 100)); y = int(H - 560 + abs(RNG.normal(0, 1)) * 160 + RNG.uniform(-40, 200))
-        shadow(c, u, (x, y), blur=10, off=(4, 8), alpha=150)
+        shadow(c, u, (x, y), blur=10, off=(4, 8), alpha=70)
     d = ImageDraw.Draw(c)
-    text(d, (W // 2, 200), "110,000", 200, BAMBOO, anchor="ma")
-    text(d, (W // 2, 450), "plastic utensils\nalready replaced\nwith bamboo.", 64, WHITE, anchor="ma", spacing=14)
+    text(d, (W // 2, 200), "110,000", 200, (150, 108, 48), anchor="ma")
+    text(d, (W // 2, 450), "plastic utensils\nalready replaced\nwith bamboo.", 64, INK, anchor="ma", spacing=14)
     save(c, "06-110k")
 
 

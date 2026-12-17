@@ -178,3 +178,17 @@ footer a:hover{text-decoration:underline}
 @media(min-width:900px){.carousel{width:100%;max-width:calc((100vh - 150px) * .8);justify-self:end}}
 @media(max-width:519px){.founders{grid-template-columns:72px 1fr}.founders img{width:72px;height:72px}}
 .vs tr:first-child td{font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;font-weight:700;color:var(--bamboo-d)}
+/* v2.1: lighter — beige base, black as accent, bamboo gold forward */
+.gold{color:var(--bamboo-d)}
+.hero.sand{background:linear-gradient(180deg,var(--sand),var(--cream))}
+.hero.sand p{color:var(--ink2)}
+.hero.sand small{color:var(--mute)}
+.hero.sand .button{background:var(--ink);color:var(--cream)}
+.brand{display:inline-flex;align-items:center;gap:.45rem}
+.brand img{height:1.6em;width:auto}
+footer .brand img{filter:invert(93%) sepia(10%) saturate(300%) hue-rotate(350deg)}
+.banner.sand p{color:var(--ink2)}
+.close.sand{background:var(--sand)}
+.close.sand .label{color:var(--bamboo-d)}
+:root{--bamboo-d:#b8893f}
+.notice{background:var(--bamboo);color:var(--ink);font-weight:700}

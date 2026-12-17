@@ -77,7 +77,7 @@ def faq(limit=11):
 
 
 def banner(title, desc, link="/shop.html", label="Shop the Set"):
-    return (f'<section class="dark banner"><h1>{title}</h1><p>{desc}</p>'
+    return (f'<section class="sand banner"><h1>{title}</h1><p>{desc}</p>'
             f'<a class="button" href="{link}">{label} →</a></section>')
 
 
@@ -110,10 +110,10 @@ def build():
     parts = {name: template("pages/" + name) for name in ("compare", "story", "panda", "inside", "calculator", "wholesale")}
     press = ''.join(f'<a href="{item["url"]}">{item["publisher"]["name"]}</a>'
                     for item in aeo.ORG_NODE["subjectOf"])
-    close = ('<section class="close dark"><p class="label">110,000 replaced and counting</p><h2>Put a fork in plastic.</h2>'
+    close = ('<section class="close sand"><p class="label">110,000 replaced and counting</p><h2>Put a fork in plastic.</h2>'
              '<a class="button" href="/shop.html">Shop the Set →</a></section>')
     home = template("pages/home", **parts, press=press, shop=shop("h2"), faq=faq(5), close=close)
-    write("index.html", page("Bambi’s — Bamboo Cutlery That Tastes Like Nothing", home,
+    write("index.html", page("Bambi’s — Bamboo Cutlery: Plastic’s Out, Bambi’s Is In", home,
                              "100 pieces of smooth bamboo cutlery. From $14.45 a box. Free shipping on 2+ boxes."))
     pages = [
         ("shop", "The Bambi’s Set", "100 pieces of pure bamboo cutlery per box.",
