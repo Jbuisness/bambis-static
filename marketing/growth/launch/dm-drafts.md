@@ -50,7 +50,7 @@ Send via: kelly@noshandnourish.com
 ### 4. @lilbarbiekay · TikTok · ~32.5K (approx) · lunchbox-parent
 Send via: kirstierenee9315@gmail.com
 
-> Hi {{NAME}}! Your 'pack my 6th grader's hot lunch' series needs a real fork for the chicken and rice, and ours won't snap.
+> Hi {{NAME}}! Your 'pack my 6th grader's hot lunch' series needs a real fork for the chicken and rice, with a serrated knife if she needs one.
 > I'm Jonathan. My friend Victor and I started Bambi's right out of high school, raised about $10k and launched in August 2025 (The Jewish Link covered us). We make 100-piece boxes of bamboo forks, knives and spoons: 100% bamboo, no coatings, and they don't taste like wood. We've already replaced 110,000 plastic utensils with bamboo.
 > Could I send you a free box for your next lunch pack? No strings, and no need to post. If you do share it, your followers get {{CODE}} for a discount.
 > Jonathan, Bambi's
@@ -220,7 +220,7 @@ Send via: fooodforfooodies@gmail.com
 ### 25. @nomosalads · TikTok · 19K · nyc-food
 Send via: nomosalads@gmail.com
 
-> Hi {{NAME}}! NYC things to eat, drink and do, and salads in the park, need a fork that doesn't bend.
+> Hi {{NAME}}! NYC things to eat, drink and do, and salads in the park, deserve a fork that isn't plastic.
 > I'm Jonathan. My friend Victor and I started Bambi's right out of high school and launched in August 2025. We make 100-piece boxes of bamboo forks, knives and spoons: 100% bamboo, no coatings, and they don't taste like wood.
 > Could I send you a free box for your next picnic? No strings, and no need to post. If you do share it, your followers get {{CODE}} for a discount.
 > Jonathan, Bambi's
@@ -332,7 +332,7 @@ Send via: Platform DM (no public email found) (Business account, not an individu
 ### 39. @tablescape.designs · TikTok · ~74.2K · picnic/hosting
 Send via: Platform DM (no public email found)
 
-> Hi {{NAME}}! Styled event tables shouldn't end with plastic cutlery, and ours are sanded smooth enough for close-ups.
+> Hi {{NAME}}! Styled event tables shouldn't end with plastic cutlery, and ours are splinter-free bamboo with no coatings, nice enough for close-ups.
 > I'm Jonathan. My friend Victor and I started Bambi's right out of high school and launched in August 2025. We make 100-piece boxes of bamboo forks, knives and spoons: 100% bamboo, no coatings, and they don't taste like wood.
 > Could I send you a free box for your next table? No strings, and no need to post. If you do share it, your followers get {{CODE}} for a discount.
 > Jonathan, Bambi's
