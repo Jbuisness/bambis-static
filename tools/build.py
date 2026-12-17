@@ -51,14 +51,14 @@ def write(name, markup):
 
 
 def shop(heading):
-    slides = [("v2/01-lineup.jpg", "A bamboo fork, knife and spoon"),
-              ("v2/03-vs-plastic.jpg", "Plastic fork next to a Bambi’s bamboo fork"),
-              ("v2/04-vs-wood.jpg", "Wooden fork next to a Bambi’s bamboo fork"),
+    slides = [("v2/01-lineup.jpg", "Bambi’s bamboo fork, knife and spoon on black"),
+              ("v2/03-vs-plastic.jpg", "A stained plastic fork shedding flakes next to a clean Bambi’s bamboo fork"),
+              ("v2/04-vs-wood.jpg", "A cracked, splintered wooden fork next to a smooth Bambi’s bamboo fork"),
+              ("v2/08-hosting.jpg", "A dinner table set with Bambi’s bamboo cutlery"),
               ("v2/02-the-set.jpg", "The Set: 50 forks, 25 knives and 25 spoons in one box"),
-              ("v2/05-just-bamboo.jpg", "No coatings, no bioplastic, no woody taste, splinter-free"),
-              ("v2/07-in-use.jpg", "Eating berries and yogurt with a bamboo spoon"),
-              ("v2/06-110k.jpg", "110,000 plastic utensils already replaced with bamboo"),
-              ("bambis-unboxing.jpg", "Open box of cutlery with a handwritten note")]
+              ("v2/09-dinner.jpg", "A Bambi’s bamboo fork in a seared steak"),
+              ("v2/10-grain.jpg", "Close-up of the smooth bamboo grain on a Bambi’s fork"),
+              ("v2/06-110k.jpg", "110,000 plastic utensils already replaced with bamboo")]
     gallery = ""
     for i, (file, alt) in enumerate(slides):
         loading = "eager" if not i else "lazy"
