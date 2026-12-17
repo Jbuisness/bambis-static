@@ -27,6 +27,7 @@ Plain, warm, a little playful, never preachy. Talk like a friend who found a bet
 - Composts in about 90 days (in active compost; break up pieces).
 - Plastic can take up to 500 years to break down.
 - Box of 100 pieces; The Set is 50 forks / 25 knives / 25 spoons.
+- "We've already replaced 110,000 plastic utensils with bamboo." (founder-confirmed by Jonathan, 2026-12-17; use this exact framing)
 - Founders: Jonathan Serur and Victor Moche; started right out of high school; raised about $10k; launched Aug 2025; covered by The Jewish Link.
 
 ## Banned or unverified (do not use)
@@ -34,7 +35,7 @@ Plain, warm, a little playful, never preachy. Talk like a friend who found a bet
 - Any certification, lab result, review quote, press outlet or stat not listed above.
 - Medical or food-safety claims beyond "no coatings, splinter-free".
 - "Dishwasher safe", "reusable" (these are disposable utensils).
-- Invented impact numbers. Old figures (11,000+, 93,200) are retired; check before quoting any swap count or panda donation figure.
+- Invented impact numbers. Old figures (11,000+, 93,200) are retired (the 110,000 utensils figure above is approved); check before quoting any swap count or panda donation figure.
 - Fake people, fake testimonials, AI faces presented as customers.
 - **Open flag:** older site copy says the idea came from a Kyoto bamboo grove trip. The press-verified origin is below. Founders should confirm before the story page is rewritten.
 
@@ -58,3 +59,8 @@ Jonathan Serur and Victor Moche started Bambi's right out of high school. The id
 - Page copy/markup: `src/pages/*.html`, `src/faq.json`; build in `tools/build.py`.
 - Marketing: `marketing/` (video studio, B2B outreach), blog in `content/`; the `bambis-marketing` skill (in `~/.claude/skills`) holds ad history and channel playbooks.
 - Ownership: Video Studio owns video; Growth owns blog; B2B owns `marketing/b2b`. Don't edit another session's area.
+
+## Faces and AI creators (Jonathan, 2026-12-17)
+- Jonathan does not appear on camera. All people in Bambi's videos are original AI UGC creators (no real-person or celebrity likeness).
+- Creators can tell the founder story in the third person ("two friends started this right out of high school..."). They never pose as the founders, and never claim to be real customers (no "I've used these for months", no reviews or testimonials).
+- Every post that shows an AI person gets the platform's AI label.
