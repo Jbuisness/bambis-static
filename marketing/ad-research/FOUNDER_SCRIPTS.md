@@ -1,5 +1,7 @@
 # Founder scripts: 10 phone videos Jonathan can film himself (v1, 2026-12-17)
 
+> **Superseded 2026-12-17:** Jonathan won't appear on camera. Use `CREATOR_SCRIPTS.md` instead. This file is kept only as a reference.
+
 Built for the launch of direct sales on bambis.store. Each video is 15–30 s and takes under 2 minutes to film. They follow the **Woodsen system** from `SWIPE.md`,
 done honestly: **one-line hook to camera → a real demo → benefit captions → the same end card every time.**
 Real people, real reactions, real product. No AI faces, no scripted "wow".

@@ -179,6 +179,35 @@ The user's "Blended Spoons" brand is most likely Woodsen. It is by far the most-
 Other long-runners in `non toxic kitchen` (not utensils, format only): Gourmetific ceramic cookware (since Dec 2024 / Oct 2026, ✅ checklist
 copy, creator partnership versions), Mason Genie (since Mar 2025, 0:58 "quickest, easiest way…" demo), Plateful (since Jun 20, 2:37).
 
+## Graza: the second reference brand (added 2026-12-17)
+
+Researched in the Meta Ad Library on 2026-12-17 (US, active). Graza page ID 102637398978655, **~340 active ads**.
+Their recent video sample is about 40% video and 60% static/price cards.
+
+| What | Ad (ID) | Running since | Lengths | Notes |
+|---|---|---|---|---|
+| **Cultural moment** | "It's official — we're the OFFICIAL Olive Oil of NASCAR! Vroom vroom baby 🫒🏁" (2035177833874581) | **Jun 5, 2026** (longest live video, 6+ months) | 0:19 | A lime Graza-wrapped race car on track. One joke, one image, brand color everywhere. |
+| **One-fact talking head** | "Mayo's about 65% oil, which is why you gotta use the good stuff!" (1540613363832369, 1395589972662585, 28772587129040033) | Aug 24 (~4 months) | 0:11 / 0:24 / 0:32 | Presenter at a home kitchen counter holds the squeeze bottle and states one fact. Hard cuts to food B-roll (steak in a pan, fries). Lo-fi, phone look. |
+| **"FACT:" series** | "FACT: We tasted 150+ mayo formulas about 150 times each… approximately 22,353 testing spoons" (1399709308360187); sommelier and harvest-timing FACT ads (2237478740441231, 1343668237593001) | Sep 22 | 0:30 | Opens on a **huge pile of spoons** that makes the number visible, then a comedic montage of a taster's face. A brand fact told as a punchline. |
+| **"Meet Graza ___" launch** | "Meet Graza Homestyle Potato Chips: … cooked in 100% Extra Virgin Olive Oil! 🫒 … 🥔 …" (1298462392218608 and others) | Aug 24 → Oct 5 | **0:10, 0:16, 0:17, 0:30, 0:40, 1:06, 1:27, 1:41** | One concept cut into 8 lengths. Copy: "Meet ___" + 2–3 emoji bullets + headline "Cooked in 100% EVOO". |
+| **Offer / seasonal** | "Olive oil = the perfect present!" (Dec 7, 0:12); "25% off three oils" (Nov 18, 0:12; static since Jul 15) | rolling | 0:12 | Short, price- or gift-led, always the bottle front and center. |
+
+**Background (web):** most of Graza's paid creative is repurposed organic/creator video: unpolished, product-first, unscripted
+([Motion ad library summary](https://motionapp.com/library/graza), [Taylor Sicard teardown](https://taylorsicard.com/the-handoff/graza-borrowed-caption-sticker-voice-2026-08)).
+The squeeze bottle *is* the hook: an instantly recognizable color and shape in every frame
+([Bloomberg](https://brp-prod-bcc.bloomberg.com/news/articles/2024-09-09/graza-olive-oil-s-packaging-was-the-key-to-building-a-loyal-fan-base),
+[OptiMonk](https://www.optimonk.com/graza-marketing-strategy)). Paid scales posts that already worked organically, and Graza runs creator partnership ads through
+Agentio ([Agentio case study](https://www.agentio.com/case-study/graza-x-agentio)). Several of these sources are vendor or SEO blogs.
+
+### Woodsen vs Graza: what Bambi's takes from each
+| | Woodsen | Graza | Bambi's version |
+|---|---|---|---|
+| Volume | ~2,400 ads, ~30/day, story cutdowns | ~340 ads, one concept × 8 lengths | Each creator script rendered at 10 / 15 / 30 s × 3 hooks |
+| Hook | Fear + an old-vs-new test | **One fact, said with a smile** | "No woody taste" / "110,000" said as a fun fact, never as fear |
+| Who's on camera | First-person "customer" storytellers (which we won't do) | Presenters and creators showing the product, **not** posing as founders | AI creators as **presenters/hosts**, labeled AI, third person only |
+| Visual signature | Crock of spoons, labeled tags | Lime bottle in every frame, **a pile of 22,353 spoons** for a number | The **kraft deer box** in every frame; a **pile of bamboo utensils** for "110,000" |
+| Tone | Folksy, serious | Playful, punny ("Vroom vroom baby") | Playful, puns allowed (BRAND.md: "Put a fork in plastic") |
+
 ## Still to do
 - The brand the user called "Blended Spoons" was not forwarded. No advertiser by that name exists in the US library (keyword
   search returned unrelated pages). Closest wooden-spoon advertisers found: **Woodsen**, **Grove & Spoon** (acacia sets,
