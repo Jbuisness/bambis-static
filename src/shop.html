@@ -1,19 +1,28 @@
-<section class="split shop" id="buy">
-<div class="gallery" aria-label="Product photos">{{gallery}}</div>
-<div>
-<p class="label">93,000+ plastic utensils replaced</p>
+<section class="product" id="buy">
+<div class="carousel" aria-roledescription="carousel" aria-label="Product photos">
+<div class="track" tabindex="0">{{gallery}}</div>
+<button class="arrow prev" type="button" aria-label="Previous photo">‹</button><button class="arrow next" type="button" aria-label="Next photo">›</button>
+<div class="dots" role="group" aria-label="Choose photo"></div>
+</div>
+<div class="buy">
+<p class="label">110,000 plastic utensils replaced</p>
 <{{heading}}>The Bambi’s Set</{{heading}}>
-<p>100 pieces per box. Four ways to fill it, chosen at checkout:</p>
-<ul class="boxes"><li><b>The Set</b> 50 forks, 25 knives, 25 spoons</li><li><b>100 Forks</b></li><li><b>100 Spoons</b></li><li><b>100 Knives</b></li></ul>
-<ul class="benefits"><li>100% bamboo, sanded smooth</li><li>Splinter-free, won’t snap mid-bite</li><li>No coatings, bioplastics or woody taste</li></ul>
-<h3 id="bundles">Pick a bundle to check out</h3>
-<p class="deal">Bundle &amp; save up to <strong>42%</strong></p>
-<a class="tier best" href="{{link3}}"><span>3 boxes <b>Best value</b><small>$14.45/box · Free shipping · Free refill on your next order</small></span><span class="price"><i>Save 42%</i><s>$74.64</s><strong>$43.35 →</strong><em>You save $31.29</em></span></a>
-<a class="tier" href="{{link2}}"><span>2 boxes <b>Most popular</b><small>$15.64/box · Free shipping</small></span><span class="price"><i>Save 37%</i><s>$49.76</s><strong>$31.28 →</strong><em>You save $18.48</em></span></a>
-<a class="tier" href="{{link1}}"><span>1 box<small>$16.99 + $2.99 shipping</small></span><span class="price"><i>Save 20%</i><s>$24.88</s><strong>$19.98 →</strong><em>You save $4.90</em></span></a>
-<small>Savings vs. the regular $24.88 per box, shipped. Tax where applicable.</small>
-<p><strong>30-day money-back guarantee</strong></p>
-<details><summary>Box options &amp; bundle extras</summary><p>Pick the Set, 100 Forks, 100 Spoons or 100 Knives for each box at checkout. Mix and match. Two or more boxes include a handwritten card and digital eco guide. Three get you a free 100-pack refill on your next order.</p></details>
+<p class="lede">100 pieces of 100% bamboo cutlery per box. Smooth enough for a dinner party, gone in about 90 days in compost.</p>
+<ul class="checks"><li>No woody taste</li><li>Splinter-free, sanded smooth</li><li>No coatings, no bioplastic</li></ul>
+<fieldset class="bundles" id="bundles"><legend>Choose your bundle</legend>
+<div class="bgrid">
+<label class="bundle"><input type="radio" name="bundle" value="1" data-link="{{link1}}" data-label="Buy 1 box · $19.98"><img src="/assets/img/v2/bundle-1.png" alt="" width="338" height="323"><b>1 box</b><span class="p">$19.98</span><em>incl. shipping</em></label>
+<label class="bundle"><span class="tag">Most popular</span><input type="radio" name="bundle" value="2" data-link="{{link2}}" data-label="Buy 2 boxes · $31.28" checked><img src="/assets/img/v2/bundle-2.png" alt="" width="315" height="360"><b>2 boxes</b><span class="p">$31.28</span><em>$15.64 / box</em></label>
+<label class="bundle"><span class="tag save">Best value</span><input type="radio" name="bundle" value="3" data-link="{{link3}}" data-label="Buy 3 boxes · $43.35"><img src="/assets/img/v2/bundle-3.png" alt="" width="315" height="360"><b>3 boxes</b><span class="p">$43.35</span><em>$14.45 / box</em></label>
+</div></fieldset>
+<div class="detail" data-for="1" hidden><h3>1 box · 100 pieces</h3><ul><li>The Set (50 forks, 25 knives, 25 spoons), or 100 of one kind, chosen at checkout</li><li>$16.99 + $2.99 shipping</li><li>30-day money-back guarantee</li></ul></div>
+<div class="detail" data-for="2"><h3>2 boxes · 200 pieces</h3><ul><li>Pick the Set, forks, knives or spoons for each box. Mix and match.</li><li>Free shipping</li><li>Handwritten card + digital eco guide</li><li>Save 37% vs. buying separately at regular price</li></ul></div>
+<div class="detail" data-for="3" hidden><h3>3 boxes · 300 pieces</h3><ul><li>Pick the Set, forks, knives or spoons for each box. Mix and match.</li><li>Free shipping</li><li>Handwritten card + digital eco guide</li><li>A free 100-piece refill on your next order</li><li>Save 42% vs. buying separately at regular price</li></ul></div>
+<a class="button cta" id="cta" href="{{link2}}">Buy 2 boxes · $31.28</a>
+<small class="fine">Secure checkout with Stripe · 30-day money-back guarantee</small>
+<div class="founders"><img src="/assets/img/v2/founders.jpg" alt="Jonathan and Victor, the founders of Bambi’s, in a bamboo grove" width="230" height="215" loading="lazy">
+<div><h3>Started by two friends</h3><p>Jonathan and Victor started Bambi’s right out of high school. On a family trip to Japan, Jonathan’s uncle mentioned his bamboo toothbrush. That afternoon, lunch came with plastic forks. If a toothbrush could be bamboo, why not a fork?</p><a href="/story.html">Read our story →</a></div></div>
+<details><summary>What’s in each box</summary><p>Every box holds 100 pieces. Choose the Set (50 forks, 25 knives, 25 spoons), 100 forks, 100 knives or 100 spoons for each box at checkout.</p></details>
 <details><summary>Shipping &amp; returns</summary><p>We ship within the US. If the cutlery isn’t what you expected, <a href="/contact.html">email us</a> within 30 days for a full refund. We cover return postage.</p></details>
 </div></section>
 <!-- UGC-VIDEOS: 3 creator videos go here (videos only, no label/heading/caption) -->

@@ -1,68 +1,68 @@
 const menu = document.querySelector('.menu');
 document.addEventListener('click', event => {
-  if (!menu.contains(event.target)) menu.open = false;
+  if (menu && !menu.contains(event.target)) menu.open = false;
 });
 document.addEventListener('keydown', event => {
-  if (menu.open && event.key === 'Escape') {
+  if (menu && menu.open && event.key === 'Escape') {
     menu.open = false;
     menu.querySelector('summary').focus();
   }
 });
 
-const gallery = document.querySelector('.gallery');
-if (gallery) {
-  const [main, ...thumbnails] = gallery.children;
-  for (const thumb of thumbnails) {
-    thumb.addEventListener('click', event => {
-      if (event.metaKey || event.ctrlKey || event.shiftKey) return;
-      event.preventDefault();
-      const previous = main.firstElementChild;
-      main.append(thumb.firstElementChild);
-      thumb.append(previous);
-      main.firstElementChild.loading = 'eager';
-      main.href = main.firstElementChild.src;
-      thumb.href = previous.src;
-    });
-  }
+// Product carousel: swipe on phones, arrows/dots/keys on desktop.
+const carousel = document.querySelector('.carousel');
+if (carousel) {
+  const track = carousel.querySelector('.track');
+  const slides = [...track.children];
+  const dots = carousel.querySelector('.dots');
+  const go = i => {
+    i = Math.max(0, Math.min(slides.length - 1, i));
+    track.scrollTo({left: i * track.clientWidth, behavior: 'smooth'});
+  };
+  slides.forEach((slide, i) => {
+    const dot = document.createElement('button');
+    dot.type = 'button';
+    dot.setAttribute('aria-label', `Photo ${i + 1} of ${slides.length}`);
+    dot.addEventListener('click', () => go(i));
+    dots.append(dot);
+  });
+  const current = () => Math.round(track.scrollLeft / track.clientWidth);
+  const mark = () => {
+    const i = current();
+    [...dots.children].forEach((d, k) => d.setAttribute('aria-current', k === i));
+    slides.forEach((s, k) => { if (Math.abs(k - i) <= 1) s.loading = 'eager'; });
+  };
+  track.addEventListener('scroll', () => requestAnimationFrame(mark), {passive: true});
+  carousel.querySelector('.prev').addEventListener('click', () => go(current() - 1));
+  carousel.querySelector('.next').addEventListener('click', () => go(current() + 1));
+  track.addEventListener('keydown', e => {
+    if (e.key === 'ArrowRight') { e.preventDefault(); go(current() + 1); }
+    if (e.key === 'ArrowLeft') { e.preventDefault(); go(current() - 1); }
+  });
+  mark();
+}
+
+// Bundle picker: show what you get and point the button at the right checkout.
+const bundles = document.querySelectorAll('.bundle input');
+if (bundles.length) {
+  const cta = document.getElementById('cta');
+  const pick = input => {
+    cta.href = input.dataset.link;
+    cta.textContent = input.dataset.label;
+    document.querySelectorAll('.detail').forEach(d => { d.hidden = d.dataset.for !== input.value; });
+  };
+  bundles.forEach(input => input.addEventListener('change', () => pick(input)));
+  pick([...bundles].find(i => i.checked) || bundles[0]);
+
   const bar = document.querySelector('.bar');
-  if ('IntersectionObserver' in window) {
+  if (bar && 'IntersectionObserver' in window) {
     new IntersectionObserver(([entry]) => {
-      bar.hidden = entry.isIntersecting;
-    }).observe(document.querySelector('.tier'));
+      bar.hidden = entry.isIntersecting || entry.boundingClientRect.top < 0 && entry.boundingClientRect.bottom > 0;
+    }).observe(cta);
   }
 }
 
-// Mobile: pin the product photo under the header and shrink it while scrolling the buy section.
-const pin = document.querySelector('.shop .gallery');
-if (pin && 'IntersectionObserver' in window) {
-  const mobile = matchMedia('(max-width:759px)');
-  const header = document.querySelector('header');
-  const sentinel = document.createElement('div');
-  pin.before(sentinel);
-  let observer;
-  const setStuck = stuck => {
-    if (stuck === pin.classList.contains('stuck')) return;
-    const before = pin.offsetHeight;
-    pin.classList.toggle('stuck', stuck);
-    // keep the page from jumping: reserve the space the photo gave up
-    pin.style.marginBottom = stuck ? Math.max(0, before - pin.offsetHeight) + 'px' : '';
-  };
-  const arm = () => {
-    if (observer) observer.disconnect();
-    setStuck(false);
-    if (!mobile.matches) return;
-    const hh = header.offsetHeight;
-    document.documentElement.style.setProperty('--hh', hh + 'px');
-    observer = new IntersectionObserver(([entry]) => {
-      setStuck(!entry.isIntersecting && entry.boundingClientRect.top < hh);
-    }, {rootMargin: `-${hh}px 0px 0px 0px`});
-    observer.observe(sentinel);
-  };
-  arm();
-  mobile.addEventListener('change', arm);
-}
-
-// See it in action: play product videos only while on screen; tap to pause/play.
+// Creator videos: play only while on screen; tap to pause/play.
 const reels = document.querySelectorAll('.reels video');
 if (reels.length) {
   const still = matchMedia('(prefers-reduced-motion: reduce)').matches;

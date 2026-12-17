@@ -23,8 +23,8 @@ def template(name, **fields):
 
 
 def page(title, body, desc, active=""):
-    nav = [("Our story", "/story.html"), ("Why bamboo?", "/why-bamboo.html"),
-           ("FAQs", "/faqs.html"), ("Blog", "/blog/"), ("Contact", "/contact.html")]
+    nav = [("Shop", "/shop.html"), ("Why bamboo?", "/why-bamboo.html"), ("Our story", "/story.html"),
+           ("FAQs", "/faqs.html")]
     links = ""
     for label, path in nav:
         current = ' aria-current="page"' if path == active else ""
@@ -33,7 +33,7 @@ def page(title, body, desc, active=""):
                      zip(aeo.ORG_NODE["sameAs"], ["Instagram", "TikTok", "Facebook"]))
     bar = ""
     if 'id="buy"' in body:
-        bar = '<aside class="bar">Save up to 42% · from $14.45/box <a class="button" href="#bundles">Pick a bundle →</a></aside>'
+        bar = '<aside class="bar"><span>From $14.45 a box</span><a class="button light" href="#bundles">Choose a bundle</a></aside>'
     return template("shell", title=html.escape(title), desc=html.escape(desc), logo=LOGO,
                     nav=links, email=EMAIL, body=body, social=social, bar=bar)
 
@@ -51,16 +51,18 @@ def write(name, markup):
 
 
 def shop(heading):
-    photos = [("Bambis_set_Product_shot.jpg", 1024, "Bambi’s box and bamboo cutlery"),
-              ("bambis-unboxing.jpg", 900, "Open box of cutlery with a note"),
-              ("IMG_4544.jpg", 1600, "Outdoor table set with bamboo cutlery"),
-              ("bambis-hands.jpg", 1000, "Close-up of smooth bamboo forks")]
+    slides = [("v2/01-lineup.jpg", "A bamboo fork, knife and spoon"),
+              ("v2/03-vs-plastic.jpg", "Plastic fork next to a Bambi’s bamboo fork"),
+              ("v2/04-vs-wood.jpg", "Wooden fork next to a Bambi’s bamboo fork"),
+              ("v2/02-the-set.jpg", "The Set: 50 forks, 25 knives and 25 spoons in one box"),
+              ("v2/05-just-bamboo.jpg", "No coatings, no bioplastic, no woody taste, splinter-free"),
+              ("v2/07-in-use.jpg", "Eating berries and yogurt with a bamboo spoon"),
+              ("v2/06-110k.jpg", "110,000 plastic utensils already replaced with bamboo"),
+              ("bambis-unboxing.jpg", "Open box of cutlery with a handwritten note")]
     gallery = ""
-    for i, (file, width, alt) in enumerate(photos):
-        loading = "eager" if heading == "h1" and not i else "lazy"
-        height = 2133 if width == 1600 else width
-        gallery += (f'<a href="/assets/img/{file}"><img src="/assets/img/{file}" '
-                    f'alt="{alt}" width="{width}" height="{height}" loading="{loading}"></a>')
+    for i, (file, alt) in enumerate(slides):
+        loading = "eager" if not i else "lazy"
+        gallery += f'<img src="/assets/img/{file}" alt="{alt}" width="900" height="1125" loading="{loading}">'
     links = json.loads((ROOT / os.environ.get("BAMBIS_LINKS", "stripe-links.json")).read_text())
     return template("shop", gallery=gallery, heading=heading,
                     **{"link"+k: html.escape(links[k]) for k in "123"})
@@ -71,11 +73,11 @@ def faq(limit=11):
     rows = ''.join(f'<details><summary><h3 class="bfaq__q-text">{html.escape(q)}</h3></summary>'
                    f'<div class="bfaq__a">{html.escape(a)}</div></details>' for q, a in questions[:limit])
     more = '<p><a href="/faqs.html">All questions →</a></p>' if limit < len(questions) else ""
-    return f'<section class="prose"><h2>Fork FAQs</h2>{rows}{more}</section>'
+    return f'<section class="prose"><h2>Questions</h2>{rows}{more}</section>'
 
 
 def banner(title, desc, link="/shop.html", label="Shop the Set"):
-    return (f'<section class="green banner"><h1>{title}</h1><p>{desc}</p>'
+    return (f'<section class="dark banner"><h1>{title}</h1><p>{desc}</p>'
             f'<a class="button" href="{link}">{label} →</a></section>')
 
 
@@ -108,7 +110,7 @@ def build():
     parts = {name: template("pages/" + name) for name in ("compare", "story", "panda", "inside", "calculator", "wholesale")}
     press = ''.join(f'<a href="{item["url"]}">{item["publisher"]["name"]}</a>'
                     for item in aeo.ORG_NODE["subjectOf"])
-    close = ('<section class="banner lime"><h2>Put a fork in plastic.</h2>'
+    close = ('<section class="close dark"><p class="label">110,000 replaced and counting</p><h2>Put a fork in plastic.</h2>'
              '<a class="button" href="/shop.html">Shop the Set →</a></section>')
     home = template("pages/home", **parts, press=press, shop=shop("h2"), faq=faq(5), close=close)
     write("index.html", page("Bambi’s — Bamboo Cutlery That Tastes Like Nothing", home,
@@ -117,8 +119,7 @@ def build():
         ("shop", "The Bambi’s Set", "100 pieces of pure bamboo cutlery per box.",
          shop("h1") + parts["inside"] + faq(5)),
         ("story", "Our story", "Two founders, one bamboo grove and a very specific problem with forks.",
-         parts["story"].replace('/story.html', '/blog/kyoto-bamboo-grove.html').replace(
-             'Meet the founders', 'Read our Kyoto story') + parts["panda"] + close),
+         parts["story"] + close),
         ("why-bamboo", "Why bamboo?", "A fork should last through dinner. Five centuries feels excessive.",
          parts["compare"] + parts["inside"] + close),
         ("faqs", "Questions?", "From the first bite to the compost bin.", faq()),
