@@ -42,3 +42,9 @@ No invented stats, reviews or testimonials. No panda. No "dishwasher safe/reusab
 - Control Center: runs the team, the dashboard (claude.ai artifact "Bambi's Control Center"), the site.
 - UGC Studio: all video. Brand & Image Studio: product model and stills. Growth: creators, DMs, blog. Ad Research: hooks, scripts, competitor teardowns. B2B: wholesale.
 - Status updates go on the dashboard (control-center/AGENTS.md says how).
+
+## Decisions 2026-12-18
+- Jonathan: "you have to be at the frontier of UGC AI content, it's going to be a contest of who masters AI UGC." The video team's bar is the best AI UGC accounts out there, not "good enough". Keep testing new tools and formats, run many hooks per idea, and keep score.
+- Brand accounts for everything: DMs and posts go from the Bambi's accounts, not the founders' personal ones.
+- Refill subscription is live: $16.99 per box every 2 months, free shipping, https://buy.stripe.com/aFa9AVfIMfFr6yHdnubZe03 (on the shop page under the bundles). Creator codes apply to the first box only.
+- Flow: Jonathan said "Yes to both" to UGC Studio accepting Google Flow's image-rights terms and downloading clips.
