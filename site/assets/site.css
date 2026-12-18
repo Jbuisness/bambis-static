@@ -192,3 +192,6 @@ footer .brand img{filter:invert(93%) sepia(10%) saturate(300%) hue-rotate(350deg
 .close.sand .label{color:var(--bamboo-d)}
 :root{--bamboo-d:#b8893f}
 .notice{background:var(--bamboo);color:var(--ink);font-weight:700}
+.refill{display:block;margin-top:.8rem;padding:.9rem 1rem;border:1px dashed var(--bamboo-d);border-radius:12px;font-size:.95rem;color:var(--ink);text-decoration:none;background:var(--cream)}
+.refill b{color:var(--bamboo-d)}
+.refill:hover{background:var(--sand)}
