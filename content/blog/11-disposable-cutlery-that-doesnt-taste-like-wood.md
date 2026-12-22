@@ -48,7 +48,7 @@ Birch is a reasonable material, and plenty of people don't mind it. CPLA does av
 
 Bambi's cutlery is 100% natural bamboo, sanded smooth. There are no coatings, resins, waxes or bioplastic blends. It's home-compostable and breaks down in about 90 days in an active compost pile.
 
-Each box holds 100 pieces. The Set is 50 forks, 25 knives and 25 spoons, or you can get 100 of one type. One box is $19.98 with shipping, two boxes are $31.28, and three boxes are $43.35 ($14.45 per box). There's a 30-day money-back guarantee, and 10% of profits go to panda conservation.
+Each box holds 100 pieces. The Set is 50 forks, 25 knives and 25 spoons, or you can get 100 of one type. One box is $19.98 with shipping, two boxes are $31.28, and three boxes are $43.35 ($14.45 per box). There's a 30-day money-back guarantee.
 
 ## An honest caveat
 

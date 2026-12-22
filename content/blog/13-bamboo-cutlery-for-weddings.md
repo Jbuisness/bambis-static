@@ -61,7 +61,7 @@ Bamboo looks best when you dress it. Fold a cloth or paper napkin around a fork 
 
 ## About the cutlery
 
-Bambi's cutlery is 100% natural bamboo, uncoated and sanded smooth. There are no coatings, resins, waxes or bioplastic. After the party it's home-compostable and breaks down in about 90 days in an active compost pile. Every order has a 30-day money-back guarantee, and 10% of profits go to panda conservation.
+Bambi's cutlery is 100% natural bamboo, uncoated and sanded smooth. There are no coatings, resins, waxes or bioplastic. After the party it's home-compostable and breaks down in about 90 days in an active compost pile. Every order has a 30-day money-back guarantee.
 
 ## TL;DR
 

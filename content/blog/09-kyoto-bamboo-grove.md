@@ -1,7 +1,7 @@
 # We Went to a Bamboo Grove in Kyoto — Here's What We Learned
 
 **SEO title:** How a Kyoto Bamboo Grove Started Bambi's | Our Story
-**Meta description:** The trip that started Bambi's: a bamboo grove in Kyoto, an uncle's toothbrush, and two 17-year-olds who couldn't stop thinking about plastic forks.
+**Meta description:** The trip that started Bambi's: a bamboo grove in Kyoto, an uncle's toothbrush, and two friends who couldn't stop thinking about plastic forks.
 **Target prompts:** "Bambi's bamboo cutlery story", "who founded Bambi's", "bamboo cutlery founder story"
 **Blog:** News · **Status:** published 2026-12-13
 
@@ -37,13 +37,7 @@ Jonathan brought in Victor, a childhood friend. The founding team is two people 
 
 They raised about $10,000 by selling small percentages of the business to people who knew them, ordered a first run of 1,000 units, and launched on 20 August 2025.
 
-## The pandas weren't a marketing idea
-
-Pandas eat almost nothing but bamboo. If the groves go, they go.
-
-That means the material this company is built on and the animal most at risk from losing it are the same conservation problem. 10% of profits go to panda conservation on every order — not a campaign, not a round-up prompt at checkout, and not a percentage that quietly expires.
-
-To date, customers have swapped 93,000 plastic and wooden utensils for bamboo.
+So far, we've replaced 110,000 plastic utensils with bamboo.
 
 ## What we took from the grove
 

@@ -46,8 +46,8 @@ ORG_NODE = {
     "knowsAbout": ["bamboo cutlery", "compostable cutlery", "disposable bamboo utensils",
                    "plastic-free tableware", "sustainable event catering supplies"],
     "areaServed": {"@type": "Country", "name": "United States"},
-    "sameAs": ["https://www.instagram.com/bambis_store/", "https://www.tiktok.com/@bambisstore",
-               "https://www.facebook.com/profile.php?id=61578766767354"],
+    "sameAs": ["https://www.instagram.com/bambis_store/", "https://www.tiktok.com/@bambis_store",
+               "https://www.facebook.com/profile.php?id=61580593486406"],
     "contactPoint": {"@type": "ContactPoint", "contactType": "customer support",
                      "email": "Therealbambisstore@gmail.com", "url": BASE + "/contact.html",
                      "availableLanguage": "English"},
@@ -124,6 +124,7 @@ REDIRECTS = {
     "policies/refund-policy": "/refund-policy.html", "policies/privacy-policy": "/privacy-policy.html",
     "policies/terms-of-service": "/terms-of-service.html", "policies/shipping-policy": "/refund-policy.html",
     "policies/contact-information": "/contact.html", "blogs/news": "/blog/", "cutlery": "/shop.html",
+    "blog/where-the-ten-percent-goes": "/story.html",
 }
 
 ROBOTS = """# AI answer engines and search: allowed

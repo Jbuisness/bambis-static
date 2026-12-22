@@ -56,6 +56,6 @@ Ask three questions in this order:
 2. **Home compostable or facility compostable?** These are very different promises.
 3. **Will it survive the food you're serving?** Cake and salad forgive a lot. A plated dinner does not.
 
-Bambi's answer to all three: 100% natural bamboo, nothing added, home-compostable in about 90 days, sturdy enough for the whole plate. 10% of profits go to panda conservation — the animal that eats almost nothing but the plant this is made from.
+Bambi's answer to all three: 100% natural bamboo, nothing added, home-compostable in about 90 days, sturdy enough for the whole plate.
 
 **[Shop The Bambi's Set →](/products/eco-friendly-bamboo-cutlery-set-1)**

@@ -51,6 +51,6 @@ People ask whether they can just wash and reuse them. Bambi's cutlery is sold an
 - Coatings and bioplastic blends are what break the timeline — check for them
 - Home-compostable and facility-compostable are not the same claim
 
-Bambi's makes 100% natural bamboo cutlery with nothing added, which is why it composts in around 90 days and tastes like nothing at all. 10% of profits go to panda conservation on every order.
+Bambi's makes 100% natural bamboo cutlery with nothing added, which is why it composts in around 90 days and tastes like nothing at all.
 
 **[Shop The Bambi's Set →](/products/eco-friendly-bamboo-cutlery-set-1)**

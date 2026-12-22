@@ -66,6 +66,6 @@ If you're hosting this weekend and don't have time for the full sweep, these fou
 
 The old trade-off was that eco options looked cheap. That's mostly a materials problem that's been solved: bare bamboo, palm leaf and bagasse all read as deliberate on a table in a way that a plastic fork never has.
 
-Bambi's makes 100% natural bamboo cutlery — no coatings, no bioplastics, no woody taste — that composts in about 90 days instead of lasting 500 years. 10% of profits go to panda conservation.
+Bambi's makes 100% natural bamboo cutlery — no coatings, no bioplastics, no woody taste — that composts in about 90 days instead of lasting 500 years.
 
 **[Shop The Bambi's Set →](/products/eco-friendly-bamboo-cutlery-set-1)**

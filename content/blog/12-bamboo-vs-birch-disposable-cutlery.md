@@ -21,7 +21,7 @@ Bamboo is the better disposable cutlery for hot or heavy food, weddings and anyo
 | Typical cost | Usually more per piece, often around double | Lower per piece |
 | Best for | Hot or heavy food, weddings, dinners | Light foods, very large events, tight budgets |
 
-Both are plant-based and both can be composted, as long as nothing has been added to them. The differences come down to the fiber. Bamboo is a dense grass; birch is a softer, more porous hardwood. For a longer comparison that includes plastic, see [our wooden vs. bamboo vs. plastic breakdown](/blog/02-bamboo-vs-wooden-vs-plastic-cutlery).
+Both are plant-based and both can be composted, as long as nothing has been added to them. The differences come down to the fiber. Bamboo is a dense grass; birch is a softer, more porous hardwood. For a longer comparison that includes plastic, see [our wooden vs. bamboo vs. plastic breakdown](/blog/bamboo-vs-wooden-vs-plastic-cutlery.html).
 
 ## When birch is the right call
 

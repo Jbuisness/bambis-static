@@ -51,7 +51,7 @@ def write(name, markup):
 
 
 def shop(heading):
-    slides = [("v2/01-lineup.jpg", "Bambi’s bamboo fork, knife and spoon on black"),
+    slides = [("v2/01-lineup.jpg", "Bambi’s bamboo fork, knife and spoon on light stone"),
               ("v2/03-vs-plastic.jpg", "A stained plastic fork shedding flakes next to a clean Bambi’s bamboo fork"),
               ("v2/04-vs-wood.jpg", "A cracked, splintered wooden fork next to a smooth Bambi’s bamboo fork"),
               ("v2/08-hosting.jpg", "A dinner table set with Bambi’s bamboo cutlery"),
